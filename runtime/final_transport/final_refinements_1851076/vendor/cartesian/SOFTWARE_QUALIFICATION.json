@@ -1,0 +1,205 @@
+{
+  "status": "PASS",
+  "scope": "SOFTWARE_ONLY_NO_PDE_OR_GPU_SOLVE",
+  "checks": [
+    {
+      "check": "advance AST differs by exactly the one declared velocity expression",
+      "pass": true
+    },
+    {
+      "check": "all copied reference and control files match recorded source pins",
+      "pass": true
+    },
+    {
+      "check": "C1 actual State method returns raw row n for all 1000 intervals including 999",
+      "pass": true
+    },
+    {
+      "check": "C1 frozen IF marker advances with self.step(x,u[n])",
+      "pass": true
+    },
+    {
+      "check": "C2 actual State method returns raw row n for all 1000 intervals including 999",
+      "pass": true
+    },
+    {
+      "check": "C2 frozen IF marker advances with self.step(x,u[n])",
+      "pass": true
+    },
+    {
+      "check": "N2 actual State method returns raw row n for all 1000 intervals including 999",
+      "pass": true
+    },
+    {
+      "check": "N2 frozen IF marker advances with self.step(x,u[n])",
+      "pass": true
+    },
+    {
+      "check": "N4 actual State method returns raw row n for all 1000 intervals including 999",
+      "pass": true
+    },
+    {
+      "check": "N4 frozen IF marker advances with self.step(x,u[n])",
+      "pass": true
+    },
+    {
+      "check": "N4 marker inheritance sources match historical freeze",
+      "pass": true
+    },
+    {
+      "check": "N2 marker cache matches historical source freeze",
+      "pass": true
+    },
+    {
+      "check": "N4 cache inheritance FusedN4CachedMarkerModel",
+      "pass": true
+    },
+    {
+      "check": "N4 cache inheritance GraphCachedMarkerModel",
+      "pass": true
+    },
+    {
+      "check": "mock interval 0 speed 0.05 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "mock interval 0 speed 5.0 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "mock interval 417 speed 0.05 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "mock interval 417 speed 5.0 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "mock interval 999 speed 0.05 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "mock interval 999 speed 5.0 exact coefficient and CFL schedule",
+      "pass": true
+    },
+    {
+      "check": "logging index rejects out-of-range final nodal point",
+      "pass": true
+    },
+    {
+      "check": "full 1001-frame PDE norm/output loop unchanged",
+      "pass": true
+    },
+    {
+      "check": "return checker rejects failed/incomplete and wrong job/case",
+      "pass": true
+    },
+    {
+      "check": "suite sibling output paths and point-local child failure",
+      "pass": true
+    },
+    {
+      "check": "unconditional final summary records all cases after launcher interruption",
+      "pass": true
+    },
+    {
+      "check": "budget-exhausted suite persists all four never-run statuses",
+      "pass": true
+    },
+    {
+      "check": "soft timeout sends SIGTERM and preserves failed partial status",
+      "pass": true
+    },
+    {
+      "check": "expired save grace hard-kills within global deadline and persists skipped cases",
+      "pass": true
+    }
+  ],
+  "mock_schedule_records": [
+    {
+      "interval": 0,
+      "mock_speed": 0.05,
+      "substeps": 1,
+      "coefficient_calls": [
+        0
+      ],
+      "all_CN_sides_and_guards_checked": 4
+    },
+    {
+      "interval": 0,
+      "mock_speed": 5.0,
+      "substeps": 3,
+      "coefficient_calls": [
+        0
+      ],
+      "all_CN_sides_and_guards_checked": 12
+    },
+    {
+      "interval": 417,
+      "mock_speed": 0.05,
+      "substeps": 1,
+      "coefficient_calls": [
+        417
+      ],
+      "all_CN_sides_and_guards_checked": 4
+    },
+    {
+      "interval": 417,
+      "mock_speed": 5.0,
+      "substeps": 3,
+      "coefficient_calls": [
+        417
+      ],
+      "all_CN_sides_and_guards_checked": 12
+    },
+    {
+      "interval": 999,
+      "mock_speed": 0.05,
+      "substeps": 1,
+      "coefficient_calls": [
+        999
+      ],
+      "all_CN_sides_and_guards_checked": 4
+    },
+    {
+      "interval": 999,
+      "mock_speed": 5.0,
+      "substeps": 3,
+      "coefficient_calls": [
+        999
+      ],
+      "all_CN_sides_and_guards_checked": 12
+    }
+  ],
+  "source_hashes": {
+    "check_interval_control.py": "e7f6a0d953969abb902216b1802776d5e6dbe6c917dc196e8035a81c164d4126",
+    "interval_common.py": "0794fae5f14c3459f198e24ee63e3d36149aa164f45d3159fca9baad9b25077d",
+    "interval_transport.py": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44",
+    "marker_reference/C1_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "marker_reference/C2_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "marker_reference/N2_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "marker_reference/N4_cached_marker.py": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a",
+    "marker_reference/N4_fused_n4_marker.py": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3",
+    "marker_reference/N4_graph_cached_marker.py": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef",
+    "reference/check_refinement.py": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc",
+    "reference/checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+    "reference/fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+    "reference/n4_scalar.py": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a",
+    "reference/original_run_cartesian_rate.py": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e",
+    "reference/original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "reference/original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "reference/original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reference/original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "reference/original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "reference/refinement_common.py": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27",
+    "reference/refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca",
+    "reference/run_refinement.py": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135",
+    "reference/run_suite.py": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3",
+    "reference/test_cartesian_evaluation.py": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+    "reference/test_refinement.py": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977",
+    "reference/test_suite.py": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75",
+    "run_interval_control.py": "079c15afe1bcf6530c141c292d7be5fcbffa633cd164fb95dd6fed9148a94c17",
+    "run_suite.py": "97ffa16c9c33f7a8ba7a59e49689b069aa930e06009b3e362cd38aef5033137b",
+    "selfcheck_dispatch.py": "547aa34082505b20b906d9e53f26ded93890933f569abc89a9288c7f58fc35ab"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "status": "READY_FOR_A100_RUNTIME_QUALIFICATION",
+  "cpu_tests": {
+    "status": "PASS",
+    "count": 32,
+    "maximum_N": 32,
+    "report_sha256": "37e729e8700db80e8593191f4c7d1ee741a0a250b7cc78a1be011042d5dd993f"
+  },
+  "io_tests": {
+    "status": "PASS",
+    "count": 4,
+    "report_sha256": "ce3c012010e7d2efc527be81471e557c415963821999c9eccbb2dac6d1b1ade1"
+  },
+  "original_CG_failures_retained": {
+    "report": "CPU_QUALIFICATION_ORIGINAL_CG_FAILURE.json",
+    "sha256": "7cd65cc25e43711a2440ef2a93e34c29ad5d973e1be5331bef373172398a9c65"
+  },
+  "production_runs_performed_by_this_agent": 0,
+  "rate_certified": false,
+  "fit_samples": 1001,
+  "fit_window": [
+    0,
+    1
+  ],
+  "projection_repair": "uniform DCT of same Neumann matrix and original mean/gauge, explicitly authorized",
+  "norm_definition": "original central-interior / one-sided-boundary gradient quadrature, no epsilon",
+  "source_closure": {
+    "REFERENCE_INPUTS.json": "27dcecde9556a514b83ea8863d5eef75f47fe11cefbe7b59f0f35f27d6e73fb4",
+    "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+    "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+    "original_runtime/SOURCE_MANIFEST.json": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c",
+    "original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "reference_metadata/C1_extraction_receipt.json": "0ea476359fe64719b97f7e678b1e99f3c9651c67126353f2498d9bb022973bb5",
+    "reference_metadata/C1_source_freeze.json": "e40afe25fab63815349a9bdd3ef8683c3abf0263c6e7af27b3cddea89a188a06",
+    "reference_metadata/C1_summary.json": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891",
+    "reference_metadata/C2_extraction_receipt.json": "7345b31fbad5dcea5ddf3a9037ababf3a6f6a619566d0bedf91e1cf74d3d4cbb",
+    "reference_metadata/C2_source_freeze.json": "46f2592e2b5ea82628d57d1b919f1169ebafbd84bae470d57108cf8d87f1d25f",
+    "reference_metadata/C2_summary.json": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152",
+    "run_cartesian_rate.py": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e"
+  },
+  "old_C_targets_numeric": null,
+  "target_rule": "interface rate >= 0.5 freshly certified corresponding Sobolev rate; report selected-reference control budget separately",
+  "limits": [
+    "Small CPU checks do not certify 500x500 A100 production",
+    "Old Sobolev selected control archives require shared-file access on A100 task",
+    "No equivalence to uncertified old trajectories or approximate old norms asserted"
+  ]
+}

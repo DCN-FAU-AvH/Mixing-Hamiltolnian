@@ -1,0 +1,886 @@
+{
+  "status": "PASS_OFFLINE_EXTRACTION_ONLY",
+  "formulas": {
+    "control_l2_squared": "dt sum_n |u_n|^2",
+    "reported_projected_residual": "||u-Proj_R(u-g)||_L2 / max(1,||u||_L2), g=coordinate_gradient/dt",
+    "streamfunction_effort": "Epsi=dt sum_n u_n^T M u_n; Q=lambda M",
+    "full_Q_penalty": "C=lambda Epsi/2=dt/2 sum_n u_n^T Q u_n, lambda=4e-5; include off-diagonal terms",
+    "length_reconstruction": "L_h,epsilon=C-J from saved complete objective, not a new trajectory replay",
+    "kinetic_effort": "Ev=dt sum_n u_n^T K u_n, K_ij=int b_i dot b_j; kinetic-energy integral is Ev/2",
+    "cellular_kinetic_Gram": "K_ij=delta_ij k^2*pi^2/2 by sine/cosine orthogonality",
+    "scope": "Piecewise-constant control ansatz. Cellular FV evaluation also has an adjacent-index averaging rule; Ev is the ansatz effort, not the energy of that interpolated discrete FV velocity."
+  },
+  "polar_kinetic_Gram": {
+    "method": "Independent small offline Gauss-Legendre radial and periodic angular quadrature; numerical estimate, not interval proof",
+    "levels": [
+      [
+        96,
+        192
+      ],
+      [
+        192,
+        384
+      ]
+    ],
+    "K96": [
+      [
+        0.43605390837306407,
+        0.006048534301435625
+      ],
+      [
+        0.006048534301435625,
+        0.0027377112226208288
+      ]
+    ],
+    "K192": [
+      [
+        0.436053908373067,
+        0.006048534301435561
+      ],
+      [
+        0.006048534301435561,
+        0.0027377112226207997
+      ]
+    ],
+    "max_absolute_difference": 2.942091015256665e-15
+  },
+  "cases": {
+    "C1": {
+      "interface": {
+        "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+        "shape": [
+          1000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 1.8660092229046188,
+        "coefficient_l2": 1.3660194811585298,
+        "temporal_coefficient_Gram": [
+          [
+            0.9981559967255469,
+            0.8249880437741682
+          ],
+          [
+            0.8249880437741683,
+            0.8678532261790719
+          ]
+        ],
+        "full_Q": [
+          [
+            1e-05,
+            0.0
+          ],
+          [
+            0.0,
+            1e-05
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 0.46650230572615475,
+        "penalty_lambda_over_2": 9.330046114523096e-06,
+        "velocity_integrated_L2_squared": 22.056438450321227,
+        "kinetic_energy_integral_half": 11.028219225160614,
+        "job_id": "1848629",
+        "accepted_updates": 100,
+        "requested_update_cap": 100,
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "projected_residual": 7.086586386035424,
+        "residual_tolerance": 1e-06,
+        "forward_sweeps": 220,
+        "adjoint_sweeps": 101,
+        "objective_evaluated_trials": 219,
+        "total_trial_proposals": 219,
+        "rejected_before_objective": 0,
+        "rejected_objective_trials": 119,
+        "gradient_cache_hits": 100,
+        "objective": -285.2089998102779,
+        "optimized_regularized_length_reconstructed": 285.209009140324,
+        "display_length": 477.5949720096162,
+        "independently_refined_length": null,
+        "optimizer_seconds": 144.66080793901347,
+        "terminal_mixnorm": 0.05347374414396868
+      },
+      "sobolev": {
+        "control_array_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb",
+        "shape": [
+          1000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 2.0540448047595667,
+        "coefficient_l2": 1.4331939173606503,
+        "temporal_coefficient_Gram": [
+          [
+            1.2192194270353145,
+            0.9152376026182326
+          ],
+          [
+            0.9152376026182326,
+            0.8348253777242521
+          ]
+        ],
+        "full_Q": [
+          [
+            1e-05,
+            0.0
+          ],
+          [
+            0.0,
+            1e-05
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 0.5135112011898917,
+        "penalty_lambda_over_2": 1.0270224023797834e-05,
+        "velocity_integrated_L2_squared": 22.495399155737424,
+        "kinetic_energy_integral_half": 11.247699577868712,
+        "original_optimizer_job": "1836358",
+        "original_status": "ORIGINAL_OBJECTIVE_CHANGE_STOP",
+        "original_final_iteration": 5,
+        "accepted_updates": null,
+        "forward_sweeps": null,
+        "adjoint_sweeps": null,
+        "total_trial_proposals": null,
+        "projected_residual": null,
+        "logged_J_try_lines": 11,
+        "unknown_counts_reason": "Original summaries do not carry complete sweep counters; J_try lines alone do not certify all initial/replay/adjoint calls.",
+        "optimizer_seconds": 7294.297588231973,
+        "terminal_mixnorm": 0.024890503758537227,
+        "fresh_evaluation_is_corrected_optimization": false
+      }
+    },
+    "C2": {
+      "interface": {
+        "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+        "shape": [
+          1000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 1.0058985059384364,
+        "coefficient_l2": 1.0029449167020272,
+        "temporal_coefficient_Gram": [
+          [
+            0.5093761048538827,
+            0.3218634172204298
+          ],
+          [
+            0.3218634172204298,
+            0.49652240108455364
+          ]
+        ],
+        "full_Q": [
+          [
+            1e-05,
+            0.0
+          ],
+          [
+            0.0,
+            1e-05
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 0.25147462648460905,
+        "penalty_lambda_over_2": 5.029492529692182e-06,
+        "velocity_integrated_L2_squared": 12.31462967310495,
+        "kinetic_energy_integral_half": 6.157314836552475,
+        "job_id": "1848630",
+        "accepted_updates": 100,
+        "requested_update_cap": 100,
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "projected_residual": 10.045960518073008,
+        "residual_tolerance": 1e-06,
+        "forward_sweeps": 227,
+        "adjoint_sweeps": 101,
+        "objective_evaluated_trials": 226,
+        "total_trial_proposals": 226,
+        "rejected_before_objective": 0,
+        "rejected_objective_trials": 126,
+        "gradient_cache_hits": 100,
+        "objective": -48.687890673209324,
+        "optimized_regularized_length_reconstructed": 48.68789570270185,
+        "display_length": 60.65035000942987,
+        "independently_refined_length": null,
+        "optimizer_seconds": 144.7803616799938,
+        "terminal_mixnorm": 0.047893384543083985
+      },
+      "sobolev": {
+        "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+        "shape": [
+          1000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 0.9944920978234674,
+        "coefficient_l2": 0.9972422463090236,
+        "temporal_coefficient_Gram": [
+          [
+            0.4976438898976554,
+            0.31292685623311756
+          ],
+          [
+            0.31292685623311756,
+            0.49684820792581197
+          ]
+        ],
+        "full_Q": [
+          [
+            1e-05,
+            0.0
+          ],
+          [
+            0.0,
+            1e-05
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 0.24862302445586684,
+        "penalty_lambda_over_2": 4.972460489117337e-06,
+        "velocity_integrated_L2_squared": 12.263164682190473,
+        "kinetic_energy_integral_half": 6.131582341095236,
+        "original_optimizer_job": "1836359",
+        "original_status": "ORIGINAL_OBJECTIVE_CHANGE_STOP",
+        "original_final_iteration": 2,
+        "accepted_updates": null,
+        "forward_sweeps": null,
+        "adjoint_sweeps": null,
+        "total_trial_proposals": null,
+        "projected_residual": null,
+        "logged_J_try_lines": 24,
+        "unknown_counts_reason": "Original summaries do not carry complete sweep counters; J_try lines alone do not certify all initial/replay/adjoint calls.",
+        "optimizer_seconds": 14202.632825850043,
+        "terminal_mixnorm": 0.04432785088330327,
+        "fresh_evaluation_is_corrected_optimization": false
+      }
+    },
+    "D1": {
+      "interface": {
+        "control_array_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+        "shape": [
+          5000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 99.93241160699532,
+        "coefficient_l2": 9.996620009132853,
+        "temporal_coefficient_Gram": [
+          [
+            31.82852625627222,
+            34.173449889798626
+          ],
+          [
+            34.173449889798626,
+            68.1038853507231
+          ]
+        ],
+        "full_Q": [
+          [
+            7.428673923202195e-07,
+            9.832389155279354e-09
+          ],
+          [
+            9.832389155279354e-09,
+            4.5087355746874435e-10
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 0.6086773464661995,
+        "penalty_lambda_over_2": 1.2173546929323993e-05,
+        "velocity_integrated_L2_squared": 14.478800610744713,
+        "kinetic_energy_integral_half": 7.239400305372357,
+        "job_id": "1848605",
+        "accepted_updates": 100,
+        "requested_update_cap": 100,
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "projected_residual": 1.2233796553931955,
+        "residual_tolerance": 1e-06,
+        "forward_sweeps": 222,
+        "adjoint_sweeps": 101,
+        "objective_evaluated_trials": 221,
+        "total_trial_proposals": 221,
+        "rejected_before_objective": 0,
+        "rejected_objective_trials": 121,
+        "gradient_cache_hits": 100,
+        "objective": -39.95757246021939,
+        "optimized_regularized_length_reconstructed": 39.95758463376632,
+        "display_length": 39.00437792531831,
+        "independently_refined_length": null,
+        "optimizer_seconds": 945.435736304993,
+        "terminal_mixnorm": 0.04346749182175078
+      },
+      "sobolev": {
+        "control_array_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+        "shape": [
+          5000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 1097.375159596974,
+        "coefficient_l2": 33.12665331114772,
+        "temporal_coefficient_Gram": [
+          [
+            106.7548428839413,
+            108.37360451340948
+          ],
+          [
+            108.37360451340949,
+            990.6203167130328
+          ]
+        ],
+        "full_Q": [
+          [
+            7.428673923202195e-07,
+            9.832389155279354e-09
+          ],
+          [
+            9.832389155279354e-09,
+            4.5087355746874435e-10
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 2.0470619791129447,
+        "penalty_lambda_over_2": 4.09412395822589e-05,
+        "velocity_integrated_L2_squared": 50.57390176425588,
+        "kinetic_energy_integral_half": 25.28695088212794,
+        "original_optimizer_job": "1836362",
+        "original_status": "LINE_SEARCH_FAILED",
+        "original_final_iteration": null,
+        "accepted_updates": 12,
+        "forward_sweeps": null,
+        "adjoint_sweeps": null,
+        "total_trial_proposals": null,
+        "projected_residual": null,
+        "logged_J_try_lines": null,
+        "unknown_counts_reason": "Original summaries do not carry complete sweep counters; J_try lines alone do not certify all initial/replay/adjoint calls.",
+        "optimizer_seconds": 23875.324503589887,
+        "terminal_mixnorm": 0.03620695524646553,
+        "fresh_evaluation_is_corrected_optimization": false
+      }
+    },
+    "D2": {
+      "interface": {
+        "control_array_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+        "shape": [
+          5000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 99.99999999999994,
+        "coefficient_l2": 9.999999999999996,
+        "temporal_coefficient_Gram": [
+          [
+            79.56757936253383,
+            10.49036687448702
+          ],
+          [
+            10.490366874487018,
+            20.4324206374661
+          ]
+        ],
+        "full_Q": [
+          [
+            7.428673923202195e-07,
+            9.832389155279354e-09
+          ],
+          [
+            9.832389155279354e-09,
+            4.5087355746874435e-10
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 1.4830915842860337,
+        "penalty_lambda_over_2": 2.9661831685720675e-05,
+        "velocity_integrated_L2_squared": 34.87859471585153,
+        "kinetic_energy_integral_half": 17.439297357925764,
+        "job_id": "1848606",
+        "accepted_updates": 100,
+        "requested_update_cap": 100,
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "projected_residual": 0.1927566215241747,
+        "residual_tolerance": 1e-06,
+        "forward_sweeps": 113,
+        "adjoint_sweeps": 101,
+        "objective_evaluated_trials": 112,
+        "total_trial_proposals": 114,
+        "rejected_before_objective": 2,
+        "rejected_objective_trials": 12,
+        "gradient_cache_hits": 100,
+        "objective": -21.40392054513451,
+        "optimized_regularized_length_reconstructed": 21.403950206966197,
+        "display_length": 21.39621943029686,
+        "independently_refined_length": null,
+        "optimizer_seconds": 541.9715338649985,
+        "terminal_mixnorm": 0.03766386397362639
+      },
+      "sobolev": {
+        "control_array_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d",
+        "shape": [
+          5000,
+          2
+        ],
+        "dt": 0.001,
+        "coefficient_l2_squared": 300.8737878039261,
+        "coefficient_l2": 17.345713816500204,
+        "temporal_coefficient_Gram": [
+          [
+            167.70000079229413,
+            6.7285300224446125
+          ],
+          [
+            6.7285300224446125,
+            133.173787011632
+          ]
+        ],
+        "full_Q": [
+          [
+            7.428673923202195e-07,
+            9.832389155279354e-09
+          ],
+          [
+            9.832389155279354e-09,
+            4.5087355746874435e-10
+          ]
+        ],
+        "streamfunction_integrated_L2_squared": 3.1192805467757276,
+        "penalty_lambda_over_2": 6.238561093551456e-05,
+        "velocity_integrated_L2_squared": 73.57222764018493,
+        "kinetic_energy_integral_half": 36.78611382009247,
+        "original_optimizer_job": "1836364",
+        "original_status": "LINE_SEARCH_FAILED",
+        "original_final_iteration": null,
+        "accepted_updates": 22,
+        "forward_sweeps": null,
+        "adjoint_sweeps": null,
+        "total_trial_proposals": null,
+        "projected_residual": null,
+        "logged_J_try_lines": null,
+        "unknown_counts_reason": "Original summaries do not carry complete sweep counters; J_try lines alone do not certify all initial/replay/adjoint calls.",
+        "optimizer_seconds": 34318.630711531965,
+        "terminal_mixnorm": 0.02473070085727606,
+        "fresh_evaluation_is_corrected_optimization": false
+      }
+    }
+  },
+  "historical_pair": {
+    "N2": {
+      "control_array_sha256": "926da6199143e702a87dd1c225884ff6289e3c3160839b0fade31a0da271174a",
+      "shape": [
+        1000,
+        2
+      ],
+      "dt": 0.001,
+      "coefficient_l2_squared": 2.914852461790886,
+      "coefficient_l2": 1.707293900238294,
+      "temporal_coefficient_Gram": [
+        [
+          1.3317018887395613,
+          1.1895977162344926
+        ],
+        [
+          1.1895977162344926,
+          1.5831505730513251
+        ]
+      ],
+      "full_Q": [
+        [
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05
+        ]
+      ],
+      "streamfunction_integrated_L2_squared": 0.7287131154477217,
+      "penalty_lambda_over_2": 1.4574262308954434e-05,
+      "velocity_integrated_L2_squared": 37.82182513777049,
+      "kinetic_energy_integral_half": 18.910912568885244,
+      "job_id": "1836559",
+      "status": "OBJECTIVE_STABILIZED",
+      "iteration": 72,
+      "projected_residual": 6.323805708066656,
+      "objective": -1117.0839499132383,
+      "optimized_regularized_length_reconstructed": 1117.0839644875005,
+      "display_length": 2235.700608127721,
+      "forward_sweeps": null,
+      "adjoint_sweeps": null,
+      "source_note": "Exact retained historical N2/N4 pair, never replaced by the new C1 control."
+    },
+    "N4": {
+      "control_array_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426",
+      "shape": [
+        1000,
+        4
+      ],
+      "dt": 0.001,
+      "coefficient_l2_squared": 3.5241417672433517,
+      "coefficient_l2": 1.8772697641104625,
+      "temporal_coefficient_Gram": [
+        [
+          1.1415570184135624,
+          1.0537982150827248,
+          -0.16591315294996414,
+          0.3463776458883329
+        ],
+        [
+          1.0537982150827248,
+          1.1131353155775323,
+          -0.2603355066080379,
+          0.19552797105152653
+        ],
+        [
+          -0.16591315294996414,
+          -0.2603355066080379,
+          0.6957460172498555,
+          -0.09413168430951092
+        ],
+        [
+          0.34637764588833286,
+          0.19552797105152653,
+          -0.09413168430951092,
+          0.5737034160024013
+        ]
+      ],
+      "full_Q": [
+        [
+          1e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1e-05
+        ]
+      ],
+      "streamfunction_integrated_L2_squared": 0.8810354418108378,
+      "penalty_lambda_over_2": 1.7620708836216757e-05,
+      "velocity_integrated_L2_squared": 103.80389537425992,
+      "kinetic_energy_integral_half": 51.90194768712996,
+      "job_id": "1837158",
+      "status": "OBJECTIVE_STABILIZED",
+      "iteration": 101,
+      "projected_residual": 5.534469120739601,
+      "objective": -28916.33837986442,
+      "optimized_regularized_length_reconstructed": 28916.33839748513,
+      "display_length": 4647.287648119078,
+      "forward_sweeps": null,
+      "adjoint_sweeps": null,
+      "source_note": "Exact retained historical N2/N4 pair, never replaced by the new C1 control."
+    }
+  },
+  "checks": [
+    {
+      "label": "polar kinetic quadrature two-level agreement",
+      "passed": true,
+      "max_absolute_difference": 2.942091015256665e-15
+    },
+    {
+      "label": "polar kinetic Gram positive definite",
+      "passed": true
+    },
+    {
+      "label": "cellular analytic kinetic Gram independent quadrature",
+      "passed": true,
+      "max_absolute_difference": 7.105427357601002e-15
+    },
+    {
+      "label": "C1 optimizer source SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "C1 IF control SHA",
+      "passed": true
+    },
+    {
+      "label": "C1 IF L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "C1 history 100 accepted updates",
+      "passed": true
+    },
+    {
+      "label": "C1 counted objective trials",
+      "passed": true
+    },
+    {
+      "label": "C1 forward and adjoint accounting",
+      "passed": true
+    },
+    {
+      "label": "C1 projected residual from saved gradient",
+      "passed": true,
+      "recomputed": 7.086586386035423
+    },
+    {
+      "label": "C1 final objective binding",
+      "passed": true
+    },
+    {
+      "label": "C1 display endpoint binding",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "C1 Sob control SHA",
+      "passed": true
+    },
+    {
+      "label": "C1 Sob L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "C2 optimizer source SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "C2 IF control SHA",
+      "passed": true
+    },
+    {
+      "label": "C2 IF L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "C2 history 100 accepted updates",
+      "passed": true
+    },
+    {
+      "label": "C2 counted objective trials",
+      "passed": true
+    },
+    {
+      "label": "C2 forward and adjoint accounting",
+      "passed": true
+    },
+    {
+      "label": "C2 projected residual from saved gradient",
+      "passed": true,
+      "recomputed": 10.045960518073006
+    },
+    {
+      "label": "C2 final objective binding",
+      "passed": true
+    },
+    {
+      "label": "C2 display endpoint binding",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "C2 Sob control SHA",
+      "passed": true
+    },
+    {
+      "label": "C2 Sob L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "D1 optimizer source SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "D1 IF control SHA",
+      "passed": true
+    },
+    {
+      "label": "D1 IF L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "D1 history 100 accepted updates",
+      "passed": true
+    },
+    {
+      "label": "D1 counted objective trials",
+      "passed": true
+    },
+    {
+      "label": "D1 forward and adjoint accounting",
+      "passed": true
+    },
+    {
+      "label": "D1 projected residual from saved gradient",
+      "passed": true,
+      "recomputed": 1.2233796553931964
+    },
+    {
+      "label": "D1 final objective binding",
+      "passed": true
+    },
+    {
+      "label": "D1 display endpoint binding",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "D1 Sob control SHA",
+      "passed": true
+    },
+    {
+      "label": "D1 Sob L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "D2 optimizer source SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "D2 IF control SHA",
+      "passed": true
+    },
+    {
+      "label": "D2 IF L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "D2 history 100 accepted updates",
+      "passed": true
+    },
+    {
+      "label": "D2 counted objective trials",
+      "passed": true
+    },
+    {
+      "label": "D2 forward and adjoint accounting",
+      "passed": true
+    },
+    {
+      "label": "D2 projected residual from saved gradient",
+      "passed": true,
+      "recomputed": 0.19275662152417478
+    },
+    {
+      "label": "D2 final objective binding",
+      "passed": true
+    },
+    {
+      "label": "D2 display endpoint binding",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "D2 Sob control SHA",
+      "passed": true
+    },
+    {
+      "label": "D2 Sob L2 certificate",
+      "passed": true
+    },
+    {
+      "label": "historical N2 member SHA",
+      "passed": true
+    },
+    {
+      "label": "historical N2 member SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "historical N4 file SHA",
+      "passed": true
+    },
+    {
+      "label": "quadratic cost cross-check",
+      "passed": true
+    },
+    {
+      "label": "historical N4 source L2",
+      "passed": true
+    }
+  ],
+  "inputs_sha256": {
+    "interface_four_cases_A100_20261024/paper_values.json": "03f5b9384f62c11dd61be3459b08fb17bfc1da96f06dd758fb41f797b348c31c",
+    "interface_four_cases_A100_20261024/sources/job_1848605/runtime/shared_control_cost.json": "65b834f342e17f13e04ec9904122a0536b6da4297e9b34074a029ddf8376fe36",
+    "interface_four_cases_A100_20261024/sources/job_1848605/runtime/utils/tools_polar.py": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+    "interface_four_cases_A100_20261024/sources/job_1848629/runtime/utils/tools.py": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+    "interface_four_cases_A100_20261024/sources/job_1848605/runtime/model_core.py": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+    "interface_four_cases_A100_20261024/sources/job_1848605/runtime/graph_cached_marker.py": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+    "interface_four_cases_A100_20261024/sources/job_1848605/runtime/cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "interface_four_cases_A100_20261024/data/C1/optimizer/summary.json": "26cd8a6117ee8ed2942438aad5c00938c9c10941b6e4c413bbc21635d10db625",
+    "interface_four_cases_A100_20261024/data/C1/optimizer/history.json": "f3373d231217bfedeaba8536fb4553d7a45fca2ad7f80b315573c923a5f7a6d0",
+    "interface_four_cases_A100_20261024/data/C1/optimizer/latest.npz": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+    "interface_four_cases_A100_20261024/sources/job_1848629/interface_optimizer.py": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+    "interface_four_cases_A100_20261024/data/C1/display/length_series.npz": "43de0f82c7365b4ce31ab918e98ea4adf889e53e265c74e66102f171b808ffbc",
+    "interface_four_cases_A100_20261024/data/C1/sobolev_reference/rate/bound_control.npz": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/summary.json": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/slurm.out": "e65fa374dc5c68f44da401d6ef3d10ed4381f69a1fa9e216370e26063501069b",
+    "interface_four_cases_A100_20261024/data/C2/optimizer/summary.json": "8a5642eb2ca64b94a2d6d14320903b7166e14bc5bc707609371b2e19eb57640d",
+    "interface_four_cases_A100_20261024/data/C2/optimizer/history.json": "c89c87a11435f5330f055125e7600f3a0eecd86f67355313d833a294dd096de1",
+    "interface_four_cases_A100_20261024/data/C2/optimizer/latest.npz": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+    "interface_four_cases_A100_20261024/sources/job_1848630/interface_optimizer.py": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+    "interface_four_cases_A100_20261024/data/C2/display/length_series.npz": "07290d292f893cabb35cb8f070b17e43b844c9e0948b4b5d35a724ae08a7d573",
+    "interface_four_cases_A100_20261024/data/C2/sobolev_reference/rate/bound_control.npz": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/summary.json": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/slurm.out": "d4dcfe6714a6a586e440466a24bd9b43f284ba739f0d581524adf1d5c0b0ccca",
+    "interface_four_cases_A100_20261024/data/D1/optimizer/summary.json": "c7022c30bf8bcd3a5cb5a0455b436e9050371b98ec6ab6d7e64e1004dec41c2d",
+    "interface_four_cases_A100_20261024/data/D1/optimizer/history.json": "7851d1fd11878da51d035c2f2a3b051830acc6b544014adccad85b35f84690eb",
+    "interface_four_cases_A100_20261024/data/D1/optimizer/latest.npz": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+    "interface_four_cases_A100_20261024/sources/job_1848605/interface_optimizer.py": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+    "interface_four_cases_A100_20261024/data/D1/display/length_series.npz": "d58e61a7de2e1af74b89df6ad61ca4d0badf63ac44e0534f44a8841e9a1d23d6",
+    "interface_four_cases_A100_20261024/data/D1/sobolev_reference/rate/grid_and_controls.npz": "65ff4af0057f7cc31ce6b7c45b6ed254cce43aa5d0be05b72a0581b91950d33b",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836362/benchmark_summary.json": "4a6d47a6612723c480f89643f4d9d446f29224d943793c72b966119bcafd4910",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836362/slurm.out": "6eecc8acc56fa47d819107e6ea44e405a9c902a073ba2247512765fe9356021e",
+    "interface_four_cases_A100_20261024/data/D2/optimizer/summary.json": "83370a004da92b983451aaefed1db53c5a3bb618eacbf96e9ba04721976f9c81",
+    "interface_four_cases_A100_20261024/data/D2/optimizer/history.json": "d74eddb85ba56bd31ae79a0630941acc9647c6c8ef01286207652d79700de4da",
+    "interface_four_cases_A100_20261024/data/D2/optimizer/latest.npz": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c",
+    "interface_four_cases_A100_20261024/sources/job_1848606/interface_optimizer.py": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+    "interface_four_cases_A100_20261024/data/D2/display/length_series.npz": "ea47002d06e2d500b5fc3730b0e90315a7db361c7abb732f1fd2517608c313d2",
+    "interface_four_cases_A100_20261024/data/D2/sobolev_reference/rate/grid_and_controls.npz": "f3cd11ea9d9ddcc3ea21bd4f3907449ba4275e7bea91a3662717f3afd0f718c2",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836364/benchmark_summary.json": "1a2d234910d3033864456ab89378af515b45c630d96cfd01f396a5435f73967b",
+    "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836364/slurm.out": "2dd38781206a9d3bcadff731c8b796242dcd9aaf8b0be33a778abbfee5c2d27d",
+    "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/summary.json": "fb85a0da8bea0d8b3d2f9f975f37463979aab948652a6a45f5d6255ec9410cf5",
+    "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u1.npy": "22f5e81fad9176708583ad7c87972afbb2b5935d6e38bda5a75d46f7fb8dffe9",
+    "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u2.npy": "6093af725f69c1d4ba69e678e9cc1caa5bf9d02cd04ca14dc1f0a9719c39a2a9",
+    "tex/SISC-revision/audit/round3_20261002/section52_54_update_20261011/length_replay/returns/1837151/C1/length_series.npz": "4f3266dc110b82a2b62fe905620a1f2687a0aeadcfc4ccb00025dada3b6dc489",
+    "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/summary.json": "92d484a2588b7c2e092ee90bb70b2e15dca265d42de7112ad6f187a2ea91188d",
+    "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/controls.npy": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83",
+    "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/display/length_series.npz": "a403b74bc2b5fcd13cd3455b531a18d1246f47f42e3650832ef7e97b092e9eee"
+  },
+  "preserved_limitations": [
+    "All current interface outputs hit 100 updates above residual tolerance.",
+    "Old Sob counts without complete evidence remain null; fresh fixed-control reevaluation is not corrected optimization.",
+    "C2 old zero-change fallback is not stationarity; D1/D2 retain line-search failures after 12/22 accepted updates.",
+    "Reconstructed objective length and redistributed display length are distinct; no independent refinement is performed here.",
+    "No implicit or transport solve, reoptimization, manuscript edit, Git mutation or remote write."
+  ]
+}

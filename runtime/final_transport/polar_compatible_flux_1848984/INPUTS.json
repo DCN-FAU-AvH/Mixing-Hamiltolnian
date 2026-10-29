@@ -1,0 +1,82 @@
+{
+  "interface_D1": {
+    "control_file": "inputs/interface_D1.npy",
+    "control_file_sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+    "control_values_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+    "original_control_archive": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/outputs/run/optimization/latest.npz",
+    "original_control_archive_sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+    "base_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/outputs/run/rate",
+    "base_summary_sha256": "8f5d72538e69196a74a89c1f218d8156f1a257c5fcb2157bdd35cf83f4022c21",
+    "base_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "original_shape": [
+      5000,
+      2
+    ],
+    "T": 5.0,
+    "M": 5000,
+    "baseline_policy": "Reuse retained source-bound500/time1 full curve only; no rerun or optimizer change. New candidate changes face fluxes only.",
+    "baseline_curve": "baselines/interface_D1/complete_history.npz",
+    "baseline_curve_sha256": "0469fa164802d454ba398f5ba65a3a709b1c572ef60d870f0b26adff998484fe",
+    "baseline_summary": "baselines/interface_D1/summary.json"
+  },
+  "interface_D2": {
+    "control_file": "inputs/interface_D2.npy",
+    "control_file_sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e",
+    "control_values_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+    "original_control_archive": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/outputs/run/optimization/latest.npz",
+    "original_control_archive_sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c",
+    "base_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/outputs/run/rate",
+    "base_summary_sha256": "a6c2cfd28554c5ec0a792062ee2da125a2d1db3581e04c646a449e6b93ab0b56",
+    "base_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "original_shape": [
+      5000,
+      2
+    ],
+    "T": 5.0,
+    "M": 5000,
+    "baseline_policy": "Reuse retained source-bound500/time1 full curve only; no rerun or optimizer change. New candidate changes face fluxes only.",
+    "baseline_curve": "baselines/interface_D2/complete_history.npz",
+    "baseline_curve_sha256": "61ae2212b4a4f2f88f5cf4b1dab75dab5d34e80b2d3ef5e403be868daeda4ee4",
+    "baseline_summary": "baselines/interface_D2/summary.json"
+  },
+  "sobolev_D1": {
+    "control_file": "inputs/sobolev_D1.npy",
+    "control_file_sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+    "control_values_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+    "original_control_archive": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_technical_optimization_20261024/returns/1848480/files/outputs/reference_suite/sobolev_D1/grid_and_controls.npz",
+    "original_control_archive_sha256": "65ff4af0057f7cc31ce6b7c45b6ed254cce43aa5d0be05b72a0581b91950d33b",
+    "base_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_technical_optimization_20261024/returns/1848480/files/outputs/reference_suite/sobolev_D1",
+    "base_summary_sha256": "9ec48b70fc4db3d794174dded3995f76934dc4cfe0ae99c3cac10b015e69fdbf",
+    "base_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "original_shape": [
+      5000,
+      2
+    ],
+    "T": 5.0,
+    "M": 5000,
+    "baseline_policy": "Reuse retained source-bound500/time1 full curve only; no rerun or optimizer change. New candidate changes face fluxes only.",
+    "baseline_curve": "baselines/sobolev_D1/complete_history.npz",
+    "baseline_curve_sha256": "38f9c5ffe4e7b015e3382975b2b909e7beaa057b1dc8345f19f308132b4b92c7",
+    "baseline_summary": "baselines/sobolev_D1/summary.json"
+  },
+  "sobolev_D2": {
+    "control_file": "inputs/sobolev_D2.npy",
+    "control_file_sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef",
+    "control_values_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d",
+    "original_control_archive": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_technical_optimization_20261024/returns/1848480/files/outputs/reference_suite/sobolev_D2/grid_and_controls.npz",
+    "original_control_archive_sha256": "f3cd11ea9d9ddcc3ea21bd4f3907449ba4275e7bea91a3662717f3afd0f718c2",
+    "base_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_technical_optimization_20261024/returns/1848480/files/outputs/reference_suite/sobolev_D2",
+    "base_summary_sha256": "a802c9999fabedd641b2b4c7c5a5757b9c73dafff51e0171c2db1bee52b0642c",
+    "base_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "original_shape": [
+      5000,
+      2
+    ],
+    "T": 5.0,
+    "M": 5000,
+    "baseline_policy": "Reuse retained source-bound500/time1 full curve only; no rerun or optimizer change. New candidate changes face fluxes only.",
+    "baseline_curve": "baselines/sobolev_D2/complete_history.npz",
+    "baseline_curve_sha256": "7da1c04217deda972b457cc3c380f5ea59a8994a53af04809e172799563115ba",
+    "baseline_summary": "baselines/sobolev_D2/summary.json"
+  }
+}

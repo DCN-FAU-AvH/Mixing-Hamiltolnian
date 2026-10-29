@@ -1,0 +1,21 @@
+{
+  "case": "C2",
+  "observed_at_utc": "2026-10-10T13:01:09.393575+00:00",
+  "remote_archive": "ARCHIVED_MACHINE_PATH",
+  "remote_archive_bytes": 1625264887,
+  "extracted": {
+    "t.npy": {
+      "bytes": 8136,
+      "sha256": "3938bc0c08173a2e4282588eaf710a4cb3b14f5506eae95446b1a2631f5f5e55"
+    },
+    "mix_norm.npy": {
+      "bytes": 4132,
+      "sha256": "f7f9b4515779b79ecb951c0c569451bf552889b13198a0c8835427ad94aea3e7"
+    }
+  },
+  "full_archive_downloaded": false,
+  "theta_or_adjoint_members_read": false,
+  "remote_commands_executed": 0,
+  "PDE_solves": 0,
+  "refits": 0
+}

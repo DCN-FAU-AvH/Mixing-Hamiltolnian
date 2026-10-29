@@ -1,0 +1,757 @@
+{
+  "manuscript_title": "Hamiltonian Interface Dynamics for Reduced-Order Optimization of Incompressible Mixing",
+  "figures": [
+    {
+      "figure": "5.1",
+      "label": "fig:interface_cellular",
+      "case": "steady cellular",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/cellular/interface_t0.png",
+          "sha256": "9a9aeb62c6dfa2b67e87e742f980dca39279a23bf08447ffc8f79778bf04a96a",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/interface_t1.png",
+          "sha256": "404f6e1a22801c6d2cfa7dd8fdb874db4240d3cf100d71b0271b92b9302990ea",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/interface_t2.png",
+          "sha256": "a659a5bc8b47b0f091bb12cca7bb93cdc240808cab5708cdf5ecd98fa71bbf3c",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/interface_t3.png",
+          "sha256": "555dcef097c83426112a7df7c9587c739a47c65677b31012a08ee4bd98d4d2bb",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/interface_t4.png",
+          "sha256": "8c7e46ee87dd6509803e7b21693def25bd272b8ae18551007ab55f56b42ec6be",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/interface_t5.png",
+          "sha256": "da29746b3bd738613a5e6c218d2e77a5e51cea5dc9c18f31d56537c2d628eabf",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_t5.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.2",
+      "label": "fig:theta_cellular",
+      "case": "steady cellular",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/cellular/theta_t0.png",
+          "sha256": "9b819f0acdbc927cddb3f921494e1aa5b860198e5a1cae65ac1c1b4bc73226c3",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/theta_t1.png",
+          "sha256": "3dfd156ea67470a4a4321a3d764b6776d9076eca25f8eac46b08ffcab43a19ed",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/theta_t2.png",
+          "sha256": "6bc14a0090ea119c2d74853b6e369bc790c0db47356a27df33cc3cd73a0a94fe",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/theta_t3.png",
+          "sha256": "bc19371a591ede8411d19403e7f07604172acfe295bb5ee0a3062c0abdbb962e",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/theta_t4.png",
+          "sha256": "11412a0d61bb482ba645b83b305a572f825ac5d90e338c160ad57a8c01471c5b",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/theta_t5.png",
+          "sha256": "f6003b089f66f89846bd6424e0c768ed3effa0d2210242d66df7347229bf7213",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/theta_t5.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.3",
+      "label": "fig:cellular_mixnorm-length",
+      "case": "steady cellular",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/cellular/interface_length.png",
+          "sha256": "4f411dbec898dc61e9b528856b94b55c41163286de5864ee3a1edb6198a70924",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/cellular/mixnorm.png",
+          "sha256": "ce5fcd59364475453a5bf634adbc03c074165d31fa277e8c97bdd8c9d69a5d36",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/cellular/mixnorm.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.4",
+      "label": "fig:interface_Doswell",
+      "case": "steady Doswell",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/Doswell/interface_t0.png",
+          "sha256": "9dec52f23124ea4e5cb060e688e808cf12c14e9c3e1248e25bbea79f66f38520",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/interface_t1.png",
+          "sha256": "b53d3b7b7a3dffa8cb2b7c76b5034382af083807fe7f57aceadc5f4b4c3cde8b",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/interface_t2.png",
+          "sha256": "06cd4e69c892706c8a98ba45b105cc260a0ceb89a289bfc95c1fc6fef587f67f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/interface_t3.png",
+          "sha256": "68d136b5eb84690be94aec5267da93f64554c96591ffceed1502afe3722b66f3",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/interface_t4.png",
+          "sha256": "98a76e6e77fc173e59cb119b3a5bf839f3098f78533fcdf3c38cfc44f9e8dd5e",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/interface_t5.png",
+          "sha256": "b6c7ea0c7827363ce4093928f33ede1b6cc6a8552fe46d7f2b656d1cd9bee62b",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_t5.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.5",
+      "label": "fig:theta_Doswell",
+      "case": "steady Doswell",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/Doswell/theta_t0.png",
+          "sha256": "7677eddaf011d9ab8eb2d4e2a332bcc812652d0a8f26f1a40507b11095bd565f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/theta_t1.png",
+          "sha256": "78af4768e11714c3e0ee515ebf1e0ce8f77833d17580a3ffeacd431bff226cf2",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/theta_t2.png",
+          "sha256": "0189024d78ee6204d716ff683bfaf2763bb695ab235b9e6bfc34c17e021b19ca",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/theta_t3.png",
+          "sha256": "cdd91a2f01b0d6d014ad4e8652d41347be7cc100e78fa59a03aaaaefc55c9cab",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/theta_t4.png",
+          "sha256": "e00574d0f0c1389b05c34478b7aa800187f6f2a7e95f7281d3b25abd991ae316",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/theta_t5.png",
+          "sha256": "7ceffee7b527dc031d97d5b33e06be888f0662cf9edc03c88739c33c80765b5d",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/theta_t5.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.6",
+      "label": "fig:Doswell_mixnorm-length",
+      "case": "steady Doswell",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/Doswell/interface_length.png",
+          "sha256": "ad30ad30b774c969273d76bc6f23b7138c788979f0f626e25d59b7d9a0160a76",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/Doswell/mixnorm.png",
+          "sha256": "48ef9433feed8b829737b9d7fdbdd45af3632aa2103fdce6f3edc50d49a263ab",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/Doswell/mixnorm.png"
+        }
+      ],
+      "runtime": [],
+      "data": [],
+      "generator": [],
+      "scope": "Existing steady-flow illustration included as frozen manuscript PNGs; original snapshot/norm series not included as numerical arrays in this release. No independent reproduction from the small package claimed."
+    },
+    {
+      "figure": "5.7",
+      "label": "fig:interface_Cellular-1",
+      "case": "C1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t0.png",
+          "sha256": "ba8b4352a97466bf4cec8434bccbe3d56506b335575b1aa6febbae51c5f128ba",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t1.png",
+          "sha256": "20a43a30f01abce45053e3a38a06481d6bb0b99fbdf27562522abb844dd0f8a5",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t2.png",
+          "sha256": "72a45c510471d8e4e61ae10036f51999607a9cc87d234e60717c19d3b1db86f4",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t3.png",
+          "sha256": "76e78a4cc1475a8d323913525301714bcb28fc564340aea3b8eab8b99e29dae4",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t4.png",
+          "sha256": "8672539c84bd656f97facff80684650c62912b7bdda51a4c6a691712113919f0",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_t5.png",
+          "sha256": "5081b46db4908e867b1519fd6e141f4ddcb88ff1163c6225cc584854ec68151d",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/C1"
+      ],
+      "data": [
+        "data/controls/cartesian_C1.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.8",
+      "label": "fig:theta_Cellular-1",
+      "case": "C1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t0.png",
+          "sha256": "48c38a0cf5b839f4bcf9267ec62383f34ffe2d392d7277b57452d1a4d79cf0d2",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t1.png",
+          "sha256": "42ceedba57ebda33e3859f2f25d013b2e2165b65ca0590be8b4470c12a91aefa",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t2.png",
+          "sha256": "4b6ebf8389ee23ce6d6cdd93dd1229f9897de00a82aeb96b31aad191679af88c",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t3.png",
+          "sha256": "ca0b9b51c2e776b5dc7d362e0a0337e0786a0ceac49eaa0571e2997a91e2d1c4",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t4.png",
+          "sha256": "3622fbc36d47cae1e400001d0572429eab80a511ec4234d0583f56ef3271d6f2",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_theta_t5.png",
+          "sha256": "68386053676c34b2eb95ffb454b37805d23eb84ed54b326919d7bd7a9fce0bf9",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_theta_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/C1"
+      ],
+      "data": [
+        "data/controls/cartesian_C1.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.9",
+      "label": "fig:Cellular_1_mixnorm-length",
+      "case": "C1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_interface_length.png",
+          "sha256": "b0c5ea1c8d22844dbf1b5a50f0fd9470dc3a4d1304f7c89291b6421ff955aab0",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_mixnorm.png",
+          "sha256": "e55ebecba68a9038ed37f8aec968cc3a1ed8d34dcc282c512ceef47e27ea94a1",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_mixnorm.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_constant_controls.png",
+          "sha256": "79a622fbbcecf4998be8aefc8bf170dbd480dc2a13aa18d61aed4ac0b895917b",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_controls.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/C1",
+        "runtime/final_transport"
+      ],
+      "data": [
+        "data/evaluations/cartesian_C1",
+        "data/controls/cartesian_C1.npy",
+        "data/display/C1/length_series.npz"
+      ],
+      "generator": [
+        "tools/render_paper_mixnorms.py (panel b, exact paper style)",
+        "main.py --task saved (all control and length samples; alternate SVG style)"
+      ],
+      "scope": "Mix-norm panel independently regenerated from complete saved final transport curve; length is redistributed display geometry. The full material trajectory and geometry snapshot stacks are not packaged."
+    },
+    {
+      "figure": "5.10",
+      "label": "fig:Cellular_2_mixnorm-length",
+      "case": "C2",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_oscillatory_interface_length.png",
+          "sha256": "2b0a9f5d1865b0705f177f304bd5334ade3d1fd06e5e8ab15804baf9af730238",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_oscillatory_interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png",
+          "sha256": "de50521561e3b794471537b33cf8abe71b175aa9bd72d4118b1aa1a6acfbaceb",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/cellular_oscillatory_controls.png",
+          "sha256": "82a9f95c414b00b1e2d9ebcd7e80218eeba0fff71780a51e22541f5e5a123f73",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/cellular_oscillatory_controls.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/C2",
+        "runtime/final_transport"
+      ],
+      "data": [
+        "data/evaluations/cartesian_C2",
+        "data/controls/cartesian_C2.npy",
+        "data/display/C2/length_series.npz"
+      ],
+      "generator": [
+        "tools/render_paper_mixnorms.py (panel b, exact paper style)",
+        "main.py --task saved (all control and length samples; alternate SVG style)"
+      ],
+      "scope": "Mix-norm panel independently regenerated from complete saved final transport curve; length is redistributed display geometry. The full material trajectory and geometry snapshot stacks are not packaged."
+    },
+    {
+      "figure": "5.11",
+      "label": "fig:interface_Doswell-1",
+      "case": "D1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t0.png",
+          "sha256": "c9418955816025a1554d1948ac442a9e237ec824f02032b2133db51cca7dd4c0",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t1.png",
+          "sha256": "2b6ef2b036f83107f522c84ae7af802cea7400af4fcd688162c95463db412c44",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t2.png",
+          "sha256": "698aff026c7dc92c1e3a4ab46341366c9af11bdd72db61405531887de67dc68e",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t3.png",
+          "sha256": "596c4a08514dbf81f4fd18bf656d7d68c7584bc60238b2e474ab9f3c59b83e3f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t4.png",
+          "sha256": "3032314e551bbc5bf07a1901744f7773297a5b7bd13806f13682db6349fa0fea",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_t5.png",
+          "sha256": "542f14cb1f7c00a01c82c38e23a78d12d19b58fc3300ad69d9b6ee99c859ea0f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/D1"
+      ],
+      "data": [
+        "data/controls/polar_interface_D1.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.12",
+      "label": "fig:theta_Doswell-1",
+      "case": "D1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t0.png",
+          "sha256": "650bb2383546920aecc6add433faca7f852a1b4af919b7342c701338ffd0f65f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t1.png",
+          "sha256": "5f966d2142963ab55479f477ff1e7ce5491f2f1fcb9e8ec1ab12242f9f2e8b06",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t2.png",
+          "sha256": "2eaee1970a9546af753c7992e2791dc64df9c8f1fccfc23f0cdbfe9f5e567bca",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t3.png",
+          "sha256": "ecd17eb3ac77d9f4acf0eb23f022f856298cc00038ecfb5fee97582f04c98a08",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t4.png",
+          "sha256": "54086653ac8041bf687b8070177503f0edaf15f15830ec5c69160333314c8964",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_theta_t5.png",
+          "sha256": "f425ee83f0b5781c2764cce0d78bb99e3aa2ea302e19583589cab277256aae33",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_theta_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/D1"
+      ],
+      "data": [
+        "data/controls/polar_interface_D1.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.13",
+      "label": "fig:Doswell_1_mixnorm-length",
+      "case": "D1",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_interface_length.png",
+          "sha256": "2e9e5441972cc4848a352a6b912cc2f0313103cf52b6c31d8fd320558cd1fbe8",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_mixnorm.png",
+          "sha256": "cc29402575c79b93fb521a1a2b15c5c53ce5a8c88b01d8b6dea0f6fc77492eb3",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_mixnorm.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_constant_controls.png",
+          "sha256": "9bc1f07c5d4b57f4c2db2e91199e3b9cf854f49aec568774b562d6604bb3c931",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_controls.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/D1",
+        "runtime/final_transport"
+      ],
+      "data": [
+        "data/evaluations/polar_interface_D1",
+        "data/controls/polar_interface_D1.npy",
+        "data/display/D1/length_series.npz"
+      ],
+      "generator": [
+        "tools/render_paper_mixnorms.py (panel b, exact paper style)",
+        "main.py --task saved (all control and length samples; alternate SVG style)"
+      ],
+      "scope": "Mix-norm panel independently regenerated from complete saved final transport curve; length is redistributed display geometry. The full material trajectory and geometry snapshot stacks are not packaged."
+    },
+    {
+      "figure": "5.14",
+      "label": "fig:Doswell_2_mixnorm-length",
+      "case": "D2",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_oscillatory_interface_length.png",
+          "sha256": "abe62f382b0e86cf1e8a0fab8cd344549f7a6e05b7fb28ac5a94cd2e7502d494",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_oscillatory_interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png",
+          "sha256": "9d9ee675b57804392da44b0b1d20c6516ba4773249aa902e472ac22a6e0b05ad",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_results_20261011/doswell_oscillatory_controls.png",
+          "sha256": "c8d04111ff5871b0ae723a5f0ff84960ce85220b20721d872814787e363844c2",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_results_20261011/doswell_oscillatory_controls.png"
+        }
+      ],
+      "runtime": [
+        "runtime/original_interface/D2",
+        "runtime/final_transport"
+      ],
+      "data": [
+        "data/evaluations/polar_interface_D2",
+        "data/controls/polar_interface_D2.npy",
+        "data/display/D2/length_series.npz"
+      ],
+      "generator": [
+        "tools/render_paper_mixnorms.py (panel b, exact paper style)",
+        "main.py --task saved (all control and length samples; alternate SVG style)"
+      ],
+      "scope": "Mix-norm panel independently regenerated from complete saved final transport curve; length is redistributed display geometry. The full material trajectory and geometry snapshot stacks are not packaged."
+    },
+    {
+      "figure": "5.15",
+      "label": "fig:interface_Cellular-N4",
+      "case": "N4",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t0.png",
+          "sha256": "085d0b5e94e52c70d70a1d6df4c32af77fc2cc7d42af8a68c30950f1425b01a8",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t1.png",
+          "sha256": "ffae8c94292e692b39b1402d1a3c8fb65e8f9c6c05addc96fce0b48292e7235b",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t2.png",
+          "sha256": "f403d570e2fb984a669521a0745e4a5574999b5d25f89427115db3fcdd628058",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t3.png",
+          "sha256": "c7536fd3c68ef8dc5ff072f3893f3ddb4e1a9f4847455da175dfc036288f1273",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t4.png",
+          "sha256": "519904fc1519446d32376d6c662c1a49b52a5c71b15e78e8315d2063a72d9455",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_t5.png",
+          "sha256": "b2c3df81f6637cbbcf8b07bad852688bdc990ff39a7c0b39f79d12eaceae0b2e",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/historical_N4"
+      ],
+      "data": [
+        "data/controls/historical_N4.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.16",
+      "label": "fig:theta_Cellular-N4",
+      "case": "N4",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t0.png",
+          "sha256": "24bfa5d6f585fcd32c15d865b69d3b463726e8e64edde8b2e2fef6d486c6ebb5",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t0.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t1.png",
+          "sha256": "ba3b8b744b85165bc210971eaacd3f7217e822f4c4a4c47b33c81964f60218cc",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t1.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t2.png",
+          "sha256": "d802e31bcc92530a2077be1abc5cb0650975ec8d1970e0fac36885c5f2147724",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t2.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t3.png",
+          "sha256": "7f9228e9c05fcae33787318f822455c40149174d18a6a7adb78704c8869df013",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t3.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t4.png",
+          "sha256": "c3e65a357f1180d487a88ca11d3c116c0921d494341e19fd358465785d36bf3e",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t4.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_theta_t5.png",
+          "sha256": "4fd127a740632f7fa1e98d26b480af8e29e928dcd0172df8a462b0f7a24e3e7f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_theta_t5.png"
+        }
+      ],
+      "runtime": [
+        "runtime/historical_N4"
+      ],
+      "data": [
+        "data/controls/historical_N4.npy"
+      ],
+      "generator": [
+        "figures/style/render_paper.py (historical style source; offline dataset dependencies not included)"
+      ],
+      "scope": "Existing cached visualization included as frozen manuscript PNGs; scalar panels use backward characteristics, not saved finite-volume theta. Snapshot arrays not included; no snapshot recomputation claimed."
+    },
+    {
+      "figure": "5.17",
+      "label": "fig:Cellular_N4_mixnorm-length",
+      "case": "N4",
+      "manuscript_assets": [
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_interface_length.png",
+          "sha256": "8a29b45e637488436b5d07c44ee9229e112e4cf430917ed5343fb1184164488f",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_interface_length.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_mixnorm.png",
+          "sha256": "7eb43c576e30777ac3d3addedd73b259656d83f5e83831dd4678a97f8274f3d8",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_mixnorm.png"
+        },
+        {
+          "path_in_manuscript": "images/revision/current_n4_20261011/cellular_n4_controls.png",
+          "sha256": "32d13b8142b73326f3107d91ef40dd31cd0b61462aa82379fd8dbdbed943b113",
+          "included_in_package": true,
+          "package_path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_controls.png"
+        }
+      ],
+      "runtime": [
+        "runtime/historical_N4",
+        "runtime/final_transport"
+      ],
+      "data": [
+        "data/evaluations/historical_N4",
+        "data/controls/historical_N4.npy",
+        "data/historical_N4/display_length_series.npz"
+      ],
+      "generator": [
+        "tools/render_paper_mixnorms.py (panel b, exact paper style)",
+        "main.py --task saved (all control and length samples; alternate SVG style)"
+      ],
+      "scope": "Mix-norm panel independently regenerated from complete saved final transport curve; length is redistributed display geometry. The full material trajectory and geometry snapshot stacks are not packaged."
+    }
+  ],
+  "table_1": {
+    "source": "data/RELEASE_DATA.json (original optimizer timing and final transport fits)",
+    "generator": "tools/reproduce_table1.py",
+    "source_qualifications": "Timing scopes/stopping/constraints differ. All four interface controls are UPDATE_LIMIT_UNCONVERGED. Rates use final evaluations."
+  }
+}

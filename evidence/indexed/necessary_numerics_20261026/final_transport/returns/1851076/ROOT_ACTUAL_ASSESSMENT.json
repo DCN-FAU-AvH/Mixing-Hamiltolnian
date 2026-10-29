@@ -1,0 +1,89 @@
+{
+  "status": "ROOT_AND_INDEPENDENT_SCOPED_TRANSPORT_VERIFIED",
+  "checked_utc": "2026-10-26T19:01:20.628232+00:00",
+  "job": "1851076",
+  "collection": {
+    "files": 818,
+    "bytes": 17815534442,
+    "downloaded_once": true
+  },
+  "frozen_checker_checks": 1261,
+  "extended_checker_checks": 6476,
+  "independent_counts": {
+    "polar_norm": 50010,
+    "polar_accepted_CN": 70000,
+    "polar_attempts": 70134,
+    "polar_restarts": 134,
+    "retained_restart_endpoints": 268,
+    "Cartesian_norm": 6006,
+    "Cartesian_projection": 6000,
+    "Cartesian_transport": 41238
+  },
+  "saved_field_reconstruction": {
+    "saved_norm_fields": 96,
+    "saved_CN_equations": 70,
+    "max_independent_polar_norm_residual": 1.4331619882443785e-10,
+    "max_independent_Cartesian_norm_residual": 6.834446293131075e-11,
+    "max_independent_CN_residual": 9.873961390713698e-11,
+    "max_independent_norm_value_difference": 5.551115123125783e-17
+  },
+  "comparison_counts": {
+    "curves": 28,
+    "refinements": 16,
+    "initial_vs_returned": 4,
+    "checks": 629
+  },
+  "source_stage_sha256": "77487846377cd6b004decc3d84bb7795c5afaffb7e4313571b5f9260bcbdb7bb",
+  "source_candidate_sha256": "d9b91f1d2f840fcb0956514ee7e473b392f96e6ebf0cddf23ca5877cbedb84d1",
+  "Slurm": [
+    "1851076",
+    "a100finaltransport1026a_candidate_run_final_transport_gpu",
+    "COMPLETED",
+    "2026-10-26T16:54:55",
+    "2026-10-26T16:55:15",
+    "2026-10-26T18:24:55",
+    "tg091",
+    "a100",
+    "0:0",
+    "01:29:40"
+  ],
+  "suite_seconds": 5312.757303621038,
+  "new_optimization": false,
+  "protected_files_unchanged": 433,
+  "evidence_sha256": {
+    "final_transport/returns/1851076/collection_verification.json": "39dc9df2a177bd79130fa4ba863724f1fc2b4c29e3d869a7c36cbbb7b6cf6d02",
+    "final_transport/returns/1851076/independent_extended_return.json": "52aeff189c30d587965889122c01a39d489ba126024bb4a331b21a2bcb73ee77",
+    "final_transport/returns/1851076/actual_review.json": "d95be0f7353c770183fe94685f4f2dbc9bc2d92e806f990822a6b46a70f69b07",
+    "final_transport/actual_comparison_1851076.json": "14808d7bd2297b3a8050fb01612715f676a8a39d93eb5c639c43705ce974c9f6"
+  },
+  "claims": [
+    {
+      "status": "COMPUTATIONAL",
+      "claim": "All16 new fixed-control trajectories completed with original logged criteria; independent saved-equation checks passed.",
+      "scope": "96norm fields and70 acceptedCN equations, not every field at every step."
+    },
+    {
+      "status": "COMPUTATIONAL",
+      "claim": "12 prior curves reused and16 new curves fitted on unchanged full intervals without discarding samples."
+    },
+    {
+      "status": "COMPUTATIONAL",
+      "claim": "Initial-to-returned IF terminal norm improves forC1,D1,D2; C2 increases6.680291387%. C2 full fitted rate nevertheless increases."
+    },
+    {
+      "status": "COMPUTATIONAL",
+      "claim": "All134 rejected intermediate polarCN attempts and268 restart endpoint records preserved; no tolerance or total iteration cap change."
+    }
+  ],
+  "limitations": [
+    "Local collection inventory is not an independent remote checksum; runtime output-declared hashes are separately verified.",
+    "Offline equation/norm reconstruction covers 96 saved norm fields and 70 accepted CN equations, not every timestep.",
+    "All failed restarted endpoints are retained and inventoried, but their field equations are not all independently reconstructed.",
+    "Projection/CFL and other full-time equation behavior rely on pinned source and runtime diagnostics.",
+    "The existing extended audit is supplemental evidence; it was read, not executed again.",
+    "No continuous-error/convergence, whole-gradient, stationarity, optimization-cost or manuscript claim.",
+    "This fixed-control audit does not revise original optimizer stopping states.",
+    "C1 initial-gradient and N4 directional failures remain unresolved and are not altered by transport verification.",
+    "All grid/time differences are finite resolution sensitivities, not certified continuum errors."
+  ]
+}

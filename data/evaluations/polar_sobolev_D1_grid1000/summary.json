@@ -1,0 +1,156 @@
+{
+  "status": "COMPLETE_VERIFIED",
+  "completed": true,
+  "verified": true,
+  "label": "sobolev_D1",
+  "slurm_job_id": "1851076",
+  "control_path": "ARCHIVED_MACHINE_PATH",
+  "control_key": "control",
+  "wrapper_sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+  "fast_norm_sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+  "torch_version": "2.8.0+cu128",
+  "numpy_version": "1.26.4",
+  "scipy_version": "1.13.1",
+  "cuda_version": "12.8",
+  "budget_seconds": 19940.0,
+  "dimensions": {
+    "Nr": 1000,
+    "Nphi": 1000,
+    "R": 0.5,
+    "T": 5.0,
+    "steps": 5000,
+    "dt": 0.001,
+    "dtype": "float64"
+  },
+  "refinement": {
+    "time_factor": 1,
+    "original_macro_steps": 5000,
+    "actual_cn_steps": 5000,
+    "same_control_each_half_step": true,
+    "macro_sampling_unchanged": true
+  },
+  "new_optimizer_calls": 0,
+  "new_gradient_calls": 0,
+  "new_adjoint_calls": 0,
+  "initial_scalar": "tanh(R*sin(Phi)/0.01)",
+  "controls": "u[k] without interpolation or rescaling",
+  "advection_policy": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+  "flux_adapter_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+  "flux_quadrature_order": 32,
+  "candidate_manifest_sha256": "997c6714ad77d718740e2e3af0e46669213c8b83864951e5ae8e1d4af44616c4",
+  "transform_manifest_sha256": "d9d713bd93882ed787ba40382c03c11f61ef0094f15453a32d4c13ce5f0b92cd",
+  "transport": {
+    "tolerance": 1e-10,
+    "maxiter": 300,
+    "x0": "theta_old",
+    "equation": "Original frozen CN"
+  },
+  "norm": {
+    "eps": 1e-08,
+    "residual_tolerance": 1e-08,
+    "solver": "CPU FastPolarNorm",
+    "primary_value": "Original GPU area inner product; returned eta is not altered",
+    "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+  },
+  "predeclared_snapshots": [
+    0,
+    1000,
+    2000,
+    3000,
+    4000,
+    5000
+  ],
+  "fit_interval": [
+    0.0,
+    5.0
+  ],
+  "partial_fits_prohibited": true,
+  "cn_calls_attempted": 5000,
+  "cn_calls_completed": 5000,
+  "norm_calls_attempted": 5001,
+  "norm_calls_returned": 5001,
+  "norm_failure_frames": [],
+  "last_state_frame": 5000,
+  "last_state_time": 5.0,
+  "last_state_completed_substeps": 5000,
+  "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+  "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+  "elapsed_seconds": 1230.2030260189786,
+  "norm_frames_recorded": 5001,
+  "norm_failure_count": 0,
+  "signal": null,
+  "gpu": {
+    "name": "NVIDIA A100-SXM4-40GB",
+    "capability": [
+      8,
+      0
+    ],
+    "total_memory": 42436526080
+  },
+  "evaluation_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+  "original_source_manifest_sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+  "control_file_sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+  "control_values_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+  "flux_trace_diagnostics": [
+    {
+      "origin_trace_spread_before_assignment": 0.0,
+      "outer_trace_max_before_assignment": 0.0,
+      "radial_cells": 1000,
+      "angular_cells": 1000,
+      "quadrature_order": 32,
+      "continuum_basis": "smooth zero-trace Doswell streamfunction"
+    },
+    {
+      "origin_trace_spread_before_assignment": 0.0,
+      "outer_trace_max_before_assignment": 0.0,
+      "radial_cells": 1000,
+      "angular_cells": 1000,
+      "quadrature_order": 32,
+      "continuum_basis": "smooth zero-trace Doswell streamfunction"
+    }
+  ],
+  "flux_algebra": {
+    "A1": {
+      "max_abs_A_one": 0.0,
+      "roundoff_units": 0.0,
+      "max_abs_mass_column": 0.0,
+      "max_abs_weighted_skew": 0.0
+    },
+    "A2": {
+      "max_abs_A_one": 7.105427357601002e-14,
+      "roundoff_units": 1.478124379942342,
+      "max_abs_mass_column": 8.131516293641283e-20,
+      "max_abs_weighted_skew": 4.0657581468206416e-20
+    }
+  },
+  "fast_original_grid_comparison": {
+    "matrix_max_abs_difference": 5.587935447692871e-09,
+    "area_max_abs_difference": 4.235164736271502e-22,
+    "qualification": "Diagnostic only; every returned eta is additionally tested against the original GPU matrix/RHS"
+  },
+  "setup_seconds": 17.987614874029532,
+  "gpu_memory": {
+    "free_bytes": 41067020288,
+    "total_bytes": 42436526080,
+    "peak_allocated": 673721856,
+    "peak_reserved": 832569344
+  },
+  "last_completed_substep": 0,
+  "fit_status": "FULL_INTERVAL_ONLY",
+  "rate_full_primary": {
+    "first_frame": 0,
+    "last_frame": 5000,
+    "points": 5001,
+    "interval": [
+      0.0,
+      5.0
+    ],
+    "rate": 0.42235798308005257,
+    "slope": -0.42235798308005257,
+    "intercept": -1.6317038161631097,
+    "R_squared": 0.799507615346326,
+    "verified": true,
+    "qualification": "VERIFIED_FULL_CURVE",
+    "curve": "Original GPU area inner product of FastPolarNorm returned eta and original mean-free RHS"
+  }
+}

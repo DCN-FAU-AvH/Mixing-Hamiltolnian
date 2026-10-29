@@ -1,0 +1,206 @@
+{
+  "status": "PASS_READ_ONLY_REUSE_BINDING",
+  "checks": [
+    {
+      "name": "Sob original numerical source unchanged checked_cartesian_transport.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged refinement_transport.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged fast_cartesian_norm.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged n4_scalar.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged original_runtime/scalar_report.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged original_runtime/shared_cartesian/FONC_mixnorm.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged original_runtime/shared_cartesian/mix_norm.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged original_runtime/shared_cartesian/tools.py",
+      "passed": true
+    },
+    {
+      "name": "Sob original numerical source unchanged original_runtime/shared_cartesian/__init__.py",
+      "passed": true
+    },
+    {
+      "name": "SobC1 exactly original 1000 rows/final clipping",
+      "passed": true
+    },
+    {
+      "name": "SobC1/base500 raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC1/base500 source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC1/base500 complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "SobC1 coarse chained original strict evaluation",
+      "passed": true
+    },
+    {
+      "name": "SobC1 coarse exact original curve",
+      "passed": true
+    },
+    {
+      "name": "SobC1/dt_half raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC1/dt_half source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC1/dt_half complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "SobC1/grid1000 raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC1/grid1000 source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC1/grid1000 complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "SobC2 exactly original 1000 rows/final clipping",
+      "passed": true
+    },
+    {
+      "name": "SobC2/base500 raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC2/base500 source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC2/base500 complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "SobC2 coarse chained original strict evaluation",
+      "passed": true
+    },
+    {
+      "name": "SobC2 coarse exact original curve",
+      "passed": true
+    },
+    {
+      "name": "SobC2/dt_half raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC2/dt_half source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC2/dt_half complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "SobC2/grid1000 raw control identity",
+      "passed": true
+    },
+    {
+      "name": "SobC2/grid1000 source closure exact",
+      "passed": true
+    },
+    {
+      "name": "SobC2/grid1000 complete positive curve",
+      "passed": true
+    },
+    {
+      "name": "C1 entire saved initial artifact bitwise copied",
+      "passed": true
+    },
+    {
+      "name": "C1 original saved file binding",
+      "passed": true
+    },
+    {
+      "name": "C1 original saved control value binding",
+      "passed": true
+    },
+    {
+      "name": "C2 entire saved initial artifact bitwise copied",
+      "passed": true
+    },
+    {
+      "name": "C2 original saved file binding",
+      "passed": true
+    },
+    {
+      "name": "C2 original saved control value binding",
+      "passed": true
+    },
+    {
+      "name": "D1 entire saved initial artifact bitwise copied",
+      "passed": true
+    },
+    {
+      "name": "D1 original saved file binding",
+      "passed": true
+    },
+    {
+      "name": "D1 original saved control value binding",
+      "passed": true
+    },
+    {
+      "name": "D2 entire saved initial artifact bitwise copied",
+      "passed": true
+    },
+    {
+      "name": "D2 original saved file binding",
+      "passed": true
+    },
+    {
+      "name": "D2 original saved control value binding",
+      "passed": true
+    },
+    {
+      "name": "1848984 stored collection complete",
+      "passed": true,
+      "collection_sha256": "1d80bb6915661bbccdbb571f1a36bb15dd3fe920dd5934627af2cbc913f97f3a"
+    },
+    {
+      "name": "1849000 stored collection complete",
+      "passed": true,
+      "collection_sha256": "1210befd635817a1b0b70b0084c50d2c7808f729a4555c6cc593b714c23f75a4"
+    },
+    {
+      "name": "1848962 stored collection complete",
+      "passed": true,
+      "collection_sha256": "667f3fdaf07c129dc1f3109dd94e76547ae9bcfc21819267bdd1c4f7aa1eb517"
+    },
+    {
+      "name": "1848681 stored collection complete",
+      "passed": true,
+      "collection_sha256": "fcbed74d411416f4d88abbec036d9e5fe786516984c02cfac98715eb5f6f143d"
+    }
+  ],
+  "scope": "Source identity, saved scalar curve completeness, exact control and physical time-map provenance. No new evolution. Actual old successful source-bound diagnostics retained; not a continuous accuracy certificate."
+}

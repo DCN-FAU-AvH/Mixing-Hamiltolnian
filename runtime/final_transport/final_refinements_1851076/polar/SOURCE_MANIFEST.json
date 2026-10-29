@@ -1,0 +1,109 @@
+{
+  "scope": "Final compatible polar fixed controls; source-bound minimal refinements and initial baselines",
+  "files": {
+    "INPUTS.json": {
+      "sha256": "4cd52587b494fd74ed2c89c8b2559733119147be5278dc706dc751929fbe8c79",
+      "bytes": 7105
+    },
+    "TRANSFORM_MANIFEST.json": {
+      "sha256": "091d591d8df6f4db29068d28be29131a402b0d405ab744cb5e5bc31118e25363",
+      "bytes": 1981
+    },
+    "compatible_polar_flux.py": {
+      "sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+      "bytes": 7521
+    },
+    "eval_runtime/SOURCE_MANIFEST.json": {
+      "sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+      "bytes": 1713
+    },
+    "eval_runtime/checked_polar_bicgstab.py": {
+      "sha256": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa",
+      "bytes": 18622
+    },
+    "eval_runtime/ima_mix_norm_polar.py": {
+      "sha256": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93",
+      "bytes": 4412
+    },
+    "eval_runtime/original_source_manifest.json": {
+      "sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+      "bytes": 8254
+    },
+    "eval_runtime/reference_entry.py": {
+      "sha256": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070",
+      "bytes": 42124
+    },
+    "eval_runtime/utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "eval_runtime/utils/operators_polar.py": {
+      "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+      "bytes": 3755
+    },
+    "eval_runtime/utils/tools_polar.py": {
+      "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+      "bytes": 5566
+    },
+    "eval_runtime/utils/util.py": {
+      "sha256": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f",
+      "bytes": 5783
+    },
+    "fast_polar_norm.py": {
+      "sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+      "bytes": 9314
+    },
+    "inputs/initial_D1/control.npz": {
+      "sha256": "88f8f9227f70dfde9c519bc574fc8a25b17f00b311e9929a1b46f0d35fdb8abd",
+      "bytes": 241060
+    },
+    "inputs/initial_D1/source_summary.json": {
+      "sha256": "cd30a4ee6d820a4521d37e34e98bd019bb0ebac8bf412f1945f90aab3bf31567",
+      "bytes": 157932
+    },
+    "inputs/initial_D2/control.npz": {
+      "sha256": "21e1e98f095b445ecc9929c30ff47cf1656c32ebe052e47edb1aa358d63c2bc6",
+      "bytes": 241060
+    },
+    "inputs/initial_D2/source_summary.json": {
+      "sha256": "9daf27234f3e42725135a323c4700098c31ec7fa04662a24229bdbbf6ad985bc",
+      "bytes": 128687
+    },
+    "inputs/interface_D1.npy": {
+      "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+      "bytes": 80128
+    },
+    "inputs/interface_D2.npy": {
+      "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e",
+      "bytes": 80128
+    },
+    "inputs/sobolev_D1.npy": {
+      "sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+      "bytes": 80128
+    },
+    "inputs/sobolev_D2.npy": {
+      "sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef",
+      "bytes": 80128
+    },
+    "return_inventory.py": {
+      "sha256": "0396f4e0e5b9935d6f24b9d23661060b306e158930991b9f69d15d9c2903e1c4",
+      "bytes": 1361
+    },
+    "run_compatible_rate.py": {
+      "sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+      "bytes": 30553
+    },
+    "run_known_solution.py": {
+      "sha256": "f1b1db257e31520fdb2542441196cb54ef996d46dc1a9c4efdde42835eda4609",
+      "bytes": 8290
+    },
+    "supplement_guard.py": {
+      "sha256": "6b255eee9323ac3505fefdcbb491f081cb1f07ba463ec4c20492aa53a15126ba",
+      "bytes": 137
+    },
+    "verify_known_solution.py": {
+      "sha256": "2f27ef5c505060312560035611ce771cc5d9245d5a97c20df9d2b59bbc3c55d7",
+      "bytes": 5598
+    }
+  }
+}

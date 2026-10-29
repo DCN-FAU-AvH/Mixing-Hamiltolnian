@@ -1,0 +1,99 @@
+{
+  "status": "ALL_TESTS_EXECUTED_NOT_NUMERICALLY_CERTIFIED",
+  "slurm_job_id": "1848962",
+  "order": [
+    "D1",
+    "D2",
+    "C1",
+    "C2"
+  ],
+  "global_budget_seconds": 80000.0,
+  "case_budget_seconds": 20000.0,
+  "runs": [
+    {
+      "case": "D1",
+      "command": [
+        "ARCHIVED_MACHINE_PATH",
+        "ARCHIVED_MACHINE_PATH",
+        "--case",
+        "D1",
+        "--out",
+        "ARCHIVED_MACHINE_PATH",
+        "--budget",
+        "20000.0"
+      ],
+      "budget_seconds": 20000.0,
+      "status": "PROCESS_FINISHED",
+      "exit_code": 0,
+      "process_wall_seconds": 890.9500576560094,
+      "summary_sha256": "fc7d157eb7e61361cf90ba197fd43e51ea7a0476a46f2ae8e631623e0f16705e",
+      "child_status": "COMPLETED_TESTS_NOT_CERTIFIED",
+      "completed_tests": true
+    },
+    {
+      "case": "D2",
+      "command": [
+        "ARCHIVED_MACHINE_PATH",
+        "ARCHIVED_MACHINE_PATH",
+        "--case",
+        "D2",
+        "--out",
+        "ARCHIVED_MACHINE_PATH",
+        "--budget",
+        "20000.0"
+      ],
+      "budget_seconds": 20000.0,
+      "status": "PROCESS_FINISHED",
+      "exit_code": 0,
+      "process_wall_seconds": 898.359400766989,
+      "summary_sha256": "96c519e1277a9bd0910dadb87858ee76e4de2702a5033a5ab6ede05653f97d79",
+      "child_status": "COMPLETED_TESTS_NOT_CERTIFIED",
+      "completed_tests": true
+    },
+    {
+      "case": "C1",
+      "command": [
+        "ARCHIVED_MACHINE_PATH",
+        "ARCHIVED_MACHINE_PATH",
+        "--case",
+        "C1",
+        "--out",
+        "ARCHIVED_MACHINE_PATH",
+        "--budget",
+        "20000.0"
+      ],
+      "budget_seconds": 20000.0,
+      "status": "PROCESS_FINISHED",
+      "exit_code": 0,
+      "process_wall_seconds": 171.16210021902225,
+      "summary_sha256": "991f8306a2e291e583f3bd71bb8d30f9a347290629456e95d8cb943ee4d0e48a",
+      "child_status": "COMPLETED_TESTS_NOT_CERTIFIED",
+      "completed_tests": true
+    },
+    {
+      "case": "C2",
+      "command": [
+        "ARCHIVED_MACHINE_PATH",
+        "ARCHIVED_MACHINE_PATH",
+        "--case",
+        "C2",
+        "--out",
+        "ARCHIVED_MACHINE_PATH",
+        "--budget",
+        "20000.0"
+      ],
+      "budget_seconds": 20000.0,
+      "status": "PROCESS_FINISHED",
+      "exit_code": 0,
+      "process_wall_seconds": 162.5000636750192,
+      "summary_sha256": "a9cec73a5e0649db1a4b6763e6584c827d56c371518789da291d6d993e8fd2c3",
+      "child_status": "COMPLETED_TESTS_NOT_CERTIFIED",
+      "completed_tests": true
+    }
+  ],
+  "no_optimizer": true,
+  "no_transport": true,
+  "no_retries": true,
+  "source_manifest_sha256": "a325402c2be3fac0540ad92dcdb9cf9145f5074bf7b9a11520b8953853817fe4",
+  "elapsed_seconds": 2124.596029834007
+}

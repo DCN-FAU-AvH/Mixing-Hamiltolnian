@@ -1,0 +1,20 @@
+{
+  "job_id": "1851090",
+  "source_manifest_sha256": "ff0324d8433c3bb3b39ded8284c775450714f14c34e535b283f0121a71f3f646",
+  "status": "TWO_VARIANTS_COMPLETED_NOT_CERTIFIED",
+  "variants": [
+    {
+      "markers": 400000,
+      "repeat": 1,
+      "status": "PROCESS_COMPLETED",
+      "returncode": 0
+    },
+    {
+      "markers": 400000,
+      "repeat": 2,
+      "status": "PROCESS_COMPLETED",
+      "returncode": 0
+    }
+  ],
+  "seconds": 67.56494431599276
+}

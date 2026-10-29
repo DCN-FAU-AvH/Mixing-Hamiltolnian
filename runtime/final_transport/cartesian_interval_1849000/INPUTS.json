@@ -1,0 +1,118 @@
+{
+  "C1": {
+    "case": "C1",
+    "modes": 2,
+    "control": "baselines/C1/bound_control.npz",
+    "curve": "baselines/C1/curve.npz",
+    "summary": "baselines/C1/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848638/files/outputs/interface_C1",
+    "source_control_provenance": {
+      "kind": "explicit_control",
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "key": "control",
+      "bytes": 49060,
+      "array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "bound_control_file_sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+      "l2": 1.3660194811585298,
+      "max_abs": 1.5154694874342682,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    },
+    "authorized_current_checkpoint": {
+      "path": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/outputs/optimization/latest.npz",
+      "file_sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "array_equal_to_bound_control": true
+    },
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681"
+  },
+  "C2": {
+    "case": "C2",
+    "modes": 2,
+    "control": "baselines/C2/bound_control.npz",
+    "curve": "baselines/C2/curve.npz",
+    "summary": "baselines/C2/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848639/files/outputs/interface_C2",
+    "source_control_provenance": {
+      "kind": "explicit_control",
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+      "key": "control",
+      "bytes": 49060,
+      "array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "bound_control_file_sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+      "l2": 1.002944916702027,
+      "max_abs": 1.0004511100347235,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    },
+    "authorized_current_checkpoint": {
+      "path": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/outputs/optimization/latest.npz",
+      "file_sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+      "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "array_equal_to_bound_control": true
+    },
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681"
+  },
+  "N2": {
+    "case": "N2",
+    "job_id": "1836559",
+    "modes": 2,
+    "control": "baselines/N2/bound_control.npz",
+    "curve": "baselines/N2/curve.npz",
+    "summary": "baselines/N2/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "old_FV_theta_available": false,
+    "control_array_sha256": "926da6199143e702a87dd1c225884ff6289e3c3160839b0fade31a0da271174a",
+    "source_directory": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559",
+    "original_members": {
+      "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u1.npy": "22f5e81fad9176708583ad7c87972afbb2b5935d6e38bda5a75d46f7fb8dffe9",
+      "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u2.npy": "6093af725f69c1d4ba69e678e9cc1caa5bf9d02cd04ca14dc1f0a9719c39a2a9",
+      "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/t.npy": "3938bc0c08173a2e4282588eaf710a4cb3b14f5506eae95446b1a2631f5f5e55",
+      "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/mix_norm.npy": "6aabb83ea17213b6f88ffd844dcaeea0d3ab83fa63d06986e5d3b1c73eec3c48"
+    },
+    "source_freeze": {
+      "file": "historical_provenance/N2_source_freeze.json",
+      "original_path": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/c1_source_freeze.json",
+      "sha256": "838546ef6727fe260d66c1471fb74bcb2bf4ef9b89abe6bfbb3e3e6104fdbb51"
+    },
+    "historical_common_runtime_identical_to_frozen_current": true,
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681"
+  },
+  "N4": {
+    "case": "N4",
+    "job_id": "1837158",
+    "modes": 4,
+    "control": "baselines/N4/bound_control.npz",
+    "curve": "baselines/N4/curve.npz",
+    "summary": "baselines/N4/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "old_FV_theta_available": false,
+    "control_array_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426",
+    "source_directory": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158",
+    "original_members": {
+      "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/controls.npy": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83",
+      "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/data.npz": "7ef727d07f53dbf88ddd7cc9af11809fcca55c22535623f42e9576cf93ab1c6b"
+    },
+    "source_freeze": {
+      "file": "historical_provenance/N4_source_freeze.json",
+      "original_path": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/source_freeze.json",
+      "sha256": "fdb9c06b86300e101da015f1b353111453ab4f3beae6e66b712165d3e6662985"
+    },
+    "historical_common_runtime_identical_to_frozen_current": true,
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681"
+  }
+}

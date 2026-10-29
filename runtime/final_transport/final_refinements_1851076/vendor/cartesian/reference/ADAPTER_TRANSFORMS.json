@@ -1,0 +1,26 @@
+{
+  "original_file": "checked_cartesian_transport.py",
+  "original_method_start": "    @torch.no_grad()\n    def advance",
+  "changes": [
+    {
+      "original": "        dt_sub=dt/nsub",
+      "replacement": "        original_dt_sub=dt/nsub\n        dt_sub=original_dt_sub/self.time_factor"
+    },
+    {
+      "original": "        for sub in range(nsub):",
+      "replacement": "        for micro in range(nsub*self.time_factor):\n            sub, half = divmod(micro, self.time_factor)"
+    },
+    {
+      "original": "            def A_lin(z):\n                return orig._nz(z-0.5*dt_sub*A_op(z))",
+      "replacement": "            operator_calls = 0\n            def A_lin(z):\n                nonlocal operator_calls\n                operator_calls += 1\n                return orig._nz(z-0.5*dt_sub*A_op(z))"
+    },
+    {
+      "original": "            newx=orig.solve_linear_with_fallback(A_lin,RHS,x,kind='fwd',dt_sub=dt_sub)",
+      "replacement": "            newx, solver_calls = self.solve_counted(A_lin, RHS, x, dt_sub)"
+    },
+    {
+      "original": "'seconds':time.perf_counter()-substarted})",
+      "replacement": "'seconds':time.perf_counter()-substarted,\n                         'time_factor':self.time_factor,'original_dt_sub':original_dt_sub,\n                         'half_substep':half,'macro_velocity_control_indices':self.control_indices(n),\n                         'linear_operator_calls':operator_calls,'gmres_calls':solver_calls,\n                         'projection_reused_for_all_macro_substeps':True})"
+    }
+  ]
+}

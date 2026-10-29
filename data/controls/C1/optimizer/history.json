@@ -1,0 +1,4441 @@
+[
+  {
+    "iteration": 0,
+    "objective": -24.2155319347053,
+    "projected_residual": 7.141428279467928,
+    "elapsed_seconds": 0.986230588023318
+  },
+  {
+    "iteration": 1,
+    "objective": -69.6532098725929,
+    "projected_residual": 7.113008340667906,
+    "objective_decrease": 45.4376779378876,
+    "elapsed_seconds": 1.7560178420098964,
+    "line_search": {
+      "iteration": 0,
+      "direction_restart": "initial_without_PR_history",
+      "beta_prplus": 0.0,
+      "direction_l2": 133681735.88458845,
+      "raw_direction_maxabs": 366498290.92546636,
+      "initial_eta": 7.480453432047971e-10,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 7.480453432047971e-10,
+          "trials": [
+            {
+              "eta": 7.480453432047971e-10,
+              "slope": -13368173.588458847,
+              "changed": true,
+              "objective": -69.6532098725929,
+              "complete_objective": -69.6532098725929,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.480453432047971e-10,
+      "actual_step_l2": 0.1,
+      "actual_displacement_slope": -13368173.588458847,
+      "accepted_objective": -69.6532098725929
+    }
+  },
+  {
+    "iteration": 2,
+    "objective": -203.4792528864279,
+    "projected_residual": 7.161657081108754,
+    "objective_decrease": 133.826043013835,
+    "elapsed_seconds": 2.513119891023962,
+    "line_search": {
+      "iteration": 1,
+      "direction_restart": null,
+      "beta_prplus": 0.5307758041582754,
+      "direction_l2": 122042859.76339643,
+      "raw_direction_maxabs": 252941491.93029293,
+      "initial_eta": 8.193842736385336e-10,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 8.193842736385336e-10,
+          "trials": [
+            {
+              "eta": 8.193842736385336e-10,
+              "slope": -8000005.375158386,
+              "changed": true,
+              "objective": -203.4792528864279,
+              "complete_objective": -203.4792528864279,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 8.193842736385336e-10,
+      "actual_step_l2": 0.1,
+      "actual_displacement_slope": -8000005.375158386,
+      "accepted_objective": -203.4792528864279
+    }
+  },
+  {
+    "iteration": 3,
+    "objective": -227.55783852980662,
+    "projected_residual": 7.431487475235869,
+    "objective_decrease": 24.078585643378716,
+    "elapsed_seconds": 3.2802799790224526,
+    "line_search": {
+      "iteration": 2,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 777391.6275192086,
+      "raw_direction_maxabs": 2267395.648720612,
+      "initial_eta": 1.2863529328083625e-07,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.2863529328083625e-07,
+          "trials": [
+            {
+              "eta": 1.2863529328083625e-07,
+              "slope": -77739.16275192087,
+              "changed": true,
+              "objective": -227.55783852980662,
+              "complete_objective": -227.55783852980662,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.2863529328083625e-07,
+      "actual_step_l2": 0.10000000000000002,
+      "actual_displacement_slope": -77739.16275192087,
+      "accepted_objective": -227.55783852980662
+    }
+  },
+  {
+    "iteration": 4,
+    "objective": -263.82006391228936,
+    "projected_residual": 7.488650239504861,
+    "objective_decrease": 36.26222538248274,
+    "elapsed_seconds": 4.04052439602674,
+    "line_search": {
+      "iteration": 3,
+      "direction_restart": null,
+      "beta_prplus": 0.11528009374657629,
+      "direction_l2": 395267.78848283377,
+      "raw_direction_maxabs": 1679291.227789907,
+      "initial_eta": 2.529930414614166e-07,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.529930414614166e-07,
+          "trials": [
+            {
+              "eta": 2.529930414614166e-07,
+              "slope": -35633.52313197448,
+              "changed": true,
+              "objective": -263.82006391228936,
+              "complete_objective": -263.82006391228936,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.529930414614166e-07,
+      "actual_step_l2": 0.1,
+      "actual_displacement_slope": -35633.52313197448,
+      "accepted_objective": -263.82006391228936
+    }
+  },
+  {
+    "iteration": 5,
+    "objective": -264.2588382202443,
+    "projected_residual": 7.6271837948062595,
+    "objective_decrease": 0.43877430795492955,
+    "elapsed_seconds": 4.7952171950018965,
+    "line_search": {
+      "iteration": 4,
+      "direction_restart": null,
+      "beta_prplus": 21.3904172070639,
+      "direction_l2": 10212887.551077584,
+      "raw_direction_maxabs": 43219479.87022677,
+      "initial_eta": 9.791550088050152e-09,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 9.791550088050152e-09,
+          "trials": [
+            {
+              "eta": 9.791550088050152e-09,
+              "slope": -177840.32379969896,
+              "changed": true,
+              "objective": -264.2588382202443,
+              "complete_objective": -264.2588382202443,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 9.791550088050152e-09,
+      "actual_step_l2": 0.1,
+      "actual_displacement_slope": -177840.32379969896,
+      "accepted_objective": -264.2588382202443
+    }
+  },
+  {
+    "iteration": 6,
+    "objective": -271.66632748276663,
+    "projected_residual": 7.358382991930269,
+    "objective_decrease": 7.407489262522347,
+    "elapsed_seconds": 6.114063146000262,
+    "line_search": {
+      "iteration": 5,
+      "direction_restart": null,
+      "beta_prplus": 6.697046176209741,
+      "direction_l2": 69837323.12909196,
+      "raw_direction_maxabs": 278661853.70370954,
+      "initial_eta": 1.4318990980675668e-09,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.4318990980675668e-09,
+          "trials": [
+            {
+              "eta": 1.4318990980675668e-09,
+              "slope": -161785.0446590401,
+              "changed": true,
+              "objective": -258.1180372395084,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.159495490337834e-10,
+              "slope": -80892.52232952008,
+              "changed": true,
+              "objective": -271.66632748276663,
+              "complete_objective": -271.66632748276663,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.159495490337834e-10,
+      "actual_step_l2": 0.05,
+      "actual_displacement_slope": -80892.52232952008,
+      "accepted_objective": -271.66632748276663
+    }
+  },
+  {
+    "iteration": 7,
+    "objective": -274.41222945901734,
+    "projected_residual": 7.152199362728189,
+    "objective_decrease": 2.745901976250707,
+    "elapsed_seconds": 8.005724445014494,
+    "line_search": {
+      "iteration": 6,
+      "direction_restart": null,
+      "beta_prplus": 0.06821804984874008,
+      "direction_l2": 6607102.325528411,
+      "raw_direction_maxabs": 27959731.426016167,
+      "initial_eta": 1.5135227982412452e-08,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.5135227982412452e-08,
+          "trials": [
+            {
+              "eta": 1.5135227982412452e-08,
+              "slope": -192980.95576061922,
+              "changed": true,
+              "objective": -219.80024540013164,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.567613991206226e-09,
+              "slope": -96490.47788030961,
+              "changed": true,
+              "objective": -255.71229056583536,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.783806995603113e-09,
+              "slope": -48245.2389401548,
+              "changed": true,
+              "objective": -274.41222945901734,
+              "complete_objective": -274.41222945901734,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.783806995603113e-09,
+      "actual_step_l2": 0.024999999999999998,
+      "actual_displacement_slope": -48245.2389401548,
+      "accepted_objective": -274.41222945901734
+    }
+  },
+  {
+    "iteration": 8,
+    "objective": -277.2432628985048,
+    "projected_residual": 7.2285097714370385,
+    "objective_decrease": 2.8310334394874417,
+    "elapsed_seconds": 9.333300243015401,
+    "line_search": {
+      "iteration": 7,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 494998.89033980086,
+      "raw_direction_maxabs": 2687311.9548935047,
+      "initial_eta": 1.0101032744876782e-07,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.0101032744876782e-07,
+          "trials": [
+            {
+              "eta": 1.0101032744876782e-07,
+              "slope": -24749.944516990046,
+              "changed": true,
+              "objective": -273.9934622347679,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.050516372438391e-08,
+              "slope": -12374.972258495021,
+              "changed": true,
+              "objective": -277.2432628985048,
+              "complete_objective": -277.2432628985048,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.050516372438391e-08,
+      "actual_step_l2": 0.025,
+      "actual_displacement_slope": -12374.972258495021,
+      "accepted_objective": -277.2432628985048
+    }
+  },
+  {
+    "iteration": 9,
+    "objective": -277.4237782475993,
+    "projected_residual": 7.500147470856718,
+    "objective_decrease": 0.18051534909449174,
+    "elapsed_seconds": 12.922146224009339,
+    "line_search": {
+      "iteration": 8,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 1226827.0571319794,
+      "raw_direction_maxabs": 5453698.7071692515,
+      "initial_eta": 4.0755540652068545e-08,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 4.0755540652068545e-08,
+          "trials": [
+            {
+              "eta": 4.0755540652068545e-08,
+              "slope": -61341.35285659897,
+              "changed": true,
+              "objective": -275.2968431160006,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.0377770326034272e-08,
+              "slope": -30670.676428299485,
+              "changed": true,
+              "objective": -275.9460286517138,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.0188885163017136e-08,
+              "slope": -15335.338214149742,
+              "changed": true,
+              "objective": -274.9145867735525,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.094442581508568e-09,
+              "slope": -7667.669107074872,
+              "changed": true,
+              "objective": -273.86017174377776,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.547221290754284e-09,
+              "slope": -3833.834553537434,
+              "changed": true,
+              "objective": -275.2950534665504,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.273610645377142e-09,
+              "slope": -1916.9172767687185,
+              "changed": true,
+              "objective": -277.4237782475993,
+              "complete_objective": -277.4237782475993,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.273610645377142e-09,
+      "actual_step_l2": 0.0015625000000000007,
+      "actual_displacement_slope": -1916.9172767687185,
+      "accepted_objective": -277.4237782475993
+    }
+  },
+  {
+    "iteration": 10,
+    "objective": -278.6255478217051,
+    "projected_residual": 7.674179727294543,
+    "objective_decrease": 1.2017695741058105,
+    "elapsed_seconds": 13.676739204005571,
+    "line_search": {
+      "iteration": 9,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 1871581.9646977312,
+      "raw_direction_maxabs": 8515892.542219967,
+      "initial_eta": 1.6697104689746799e-09,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.6697104689746799e-09,
+          "trials": [
+            {
+              "eta": 1.6697104689746799e-09,
+              "slope": -5848.69363968041,
+              "changed": true,
+              "objective": -278.6255478217051,
+              "complete_objective": -278.6255478217051,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.6697104689746799e-09,
+      "actual_step_l2": 0.003125,
+      "actual_displacement_slope": -5848.69363968041,
+      "accepted_objective": -278.6255478217051
+    }
+  },
+  {
+    "iteration": 11,
+    "objective": -282.411724840423,
+    "projected_residual": 7.6676678886070695,
+    "objective_decrease": 3.786177018717922,
+    "elapsed_seconds": 14.997089175012661,
+    "line_search": {
+      "iteration": 10,
+      "direction_restart": null,
+      "beta_prplus": 0.20776282597047938,
+      "direction_l2": 1647956.975869648,
+      "raw_direction_maxabs": 4352845.100695742,
+      "initial_eta": 3.792574740430827e-09,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.792574740430827e-09,
+          "trials": [
+            {
+              "eta": 3.792574740430827e-09,
+              "slope": -8703.828806809208,
+              "changed": true,
+              "objective": -277.5804572953385,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.8962873702154135e-09,
+              "slope": -4351.914403404604,
+              "changed": true,
+              "objective": -282.411724840423,
+              "complete_objective": -282.411724840423,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.8962873702154135e-09,
+      "actual_step_l2": 0.0031250000000000006,
+      "actual_displacement_slope": -4351.914403404604,
+      "accepted_objective": -282.411724840423
+    }
+  },
+  {
+    "iteration": 12,
+    "objective": -282.766207293997,
+    "projected_residual": 7.290137935808215,
+    "objective_decrease": 0.35448245357400765,
+    "elapsed_seconds": 19.711269777006237,
+    "line_search": {
+      "iteration": 11,
+      "direction_restart": null,
+      "beta_prplus": 1.3706743239552712,
+      "direction_l2": 3977594.696610667,
+      "raw_direction_maxabs": 9193627.13001566,
+      "initial_eta": 1.571301370983239e-09,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.571301370983239e-09,
+          "trials": [
+            {
+              "eta": 1.571301370983239e-09,
+              "slope": -12113.418498848067,
+              "changed": true,
+              "objective": -281.2049748168751,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.856506854916195e-10,
+              "slope": -6056.709249424031,
+              "changed": true,
+              "objective": -279.4545560675986,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.9282534274580976e-10,
+              "slope": -3028.3546247120207,
+              "changed": true,
+              "objective": -278.31285054266357,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9641267137290488e-10,
+              "slope": -1514.1773123560097,
+              "changed": true,
+              "objective": -278.47949802365633,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 9.820633568645244e-11,
+              "slope": -757.0886561780078,
+              "changed": true,
+              "objective": -278.63593907216745,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.910316784322622e-11,
+              "slope": -378.54432808900117,
+              "changed": true,
+              "objective": -281.88078510340375,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.455158392161311e-11,
+              "slope": -189.272164044503,
+              "changed": true,
+              "objective": -278.9588522702008,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.2275791960806555e-11,
+              "slope": -94.63608202224697,
+              "changed": true,
+              "objective": -282.766207293997,
+              "complete_objective": -282.766207293997,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.2275791960806555e-11,
+      "actual_step_l2": 4.882812499999848e-05,
+      "actual_displacement_slope": -94.63608202224697,
+      "accepted_objective": -282.766207293997
+    }
+  },
+  {
+    "iteration": 13,
+    "objective": -282.8017282696756,
+    "projected_residual": 7.476524620898658,
+    "objective_decrease": 0.035520975678593913,
+    "elapsed_seconds": 21.60274347802624,
+    "line_search": {
+      "iteration": 12,
+      "direction_restart": null,
+      "beta_prplus": 6.213369083321804,
+      "direction_l2": 25261834.205098726,
+      "raw_direction_maxabs": 63423128.40076809,
+      "initial_eta": 3.865762446508595e-12,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.865762446508595e-12,
+          "trials": [
+            {
+              "eta": 3.865762446508595e-12,
+              "slope": -115.70358975783763,
+              "changed": true,
+              "objective": -277.64597334299174,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9328812232542976e-12,
+              "slope": -57.85179487891198,
+              "changed": true,
+              "objective": -280.437078963206,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 9.664406116271488e-13,
+              "slope": -28.925897439469594,
+              "changed": true,
+              "objective": -282.8017282696756,
+              "complete_objective": -282.8017282696756,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 9.664406116271488e-13,
+      "actual_step_l2": 2.4414062499997626e-05,
+      "actual_displacement_slope": -28.925897439469594,
+      "accepted_objective": -282.8017282696756
+    }
+  },
+  {
+    "iteration": 14,
+    "objective": -282.8141389456706,
+    "projected_residual": 7.381006131538523,
+    "objective_decrease": 0.012410675994999565,
+    "elapsed_seconds": 26.88783297300688,
+    "line_search": {
+      "iteration": 13,
+      "direction_restart": null,
+      "beta_prplus": 1.316620294848783,
+      "direction_l2": 35602170.88107998,
+      "raw_direction_maxabs": 86607025.0231583,
+      "initial_eta": 1.3714929115725335e-12,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.3714929115725335e-12,
+          "trials": [
+            {
+              "eta": 1.3714929115725335e-12,
+              "slope": -132.5362036395336,
+              "changed": true,
+              "objective": -276.2834375666335,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.857464557862668e-13,
+              "slope": -66.2681018197679,
+              "changed": true,
+              "objective": -278.77788453940514,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.428732278931334e-13,
+              "slope": -33.134050909867504,
+              "changed": true,
+              "objective": -281.2293860273134,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.714366139465667e-13,
+              "slope": -16.567025454948006,
+              "changed": true,
+              "objective": -282.23808851309445,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.571830697328335e-14,
+              "slope": -8.283512727458419,
+              "changed": true,
+              "objective": -280.34490260470784,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.2859153486641673e-14,
+              "slope": -4.141756363737899,
+              "changed": true,
+              "objective": -279.6760456401508,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.1429576743320837e-14,
+              "slope": -2.0708781818731286,
+              "changed": true,
+              "objective": -280.5776383086414,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.0714788371660418e-14,
+              "slope": -1.0354390909240947,
+              "changed": true,
+              "objective": -281.777619476435,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.357394185830209e-15,
+              "slope": -0.5177195454835604,
+              "changed": true,
+              "objective": -282.8141389456706,
+              "complete_objective": -282.8141389456706,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.357394185830209e-15,
+      "actual_step_l2": 1.9073486328306777e-07,
+      "actual_displacement_slope": -0.5177195454835604,
+      "accepted_objective": -282.8141389456706
+    }
+  },
+  {
+    "iteration": 15,
+    "objective": -282.9306493650471,
+    "projected_residual": 7.501585148963187,
+    "objective_decrease": 0.11651041937648188,
+    "elapsed_seconds": 28.21282120401156,
+    "line_search": {
+      "iteration": 14,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 3910608.4984662007,
+      "raw_direction_maxabs": 20354645.85978551,
+      "initial_eta": 9.754740898142928e-14,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 9.754740898142928e-14,
+          "trials": [
+            {
+              "eta": 9.754740898142928e-14,
+              "slope": -1.4917787546125805,
+              "changed": true,
+              "objective": -282.696041566714,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.877370449071464e-14,
+              "slope": -0.7458893773140852,
+              "changed": true,
+              "objective": -282.9306493650471,
+              "complete_objective": -282.9306493650471,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.877370449071464e-14,
+      "actual_step_l2": 1.9073486328448226e-07,
+      "actual_displacement_slope": -0.7458893773140852,
+      "accepted_objective": -282.9306493650471
+    }
+  },
+  {
+    "iteration": 16,
+    "objective": -283.4792561309416,
+    "projected_residual": 7.518381210761451,
+    "objective_decrease": 0.548606765894533,
+    "elapsed_seconds": 28.96766010101419,
+    "line_search": {
+      "iteration": 15,
+      "direction_restart": null,
+      "beta_prplus": 2.6066727887693437,
+      "direction_l2": 10162509.805867612,
+      "raw_direction_maxabs": 45693196.94156756,
+      "initial_eta": 3.7536960244674223e-14,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.7536960244674223e-14,
+          "trials": [
+            {
+              "eta": 3.7536960244674223e-14,
+              "slope": -0.6139384935289784,
+              "changed": true,
+              "objective": -283.4792561309416,
+              "complete_objective": -283.4792561309416,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.7536960244674223e-14,
+      "actual_step_l2": 3.814697265686012e-07,
+      "actual_displacement_slope": -0.6139384935289784,
+      "accepted_objective": -283.4792561309416
+    }
+  },
+  {
+    "iteration": 17,
+    "objective": -283.4805999638695,
+    "projected_residual": 7.358931314256711,
+    "objective_decrease": 0.0013438329278869787,
+    "elapsed_seconds": 30.284190231002867,
+    "line_search": {
+      "iteration": 16,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 4597908.391305954,
+      "raw_direction_maxabs": 10903134.442603283,
+      "initial_eta": 1.6593185166103387e-13,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.6593185166103387e-13,
+          "trials": [
+            {
+              "eta": 1.6593185166103387e-13,
+              "slope": -3.5079257136496,
+              "changed": true,
+              "objective": -282.2934929311536,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.296592583051693e-14,
+              "slope": -1.7539628568259165,
+              "changed": true,
+              "objective": -283.4805999638695,
+              "complete_objective": -283.4805999638695,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 8.296592583051693e-14,
+      "actual_step_l2": 3.814697265701143e-07,
+      "actual_displacement_slope": -1.7539628568259165,
+      "accepted_objective": -283.4805999638695
+    }
+  },
+  {
+    "iteration": 18,
+    "objective": -283.62315291956895,
+    "projected_residual": 7.310558414999317,
+    "objective_decrease": 0.14255295569944337,
+    "elapsed_seconds": 32.16826076802681,
+    "line_search": {
+      "iteration": 17,
+      "direction_restart": null,
+      "beta_prplus": 1.2474002469853716,
+      "direction_l2": 5026599.153539065,
+      "raw_direction_maxabs": 16445673.263967581,
+      "initial_eta": 1.5178044435929762e-13,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.5178044435929762e-13,
+          "trials": [
+            {
+              "eta": 1.5178044435929762e-13,
+              "slope": -0.6840685136458966,
+              "changed": true,
+              "objective": -283.17175099937424,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.589022217964881e-14,
+              "slope": -0.34203425682139715,
+              "changed": true,
+              "objective": -283.36281503671046,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.7945111089824406e-14,
+              "slope": -0.17101712840816866,
+              "changed": true,
+              "objective": -283.62315291956895,
+              "complete_objective": -283.62315291956895,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.7945111089824406e-14,
+      "actual_step_l2": 1.9073486328467562e-07,
+      "actual_displacement_slope": -0.17101712840816866,
+      "accepted_objective": -283.62315291956895
+    }
+  },
+  {
+    "iteration": 19,
+    "objective": -283.9429237843091,
+    "projected_residual": 7.473455512747694,
+    "objective_decrease": 0.3197708647401214,
+    "elapsed_seconds": 32.921213449008064,
+    "line_search": {
+      "iteration": 18,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 3597726.523638857,
+      "raw_direction_maxabs": 18588656.160518914,
+      "initial_eta": 1.0603077361853519e-13,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.0603077361853519e-13,
+          "trials": [
+            {
+              "eta": 1.0603077361853519e-13,
+              "slope": -1.3724237532457244,
+              "changed": true,
+              "objective": -283.9429237843091,
+              "complete_objective": -283.9429237843091,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.0603077361853519e-13,
+      "actual_step_l2": 3.814697265698814e-07,
+      "actual_displacement_slope": -1.3724237532457244,
+      "accepted_objective": -283.9429237843091
+    }
+  },
+  {
+    "iteration": 20,
+    "objective": -284.19082960228457,
+    "projected_residual": 7.393797144367961,
+    "objective_decrease": 0.24790581797549294,
+    "elapsed_seconds": 34.81633791301283,
+    "line_search": {
+      "iteration": 19,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 5441337.956935631,
+      "raw_direction_maxabs": 12211760.760960126,
+      "initial_eta": 1.402117382117951e-13,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.402117382117951e-13,
+          "trials": [
+            {
+              "eta": 1.402117382117951e-13,
+              "slope": -4.151411405210793,
+              "changed": true,
+              "objective": -282.98221238673705,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.010586910589756e-14,
+              "slope": -2.075705702612563,
+              "changed": true,
+              "objective": -283.84920169235875,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.505293455294878e-14,
+              "slope": -1.0378528512910927,
+              "changed": true,
+              "objective": -284.19082960228457,
+              "complete_objective": -284.19082960228457,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.505293455294878e-14,
+      "actual_step_l2": 1.907348632827017e-07,
+      "actual_displacement_slope": -1.0378528512910927,
+      "accepted_objective": -284.19082960228457
+    }
+  },
+  {
+    "iteration": 21,
+    "objective": -284.28486927642444,
+    "projected_residual": 7.422028802555785,
+    "objective_decrease": 0.09403967413987857,
+    "elapsed_seconds": 36.708108321006875,
+    "line_search": {
+      "iteration": 20,
+      "direction_restart": null,
+      "beta_prplus": 1.4216870661994265,
+      "direction_l2": 6133456.257465087,
+      "raw_direction_maxabs": 14048360.903004797,
+      "initial_eta": 6.219490456153707e-14,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.219490456153707e-14,
+          "trials": [
+            {
+              "eta": 6.219490456153707e-14,
+              "slope": -0.09746527856273797,
+              "changed": true,
+              "objective": -283.54082728313097,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.109745228076853e-14,
+              "slope": -0.04873263927884239,
+              "changed": true,
+              "objective": -283.9132282963896,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.5548726140384266e-14,
+              "slope": -0.024366319639038122,
+              "changed": true,
+              "objective": -284.28486927642444,
+              "complete_objective": -284.28486927642444,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.5548726140384266e-14,
+      "actual_step_l2": 9.536743164094193e-08,
+      "actual_displacement_slope": -0.024366319639038122,
+      "accepted_objective": -284.28486927642444
+    }
+  },
+  {
+    "iteration": 22,
+    "objective": -284.910788562817,
+    "projected_residual": 7.277104751526118,
+    "objective_decrease": 0.6259192863925591,
+    "elapsed_seconds": 37.46826453902759,
+    "line_search": {
+      "iteration": 21,
+      "direction_restart": null,
+      "beta_prplus": 0.07548067435997691,
+      "direction_l2": 5335752.672732736,
+      "raw_direction_maxabs": 32092735.162311282,
+      "initial_eta": 3.574657128629576e-14,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.574657128629576e-14,
+          "trials": [
+            {
+              "eta": 3.574657128629576e-14,
+              "slope": -0.9795798338650308,
+              "changed": true,
+              "objective": -284.910788562817,
+              "complete_objective": -284.910788562817,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.574657128629576e-14,
+      "actual_step_l2": 1.9073486328169706e-07,
+      "actual_displacement_slope": -0.9795798338650308,
+      "accepted_objective": -284.910788562817
+    }
+  },
+  {
+    "iteration": 23,
+    "objective": -284.91762601260956,
+    "projected_residual": 7.180648924947304,
+    "objective_decrease": 0.006837449792556072,
+    "elapsed_seconds": 38.224168933025794,
+    "line_search": {
+      "iteration": 22,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 3012406.1380474195,
+      "raw_direction_maxabs": 14992442.257101981,
+      "initial_eta": 1.2663290043973123e-13,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.2663290043973123e-13,
+          "trials": [
+            {
+              "eta": 1.2663290043973123e-13,
+              "slope": -1.149141745773964,
+              "changed": true,
+              "objective": -284.91762601260956,
+              "complete_objective": -284.91762601260956,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.2663290043973123e-13,
+      "actual_step_l2": 3.814697265617758e-07,
+      "actual_displacement_slope": -1.149141745773964,
+      "accepted_objective": -284.91762601260956
+    }
+  },
+  {
+    "iteration": 24,
+    "objective": -285.02024512395775,
+    "projected_residual": 7.2616359883441275,
+    "objective_decrease": 0.10261911134819002,
+    "elapsed_seconds": 42.93940299900714,
+    "line_search": {
+      "iteration": 23,
+      "direction_restart": null,
+      "beta_prplus": 172.2849302702427,
+      "direction_l2": 554907546.2936653,
+      "raw_direction_maxabs": 2718028165.612321,
+      "initial_eta": 1.3748947157402555e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.3748947157402555e-15,
+          "trials": [
+            {
+              "eta": 1.3748947157402555e-15,
+              "slope": -27.662883676838447,
+              "changed": true,
+              "objective": -283.1722860638037,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.874473578701278e-16,
+              "slope": -13.831441838453408,
+              "changed": true,
+              "objective": -283.64837314747166,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.437236789350639e-16,
+              "slope": -6.9157209191866205,
+              "changed": true,
+              "objective": -284.0887352602535,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.7186183946753194e-16,
+              "slope": -3.4578604595687388,
+              "changed": true,
+              "objective": -284.2919526716991,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.593091973376597e-17,
+              "slope": -1.728930229888317,
+              "changed": true,
+              "objective": -284.3868474541271,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.2965459866882985e-17,
+              "slope": -0.8644651148886505,
+              "changed": true,
+              "objective": -284.432311223521,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.1482729933441492e-17,
+              "slope": -0.4322325573816354,
+              "changed": true,
+              "objective": -284.45434866425364,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.0741364966720746e-17,
+              "slope": -0.21611627873868886,
+              "changed": true,
+              "objective": -285.02024512395775,
+              "complete_objective": -285.02024512395775,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.0741364966720746e-17,
+      "actual_step_l2": 5.96046447763963e-09,
+      "actual_displacement_slope": -0.21611627873868886,
+      "accepted_objective": -285.02024512395775
+    }
+  },
+  {
+    "iteration": 25,
+    "objective": -285.0276493464463,
+    "projected_residual": 7.347316083256416,
+    "objective_decrease": 0.007404222488560208,
+    "elapsed_seconds": 45.39552693502628,
+    "line_search": {
+      "iteration": 24,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 5539495.781755069,
+      "raw_direction_maxabs": 14651817.9987534,
+      "initial_eta": 2.1519880915050307e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 2.1519880915050307e-15,
+          "trials": [
+            {
+              "eta": 2.1519880915050307e-15,
+              "slope": -0.06603593565131732,
+              "changed": true,
+              "objective": -284.51431715134265,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.0759940457525153e-15,
+              "slope": -0.03301796783780156,
+              "changed": true,
+              "objective": -284.4906468568294,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.379970228762577e-16,
+              "slope": -0.016508983912014163,
+              "changed": true,
+              "objective": -284.47790536623717,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.6899851143812884e-16,
+              "slope": -0.008254491956399851,
+              "changed": true,
+              "objective": -285.0276493464463,
+              "complete_objective": -285.0276493464463,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.6899851143812884e-16,
+      "actual_step_l2": 1.4901161191577987e-09,
+      "actual_displacement_slope": -0.008254491956399851,
+      "accepted_objective": -285.0276493464463
+    }
+  },
+  {
+    "iteration": 26,
+    "objective": -285.0423433802657,
+    "projected_residual": 7.342367567610208,
+    "objective_decrease": 0.014694033819409924,
+    "elapsed_seconds": 46.151106782024726,
+    "line_search": {
+      "iteration": 25,
+      "direction_restart": null,
+      "beta_prplus": 0.0005921570555450796,
+      "direction_l2": 4978411.910296082,
+      "raw_direction_maxabs": 24077837.09434976,
+      "initial_eta": 5.986311080752564e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 5.986311080752564e-16,
+          "trials": [
+            {
+              "eta": 5.986311080752564e-16,
+              "slope": -0.014828048327305093,
+              "changed": true,
+              "objective": -285.0423433802657,
+              "complete_objective": -285.0423433802657,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.986311080752564e-16,
+      "actual_step_l2": 2.9802322378124694e-09,
+      "actual_displacement_slope": -0.014828048327305093,
+      "accepted_objective": -285.0423433802657
+    }
+  },
+  {
+    "iteration": 27,
+    "objective": -285.0704588581434,
+    "projected_residual": 7.349888858085952,
+    "objective_decrease": 0.028115477877690864,
+    "elapsed_seconds": 46.90942440400249,
+    "line_search": {
+      "iteration": 26,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 4879024.364986955,
+      "raw_direction_maxabs": 23175782.79474442,
+      "initial_eta": 1.2216508936496929e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.2216508936496929e-15,
+          "trials": [
+            {
+              "eta": 1.2216508936496929e-15,
+              "slope": -0.029081251401354202,
+              "changed": true,
+              "objective": -285.0704588581434,
+              "complete_objective": -285.0704588581434,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.2216508936496929e-15,
+      "actual_step_l2": 5.9604644752439055e-09,
+      "actual_displacement_slope": -0.029081251401354202,
+      "accepted_objective": -285.0704588581434
+    }
+  },
+  {
+    "iteration": 28,
+    "objective": -285.11440068601314,
+    "projected_residual": 7.2282962766883045,
+    "objective_decrease": 0.04394182786973033,
+    "elapsed_seconds": 47.66325290402165,
+    "line_search": {
+      "iteration": 27,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 4515105.802998563,
+      "raw_direction_maxabs": 22306708.534888852,
+      "initial_eta": 2.6402324708694327e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 2.6402324708694327e-15,
+          "trials": [
+            {
+              "eta": 2.6402324708694327e-15,
+              "slope": -0.05382425547830966,
+              "changed": true,
+              "objective": -285.11440068601314,
+              "complete_objective": -285.11440068601314,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.6402324708694327e-15,
+      "actual_step_l2": 1.1920928949785406e-08,
+      "actual_displacement_slope": -0.05382425547830966,
+      "accepted_objective": -285.11440068601314
+    }
+  },
+  {
+    "iteration": 29,
+    "objective": -285.1175331548166,
+    "projected_residual": 7.414927101502678,
+    "objective_decrease": 0.003132468803471511,
+    "elapsed_seconds": 50.68420948102721,
+    "line_search": {
+      "iteration": 28,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 2827012.5472866828,
+      "raw_direction_maxabs": 7324763.672894773,
+      "initial_eta": 8.433587577265552e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 8.433587577265552e-15,
+          "trials": [
+            {
+              "eta": 8.433587577265552e-15,
+              "slope": -0.0674012314327119,
+              "changed": true,
+              "objective": -284.43661907974746,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.216793788632776e-15,
+              "slope": -0.03370061571687494,
+              "changed": true,
+              "objective": -284.5539760439728,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.108396894316388e-15,
+              "slope": -0.016850307860071266,
+              "changed": true,
+              "objective": -284.5645765174731,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.054198447158194e-15,
+              "slope": -0.008425153933460192,
+              "changed": true,
+              "objective": -284.5632252081841,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.27099223579097e-16,
+              "slope": -0.004212576962654881,
+              "changed": true,
+              "objective": -285.1175331548166,
+              "complete_objective": -285.1175331548166,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.27099223579097e-16,
+      "actual_step_l2": 1.4901161180547445e-09,
+      "actual_displacement_slope": -0.004212576962654881,
+      "accepted_objective": -285.1175331548166
+    }
+  },
+  {
+    "iteration": 30,
+    "objective": -285.1220672861215,
+    "projected_residual": 7.131864254970575,
+    "objective_decrease": 0.004534131304865241,
+    "elapsed_seconds": 51.43938683401211,
+    "line_search": {
+      "iteration": 29,
+      "direction_restart": null,
+      "beta_prplus": 0.32035381408159025,
+      "direction_l2": 3107252.1611129604,
+      "raw_direction_maxabs": 17572794.907443285,
+      "initial_eta": 9.591214621738408e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 9.591214621738408e-16,
+          "trials": [
+            {
+              "eta": 9.591214621738408e-16,
+              "slope": -0.007298622423332278,
+              "changed": true,
+              "objective": -285.1220672861215,
+              "complete_objective": -285.1220672861215,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 9.591214621738408e-16,
+      "actual_step_l2": 2.9802322360254185e-09,
+      "actual_displacement_slope": -0.007298622423332278,
+      "accepted_objective": -285.1220672861215
+    }
+  },
+  {
+    "iteration": 31,
+    "objective": -285.1244276883495,
+    "projected_residual": 7.4123610498523975,
+    "objective_decrease": 0.00236040222802103,
+    "elapsed_seconds": 52.76132872400922,
+    "line_search": {
+      "iteration": 30,
+      "direction_restart": null,
+      "beta_prplus": 1.0692964208101812,
+      "direction_l2": 4597868.220142359,
+      "raw_direction_maxabs": 15784830.157208407,
+      "initial_eta": 1.2963539159167744e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.2963539159167744e-15,
+          "trials": [
+            {
+              "eta": 1.2963539159167744e-15,
+              "slope": -0.010814935175637587,
+              "changed": true,
+              "objective": -284.5650005391071,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.481769579583872e-16,
+              "slope": -0.005407467591420568,
+              "changed": true,
+              "objective": -285.1244276883495,
+              "complete_objective": -285.1244276883495,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.481769579583872e-16,
+      "actual_step_l2": 2.980232237448219e-09,
+      "actual_displacement_slope": -0.005407467591420568,
+      "accepted_objective": -285.1244276883495
+    }
+  },
+  {
+    "iteration": 32,
+    "objective": -285.12458247815476,
+    "projected_residual": 7.322885918575766,
+    "objective_decrease": 0.00015478980526495434,
+    "elapsed_seconds": 54.64663794400985,
+    "line_search": {
+      "iteration": 31,
+      "direction_restart": null,
+      "beta_prplus": 0.6350995251153527,
+      "direction_l2": 3008399.837156788,
+      "raw_direction_maxabs": 13982880.682175694,
+      "initial_eta": 1.981274031888534e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.981274031888534e-15,
+          "trials": [
+            {
+              "eta": 1.981274031888534e-15,
+              "slope": -0.0023506243999611015,
+              "changed": true,
+              "objective": -285.1190468895576,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 9.90637015944267e-16,
+              "slope": -0.0011753122005593857,
+              "changed": true,
+              "objective": -285.123805734729,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.953185079721335e-16,
+              "slope": -0.0005876560994072633,
+              "changed": true,
+              "objective": -285.12458247815476,
+              "complete_objective": -285.12458247815476,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.953185079721335e-16,
+      "actual_step_l2": 1.4901161193812268e-09,
+      "actual_displacement_slope": -0.0005876560994072633,
+      "accepted_objective": -285.12458247815476
+    }
+  },
+  {
+    "iteration": 33,
+    "objective": -285.12475574531845,
+    "projected_residual": 7.125035412101207,
+    "objective_decrease": 0.0001732671636887062,
+    "elapsed_seconds": 55.96467186399968,
+    "line_search": {
+      "iteration": 32,
+      "direction_restart": null,
+      "beta_prplus": 0.0944277783906665,
+      "direction_l2": 1206193.7240579538,
+      "raw_direction_maxabs": 2311144.2199313478,
+      "initial_eta": 2.470774121370957e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.470774121370957e-15,
+          "trials": [
+            {
+              "eta": 2.470774121370957e-15,
+              "slope": -0.0035339665611131186,
+              "changed": true,
+              "objective": -285.12119879998033,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.2353870606854786e-15,
+              "slope": -0.001766983281241398,
+              "changed": true,
+              "objective": -285.12475574531845,
+              "complete_objective": -285.12475574531845,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.2353870606854786e-15,
+      "actual_step_l2": 1.4901161184821715e-09,
+      "actual_displacement_slope": -0.001766983281241398,
+      "accepted_objective": -285.12475574531845
+    }
+  },
+  {
+    "iteration": 34,
+    "objective": -285.12475780998324,
+    "projected_residual": 7.128079833391537,
+    "objective_decrease": 2.0646647840294463e-06,
+    "elapsed_seconds": 58.99079532400356,
+    "line_search": {
+      "iteration": 33,
+      "direction_restart": null,
+      "beta_prplus": 7.681771223074283,
+      "direction_l2": 8746954.176150115,
+      "raw_direction_maxabs": 16765882.984892292,
+      "initial_eta": 3.4071657138554516e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.4071657138554516e-16,
+          "trials": [
+            {
+              "eta": 3.4071657138554516e-16,
+              "slope": -0.00015146315756545017,
+              "changed": true,
+              "objective": -285.1229994466018,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.7035828569277258e-16,
+              "slope": -7.573157974402004e-05,
+              "changed": true,
+              "objective": -285.12435612818655,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.517914284638629e-17,
+              "slope": -3.786579703948594e-05,
+              "changed": true,
+              "objective": -285.1246750023086,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.2589571423193145e-17,
+              "slope": -1.8932890370103154e-05,
+              "changed": true,
+              "objective": -285.12474505376764,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.1294785711596572e-17,
+              "slope": -9.466440433564823e-06,
+              "changed": true,
+              "objective": -285.12475780998324,
+              "complete_objective": -285.12475780998324,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.1294785711596572e-17,
+      "actual_step_l2": 1.862645186738255e-10,
+      "actual_displacement_slope": -9.466440433564823e-06,
+      "accepted_objective": -285.12475780998324
+    }
+  },
+  {
+    "iteration": 35,
+    "objective": -285.12570663834794,
+    "projected_residual": 7.08448382579206,
+    "objective_decrease": 0.0009488283646987838,
+    "elapsed_seconds": 59.74475305300439,
+    "line_search": {
+      "iteration": 34,
+      "direction_restart": null,
+      "beta_prplus": 0.07046590494931942,
+      "direction_l2": 3459428.9939443455,
+      "raw_direction_maxabs": 14942626.920395726,
+      "initial_eta": 1.0768512318066216e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.0768512318066216e-16,
+          "trials": [
+            {
+              "eta": 1.0768512318066216e-16,
+              "slope": -0.0012497305744520121,
+              "changed": true,
+              "objective": -285.12570663834794,
+              "complete_objective": -285.12570663834794,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.0768512318066216e-16,
+      "actual_step_l2": 3.725290369897496e-10,
+      "actual_displacement_slope": -0.0012497305744520121,
+      "accepted_objective": -285.12570663834794
+    }
+  },
+  {
+    "iteration": 36,
+    "objective": -285.126038405206,
+    "projected_residual": 7.405183973817919,
+    "objective_decrease": 0.0003317668580393729,
+    "elapsed_seconds": 60.508590733021265,
+    "line_search": {
+      "iteration": 35,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 1769209.912279901,
+      "raw_direction_maxabs": 7341279.151227462,
+      "initial_eta": 4.2112474546300525e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 4.2112474546300525e-16,
+          "trials": [
+            {
+              "eta": 4.2112474546300525e-16,
+              "slope": -0.0013181641303432088,
+              "changed": true,
+              "objective": -285.126038405206,
+              "complete_objective": -285.126038405206,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.2112474546300525e-16,
+      "actual_step_l2": 7.45058074338141e-10,
+      "actual_displacement_slope": -0.0013181641303432088,
+      "accepted_objective": -285.126038405206
+    }
+  },
+  {
+    "iteration": 37,
+    "objective": -285.1261856232235,
+    "projected_residual": 7.524867973166749,
+    "objective_decrease": 0.00014721801750283703,
+    "elapsed_seconds": 61.82955823501106,
+    "line_search": {
+      "iteration": 36,
+      "direction_restart": null,
+      "beta_prplus": 0.9742741500284983,
+      "direction_l2": 1506681.1126365087,
+      "raw_direction_maxabs": 3912639.401450196,
+      "initial_eta": 9.890056603077475e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 9.890056603077475e-16,
+          "trials": [
+            {
+              "eta": 9.890056603077475e-16,
+              "slope": -0.0005323418600117716,
+              "changed": true,
+              "objective": -284.56998958659244,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.945028301538738e-16,
+              "slope": -0.00026617092923885,
+              "changed": true,
+              "objective": -285.1261856232235,
+              "complete_objective": -285.1261856232235,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.945028301538738e-16,
+      "actual_step_l2": 7.450580728039742e-10,
+      "actual_displacement_slope": -0.00026617092923885,
+      "accepted_objective": -285.1261856232235
+    }
+  },
+  {
+    "iteration": 38,
+    "objective": -285.12752986354747,
+    "projected_residual": 7.33459019357871,
+    "objective_decrease": 0.001344240323987833,
+    "elapsed_seconds": 62.58404249700834,
+    "line_search": {
+      "iteration": 37,
+      "direction_restart": null,
+      "beta_prplus": 4.15412902760707,
+      "direction_l2": 6802257.803882619,
+      "raw_direction_maxabs": 13897880.908082794,
+      "initial_eta": 2.190619921458158e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.190619921458158e-16,
+          "trials": [
+            {
+              "eta": 2.190619921458158e-16,
+              "slope": -0.002048226104320189,
+              "changed": true,
+              "objective": -285.12752986354747,
+              "complete_objective": -285.12752986354747,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.190619921458158e-16,
+      "actual_step_l2": 1.4901161441703373e-09,
+      "actual_displacement_slope": -0.002048226104320189,
+      "accepted_objective": -285.12752986354747
+    }
+  },
+  {
+    "iteration": 39,
+    "objective": -285.12770408341635,
+    "projected_residual": 7.076080593633596,
+    "objective_decrease": 0.0001742198688816643,
+    "elapsed_seconds": 64.47795153601328,
+    "line_search": {
+      "iteration": 38,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 1004068.0348654694,
+      "raw_direction_maxabs": 3764643.7618070715,
+      "initial_eta": 2.968157719252543e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 2.968157719252543e-15,
+          "trials": [
+            {
+              "eta": 2.968157719252543e-15,
+              "slope": -0.0029923559771821012,
+              "changed": true,
+              "objective": -285.1191145887628,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.4840788596262715e-15,
+              "slope": -0.0014961779875976573,
+              "changed": true,
+              "objective": -285.1265131829878,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.420394298131357e-16,
+              "slope": -0.0007480889934360696,
+              "changed": true,
+              "objective": -285.12770408341635,
+              "complete_objective": -285.12770408341635,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.420394298131357e-16,
+      "actual_step_l2": 7.45058071225528e-10,
+      "actual_displacement_slope": -0.0007480889934360696,
+      "accepted_objective": -285.12770408341635
+    }
+  },
+  {
+    "iteration": 40,
+    "objective": -285.127741861446,
+    "projected_residual": 7.112587739715838,
+    "objective_decrease": 3.777802965032606e-05,
+    "elapsed_seconds": 65.7981561680208,
+    "line_search": {
+      "iteration": 39,
+      "direction_restart": null,
+      "beta_prplus": 3.265993073619956,
+      "direction_l2": 3062279.1117135505,
+      "raw_direction_maxabs": 7438014.734421974,
+      "initial_eta": 4.86603633467374e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.86603633467374e-16,
+          "trials": [
+            {
+              "eta": 4.86603633467374e-16,
+              "slope": -0.0003154762190974178,
+              "changed": true,
+              "objective": -285.12752804664177,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.43301816733687e-16,
+              "slope": -0.00015773810816170842,
+              "changed": true,
+              "objective": -285.127741861446,
+              "complete_objective": -285.127741861446,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.43301816733687e-16,
+      "actual_step_l2": 7.450580727808136e-10,
+      "actual_displacement_slope": -0.00015773810816170842,
+      "accepted_objective": -285.127741861446
+    }
+  },
+  {
+    "iteration": 41,
+    "objective": -285.12931613528013,
+    "projected_residual": 7.159305366764197,
+    "objective_decrease": 0.0015742738341373297,
+    "elapsed_seconds": 66.55874757000129,
+    "line_search": {
+      "iteration": 40,
+      "direction_restart": null,
+      "beta_prplus": 1.010473060022506,
+      "direction_l2": 3976269.7951941467,
+      "raw_direction_maxabs": 7099822.771329798,
+      "initial_eta": 3.747522734404571e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.747522734404571e-16,
+          "trials": [
+            {
+              "eta": 3.747522734404571e-16,
+              "slope": -0.002469456970561082,
+              "changed": true,
+              "objective": -285.12931613528013,
+              "complete_objective": -285.12931613528013,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.747522734404571e-16,
+      "actual_step_l2": 1.4901161429598907e-09,
+      "actual_displacement_slope": -0.002469456970561082,
+      "accepted_objective": -285.12931613528013
+    }
+  },
+  {
+    "iteration": 42,
+    "objective": -285.1312702720583,
+    "projected_residual": 7.026439939552346,
+    "objective_decrease": 0.001954136778181237,
+    "elapsed_seconds": 67.33270620001713,
+    "line_search": {
+      "iteration": 41,
+      "direction_restart": null,
+      "beta_prplus": 0.08387494493816224,
+      "direction_l2": 974080.153557467,
+      "raw_direction_maxabs": 2032120.827675032,
+      "initial_eta": 3.0595349623289076e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.0595349623289076e-15,
+          "trials": [
+            {
+              "eta": 3.0595349623289076e-15,
+              "slope": -0.0020498049880519204,
+              "changed": true,
+              "objective": -285.1312702720583,
+              "complete_objective": -285.1312702720583,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.0595349623289076e-15,
+      "actual_step_l2": 2.9802322857094384e-09,
+      "actual_displacement_slope": -0.0020498049880519204,
+      "accepted_objective": -285.1312702720583
+    }
+  },
+  {
+    "iteration": 43,
+    "objective": -285.132109281459,
+    "projected_residual": 7.401117213127643,
+    "objective_decrease": 0.0008390094006927029,
+    "elapsed_seconds": 69.22206547801034,
+    "line_search": {
+      "iteration": 42,
+      "direction_restart": null,
+      "beta_prplus": 1.1756462926740774,
+      "direction_l2": 1908414.9458394588,
+      "raw_direction_maxabs": 3792262.1147184847,
+      "initial_eta": 3.123253978079193e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.123253978079193e-15,
+          "trials": [
+            {
+              "eta": 3.123253978079193e-15,
+              "slope": -0.005052901491668658,
+              "changed": true,
+              "objective": -284.57672243259844,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.5616269890395964e-15,
+              "slope": -0.0025264507465774266,
+              "changed": true,
+              "objective": -284.57604199937333,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.808134945197982e-16,
+              "slope": -0.0012632253730411208,
+              "changed": true,
+              "objective": -285.132109281459,
+              "complete_objective": -285.132109281459,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.808134945197982e-16,
+      "actual_step_l2": 1.490116142566125e-09,
+      "actual_displacement_slope": -0.0012632253730411208,
+      "accepted_objective": -285.132109281459
+    }
+  },
+  {
+    "iteration": 44,
+    "objective": -285.133981923597,
+    "projected_residual": 7.440671098062374,
+    "objective_decrease": 0.0018726421379824387,
+    "elapsed_seconds": 69.98623527400196,
+    "line_search": {
+      "iteration": 43,
+      "direction_restart": null,
+      "beta_prplus": 2.0789479470962595,
+      "direction_l2": 4447117.024791332,
+      "raw_direction_maxabs": 9297442.684020014,
+      "initial_eta": 6.701492828990909e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.701492828990909e-16,
+          "trials": [
+            {
+              "eta": 6.701492828990909e-16,
+              "slope": -0.001891533775006628,
+              "changed": true,
+              "objective": -285.133981923597,
+              "complete_objective": -285.133981923597,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.701492828990909e-16,
+      "actual_step_l2": 2.980232285223683e-09,
+      "actual_displacement_slope": -0.001891533775006628,
+      "accepted_objective": -285.133981923597
+    }
+  },
+  {
+    "iteration": 45,
+    "objective": -285.13463249759144,
+    "projected_residual": 7.099640293972477,
+    "objective_decrease": 0.0006505739944486777,
+    "elapsed_seconds": 71.87678529700497,
+    "line_search": {
+      "iteration": 44,
+      "direction_restart": null,
+      "beta_prplus": 0.2782492408767128,
+      "direction_l2": 2338939.4570134846,
+      "raw_direction_maxabs": 5823470.25142138,
+      "initial_eta": 2.5483620589555958e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.5483620589555958e-15,
+          "trials": [
+            {
+              "eta": 2.5483620589555958e-15,
+              "slope": -0.008077865911055911,
+              "changed": true,
+              "objective": -285.11208151520736,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.2741810294777979e-15,
+              "slope": -0.004038932956055186,
+              "changed": true,
+              "objective": -285.1317210988959,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.370905147388989e-16,
+              "slope": -0.002019466477334981,
+              "changed": true,
+              "objective": -285.13463249759144,
+              "complete_objective": -285.13463249759144,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.370905147388989e-16,
+      "actual_step_l2": 1.4901161439425703e-09,
+      "actual_displacement_slope": -0.002019466477334981,
+      "accepted_objective": -285.13463249759144
+    }
+  },
+  {
+    "iteration": 46,
+    "objective": -285.1346325097543,
+    "projected_residual": 7.107696487430419,
+    "objective_decrease": 1.2162843177065952e-08,
+    "elapsed_seconds": 74.90641983100795,
+    "line_search": {
+      "iteration": 45,
+      "direction_restart": null,
+      "beta_prplus": 2.947023164416405,
+      "direction_l2": 6585406.2338445205,
+      "raw_direction_maxabs": 13093043.113709971,
+      "initial_eta": 4.525510169089901e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.525510169089901e-16,
+          "trials": [
+            {
+              "eta": 4.525510169089901e-16,
+              "slope": -0.00011756239904130075,
+              "changed": true,
+              "objective": -285.1327229347884,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.2627550845449504e-16,
+              "slope": -5.878119365549425e-05,
+              "changed": true,
+              "objective": -285.13420332699155,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.1313775422724752e-16,
+              "slope": -2.9390598286725217e-05,
+              "changed": true,
+              "objective": -285.134542464644,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.656887711362376e-17,
+              "slope": -1.4695303683453866e-05,
+              "changed": true,
+              "objective": -285.134617672878,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.828443855681188e-17,
+              "slope": -7.347649244755799e-06,
+              "changed": true,
+              "objective": -285.1346325097543,
+              "complete_objective": -285.1346325097543,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.828443855681188e-17,
+      "actual_step_l2": 1.862645164054447e-10,
+      "actual_displacement_slope": -7.347649244755799e-06,
+      "accepted_objective": -285.1346325097543
+    }
+  },
+  {
+    "iteration": 47,
+    "objective": -285.135262055102,
+    "projected_residual": 7.043007872918439,
+    "objective_decrease": 0.0006295453476923285,
+    "elapsed_seconds": 75.66598842700478,
+    "line_search": {
+      "iteration": 46,
+      "direction_restart": null,
+      "beta_prplus": 0.13367662891608326,
+      "direction_l2": 2558169.8615337824,
+      "raw_direction_maxabs": 6921930.862381076,
+      "initial_eta": 1.45623259194968e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.45623259194968e-16,
+          "trials": [
+            {
+              "eta": 1.45623259194968e-16,
+              "slope": -0.0008452132002553648,
+              "changed": true,
+              "objective": -285.135262055102,
+              "complete_objective": -285.135262055102,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.45623259194968e-16,
+      "actual_step_l2": 3.725290322152233e-10,
+      "actual_displacement_slope": -0.0008452132002553648,
+      "accepted_objective": -285.135262055102
+    }
+  },
+  {
+    "iteration": 48,
+    "objective": -285.1353895374424,
+    "projected_residual": 7.435112535448759,
+    "objective_decrease": 0.00012748234041737305,
+    "elapsed_seconds": 76.42901667702245,
+    "line_search": {
+      "iteration": 47,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 1132046.420526568,
+      "raw_direction_maxabs": 2926550.1571065225,
+      "initial_eta": 6.581515129776083e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 6.581515129776083e-16,
+          "trials": [
+            {
+              "eta": 6.581515129776083e-16,
+              "slope": -0.0008434403144192471,
+              "changed": true,
+              "objective": -285.1353895374424,
+              "complete_objective": -285.1353895374424,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.581515129776083e-16,
+      "actual_step_l2": 7.450580639855093e-10,
+      "actual_displacement_slope": -0.0008434403144192471,
+      "accepted_objective": -285.1353895374424
+    }
+  },
+  {
+    "iteration": 49,
+    "objective": -285.13542501003855,
+    "projected_residual": 7.494198409838838,
+    "objective_decrease": 3.547259615288567e-05,
+    "elapsed_seconds": 78.31971094702021,
+    "line_search": {
+      "iteration": 48,
+      "direction_restart": null,
+      "beta_prplus": 2.348697500448977,
+      "direction_l2": 2391882.648171181,
+      "raw_direction_maxabs": 4619417.84710378,
+      "initial_eta": 6.229888113910406e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.229888113910406e-16,
+          "trials": [
+            {
+              "eta": 6.229888113910406e-16,
+              "slope": -0.0002793093265974242,
+              "changed": true,
+              "objective": -284.579312360636,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.114944056955203e-16,
+              "slope": -0.00013965465899893695,
+              "changed": true,
+              "objective": -284.5787450001922,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.5574720284776016e-16,
+              "slope": -6.982732974405066e-05,
+              "changed": true,
+              "objective": -285.13542501003855,
+              "complete_objective": -285.13542501003855,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.5574720284776016e-16,
+      "actual_step_l2": 3.725290289328402e-10,
+      "actual_displacement_slope": -6.982732974405066e-05,
+      "accepted_objective": -285.13542501003855
+    }
+  },
+  {
+    "iteration": 50,
+    "objective": -285.13629214695106,
+    "projected_residual": 7.2725422143908105,
+    "objective_decrease": 0.0008671369125181627,
+    "elapsed_seconds": 79.0821386250027,
+    "line_search": {
+      "iteration": 49,
+      "direction_restart": null,
+      "beta_prplus": 0.8670239323289781,
+      "direction_l2": 3038386.273837674,
+      "raw_direction_maxabs": 7483462.946853632,
+      "initial_eta": 2.452150552025187e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.452150552025187e-16,
+          "trials": [
+            {
+              "eta": 2.452150552025187e-16,
+              "slope": -0.0012626259411809542,
+              "changed": true,
+              "objective": -285.13629214695106,
+              "complete_objective": -285.13629214695106,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.452150552025187e-16,
+      "actual_step_l2": 7.45058056817398e-10,
+      "actual_displacement_slope": -0.0012626259411809542,
+      "accepted_objective": -285.13629214695106
+    }
+  },
+  {
+    "iteration": 51,
+    "objective": -285.1365154286233,
+    "projected_residual": 7.0705776454469715,
+    "objective_decrease": 0.00022328167221985495,
+    "elapsed_seconds": 80.40565891400911,
+    "line_search": {
+      "iteration": 50,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 842663.0656234975,
+      "raw_direction_maxabs": 2194485.037396442,
+      "initial_eta": 1.7683415524237313e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.7683415524237313e-15,
+          "trials": [
+            {
+              "eta": 1.7683415524237313e-15,
+              "slope": -0.001255665813404828,
+              "changed": true,
+              "objective": -285.13580993723883,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.841707762118657e-16,
+              "slope": -0.0006278329056229714,
+              "changed": true,
+              "objective": -285.1365154286233,
+              "complete_objective": -285.1365154286233,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 8.841707762118657e-16,
+      "actual_step_l2": 7.450580561026872e-10,
+      "actual_displacement_slope": -0.0006278329056229714,
+      "accepted_objective": -285.1365154286233
+    }
+  },
+  {
+    "iteration": 52,
+    "objective": -285.13708690284375,
+    "projected_residual": 7.1107642013474806,
+    "objective_decrease": 0.0005714742204645518,
+    "elapsed_seconds": 81.16562450502533,
+    "line_search": {
+      "iteration": 51,
+      "direction_restart": null,
+      "beta_prplus": 3.603988205411386,
+      "direction_l2": 3129939.0748568564,
+      "raw_direction_maxabs": 6450894.694184844,
+      "initial_eta": 4.760847021514381e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.760847021514381e-16,
+          "trials": [
+            {
+              "eta": 4.760847021514381e-16,
+              "slope": -0.0006881025406945215,
+              "changed": true,
+              "objective": -285.13708690284375,
+              "complete_objective": -285.13708690284375,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.760847021514381e-16,
+      "actual_step_l2": 1.4901161122778871e-09,
+      "actual_displacement_slope": -0.0006881025406945215,
+      "accepted_objective": -285.13708690284375
+    }
+  },
+  {
+    "iteration": 53,
+    "objective": -285.1386116854106,
+    "projected_residual": 7.213124977392378,
+    "objective_decrease": 0.0015247825668325277,
+    "elapsed_seconds": 82.49212142502074,
+    "line_search": {
+      "iteration": 52,
+      "direction_restart": null,
+      "beta_prplus": 1.1196335253683796,
+      "direction_l2": 4557880.652832777,
+      "raw_direction_maxabs": 8600159.761702228,
+      "initial_eta": 6.538635939718002e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.538635939718002e-16,
+          "trials": [
+            {
+              "eta": 6.538635939718002e-16,
+              "slope": -0.004858829685581266,
+              "changed": true,
+              "objective": -284.5823343295664,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.269317969859001e-16,
+              "slope": -0.002429414841943367,
+              "changed": true,
+              "objective": -285.1386116854106,
+              "complete_objective": -285.1386116854106,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.269317969859001e-16,
+      "actual_step_l2": 1.4901161123877251e-09,
+      "actual_displacement_slope": -0.002429414841943367,
+      "accepted_objective": -285.1386116854106
+    }
+  },
+  {
+    "iteration": 54,
+    "objective": -285.1406252664803,
+    "projected_residual": 7.043931285896974,
+    "objective_decrease": 0.0020135810697183842,
+    "elapsed_seconds": 83.24748090500361,
+    "line_search": {
+      "iteration": 53,
+      "direction_restart": null,
+      "beta_prplus": 0.14723405396729716,
+      "direction_l2": 1283033.544353727,
+      "raw_direction_maxabs": 2674576.9126351876,
+      "initial_eta": 2.322801487062144e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.322801487062144e-15,
+          "trials": [
+            {
+              "eta": 2.322801487062144e-15,
+              "slope": -0.002047152045771752,
+              "changed": true,
+              "objective": -285.1406252664803,
+              "complete_objective": -285.1406252664803,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.322801487062144e-15,
+      "actual_step_l2": 2.980232222808867e-09,
+      "actual_displacement_slope": -0.002047152045771752,
+      "accepted_objective": -285.1406252664803
+    }
+  },
+  {
+    "iteration": 55,
+    "objective": -285.14208990687143,
+    "projected_residual": 7.513161249072037,
+    "objective_decrease": 0.0014646403911342532,
+    "elapsed_seconds": 84.57576766202692,
+    "line_search": {
+      "iteration": 54,
+      "direction_restart": null,
+      "beta_prplus": 0.16781294129420984,
+      "direction_l2": 904579.6925716446,
+      "raw_direction_maxabs": 1852366.7504595919,
+      "initial_eta": 6.589208772388678e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.589208772388678e-15,
+          "trials": [
+            {
+              "eta": 6.589208772388678e-15,
+              "slope": -0.004144128807543236,
+              "changed": true,
+              "objective": -284.58699936543945,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.294604386194339e-15,
+              "slope": -0.0020720644034199357,
+              "changed": true,
+              "objective": -285.14208990687143,
+              "complete_objective": -285.14208990687143,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.294604386194339e-15,
+      "actual_step_l2": 2.980232222384485e-09,
+      "actual_displacement_slope": -0.0020720644034199357,
+      "accepted_objective": -285.14208990687143
+    }
+  },
+  {
+    "iteration": 56,
+    "objective": -285.1439927415001,
+    "projected_residual": 7.5645336245902906,
+    "objective_decrease": 0.0019028346286518172,
+    "elapsed_seconds": 85.90052565501537,
+    "line_search": {
+      "iteration": 55,
+      "direction_restart": null,
+      "beta_prplus": 16.65261411598015,
+      "direction_l2": 15460212.576872218,
+      "raw_direction_maxabs": 32278179.865719233,
+      "initial_eta": 3.8553573666157455e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.8553573666157455e-16,
+          "trials": [
+            {
+              "eta": 3.8553573666157455e-16,
+              "slope": -0.0038840290698470255,
+              "changed": true,
+              "objective": -284.58281766884824,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9276786833078727e-16,
+              "slope": -0.0019420145436649986,
+              "changed": true,
+              "objective": -285.1439927415001,
+              "complete_objective": -285.1439927415001,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.9276786833078727e-16,
+      "actual_step_l2": 2.980232222672839e-09,
+      "actual_displacement_slope": -0.0019420145436649986,
+      "accepted_objective": -285.1439927415001
+    }
+  },
+  {
+    "iteration": 57,
+    "objective": -285.1485938499339,
+    "projected_residual": 7.214516336258229,
+    "objective_decrease": 0.004601108433803347,
+    "elapsed_seconds": 86.6568872120115,
+    "line_search": {
+      "iteration": 56,
+      "direction_restart": null,
+      "beta_prplus": 6.584472884857965,
+      "direction_l2": 102780698.70208107,
+      "raw_direction_maxabs": 213958953.896864,
+      "initial_eta": 5.799205999389643e-17,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 5.799205999389643e-17,
+          "trials": [
+            {
+              "eta": 5.799205999389643e-17,
+              "slope": -0.008083552266685395,
+              "changed": true,
+              "objective": -285.1485938499339,
+              "complete_objective": -285.1485938499339,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.799205999389643e-17,
+      "actual_step_l2": 5.960464445359366e-09,
+      "actual_displacement_slope": -0.008083552266685395,
+      "accepted_objective": -285.1485938499339
+    }
+  },
+  {
+    "iteration": 58,
+    "objective": -285.1487889541963,
+    "projected_residual": 7.116403457068379,
+    "objective_decrease": 0.00019510426238866785,
+    "elapsed_seconds": 89.11688521600445,
+    "line_search": {
+      "iteration": 57,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 751423.109777388,
+      "raw_direction_maxabs": 1474266.8912690997,
+      "initial_eta": 1.586446934570638e-14,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.586446934570638e-14,
+          "trials": [
+            {
+              "eta": 1.586446934570638e-14,
+              "slope": -0.008957661458340385,
+              "changed": true,
+              "objective": -285.07414201231705,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.93223467285319e-15,
+              "slope": -0.004478830729066509,
+              "changed": true,
+              "objective": -285.1349745137913,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.966117336426595e-15,
+              "slope": -0.002239415366940275,
+              "changed": true,
+              "objective": -285.1468117289871,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9830586682132977e-15,
+              "slope": -0.001119707682161011,
+              "changed": true,
+              "objective": -285.1487889541963,
+              "complete_objective": -285.1487889541963,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.9830586682132977e-15,
+      "actual_step_l2": 1.4901161111384105e-09,
+      "actual_displacement_slope": -0.001119707682161011,
+      "accepted_objective": -285.1487889541963
+    }
+  },
+  {
+    "iteration": 59,
+    "objective": -285.14882586904844,
+    "projected_residual": 7.138950291497287,
+    "objective_decrease": 3.6914852159952716e-05,
+    "elapsed_seconds": 90.51525670700357,
+    "line_search": {
+      "iteration": 58,
+      "direction_restart": null,
+      "beta_prplus": 13.654814798227164,
+      "direction_l2": 10064479.106503904,
+      "raw_direction_maxabs": 20798799.87677062,
+      "initial_eta": 2.9611390621805003e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.9611390621805003e-16,
+          "trials": [
+            {
+              "eta": 2.9611390621805003e-16,
+              "slope": -0.0004903479313752879,
+              "changed": true,
+              "objective": -285.14842620080225,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.4805695310902501e-16,
+              "slope": -0.00024517396543987784,
+              "changed": true,
+              "objective": -285.14882586904844,
+              "complete_objective": -285.14882586904844,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.4805695310902501e-16,
+      "actual_step_l2": 1.4901161124285653e-09,
+      "actual_displacement_slope": -0.00024517396543987784,
+      "accepted_objective": -285.14882586904844
+    }
+  },
+  {
+    "iteration": 60,
+    "objective": -285.1524259351915,
+    "projected_residual": 7.044425864711188,
+    "objective_decrease": 0.0036000661430648506,
+    "elapsed_seconds": 91.27468331501586,
+    "line_search": {
+      "iteration": 59,
+      "direction_restart": null,
+      "beta_prplus": 0.8373250981128532,
+      "direction_l2": 9290977.033791974,
+      "raw_direction_maxabs": 18786952.068033997,
+      "initial_eta": 3.207662890584924e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.207662890584924e-16,
+          "trials": [
+            {
+              "eta": 3.207662890584924e-16,
+              "slope": -0.005229220743601106,
+              "changed": true,
+              "objective": -285.1524259351915,
+              "complete_objective": -285.1524259351915,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.207662890584924e-16,
+      "actual_step_l2": 2.9802322255148373e-09,
+      "actual_displacement_slope": -0.005229220743601106,
+      "accepted_objective": -285.1524259351915
+    }
+  },
+  {
+    "iteration": 61,
+    "objective": -285.1530886725195,
+    "projected_residual": 7.445948481493029,
+    "objective_decrease": 0.0006627373280139182,
+    "elapsed_seconds": 93.17018663301133,
+    "line_search": {
+      "iteration": 60,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 710126.2207606958,
+      "raw_direction_maxabs": 1401303.394045102,
+      "initial_eta": 8.393528188051911e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 8.393528188051911e-15,
+          "trials": [
+            {
+              "eta": 8.393528188051911e-15,
+              "slope": -0.004232682095299008,
+              "changed": true,
+              "objective": -284.59755966867704,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.196764094025956e-15,
+              "slope": -0.002116341049900955,
+              "changed": true,
+              "objective": -284.5970426714017,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.098382047012978e-15,
+              "slope": -0.001058170521315549,
+              "changed": true,
+              "objective": -285.1530886725195,
+              "complete_objective": -285.1530886725195,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.098382047012978e-15,
+      "actual_step_l2": 1.4901161094742079e-09,
+      "actual_displacement_slope": -0.001058170521315549,
+      "accepted_objective": -285.1530886725195
+    }
+  },
+  {
+    "iteration": 62,
+    "objective": -285.1553729370824,
+    "projected_residual": 7.213702105886051,
+    "objective_decrease": 0.0022842645628884384,
+    "elapsed_seconds": 93.93119319001562,
+    "line_search": {
+      "iteration": 61,
+      "direction_restart": null,
+      "beta_prplus": 4.610645151279239,
+      "direction_l2": 3812068.4469206263,
+      "raw_direction_maxabs": 7899583.171711653,
+      "initial_eta": 7.817887481416645e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 7.817887481416645e-16,
+          "trials": [
+            {
+              "eta": 7.817887481416645e-16,
+              "slope": -0.0024557504150556977,
+              "changed": true,
+              "objective": -285.1553729370824,
+              "complete_objective": -285.1553729370824,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.817887481416645e-16,
+      "actual_step_l2": 2.9802322195473206e-09,
+      "actual_displacement_slope": -0.0024557504150556977,
+      "accepted_objective": -285.1553729370824
+    }
+  },
+  {
+    "iteration": 63,
+    "objective": -285.15561093419973,
+    "projected_residual": 7.115516518806194,
+    "objective_decrease": 0.00023799711732408468,
+    "elapsed_seconds": 95.82822603802197,
+    "line_search": {
+      "iteration": 62,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 750708.5549976092,
+      "raw_direction_maxabs": 1447622.7654705846,
+      "initial_eta": 7.939784886444545e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 7.939784886444545e-15,
+          "trials": [
+            {
+              "eta": 7.939784886444545e-15,
+              "slope": -0.004474571646862157,
+              "changed": true,
+              "objective": -285.1427337821794,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.969892443222273e-15,
+              "slope": -0.0022372858226938092,
+              "changed": true,
+              "objective": -285.15379295280667,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9849462216111363e-15,
+              "slope": -0.001118642911069983,
+              "changed": true,
+              "objective": -285.15561093419973,
+              "complete_objective": -285.15561093419973,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.9849462216111363e-15,
+      "actual_step_l2": 1.4901161091384482e-09,
+      "actual_displacement_slope": -0.001118642911069983,
+      "accepted_objective": -285.15561093419973
+    }
+  },
+  {
+    "iteration": 64,
+    "objective": -285.1557855867155,
+    "projected_residual": 7.136928796062465,
+    "objective_decrease": 0.00017465251579551477,
+    "elapsed_seconds": 97.1557883839996,
+    "line_search": {
+      "iteration": 63,
+      "direction_restart": null,
+      "beta_prplus": 12.971162701949364,
+      "direction_l2": 9607264.050700774,
+      "raw_direction_maxabs": 20173008.377347864,
+      "initial_eta": 3.102061317924859e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.102061317924859e-16,
+          "trials": [
+            {
+              "eta": 3.102061317924859e-16,
+              "slope": -0.0006862668794001036,
+              "changed": true,
+              "objective": -285.15560914479795,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.5510306589624296e-16,
+              "slope": -0.00034313344105618286,
+              "changed": true,
+              "objective": -285.1557855867155,
+              "complete_objective": -285.1557855867155,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.5510306589624296e-16,
+      "actual_step_l2": 1.4901161100411136e-09,
+      "actual_displacement_slope": -0.00034313344105618286,
+      "accepted_objective": -285.1557855867155
+    }
+  },
+  {
+    "iteration": 65,
+    "objective": -285.1591130081431,
+    "projected_residual": 7.317804608164609,
+    "objective_decrease": 0.003327421427570698,
+    "elapsed_seconds": 97.92141762102256,
+    "line_search": {
+      "iteration": 64,
+      "direction_restart": null,
+      "beta_prplus": 0.7373121629343541,
+      "direction_l2": 8101593.963063397,
+      "raw_direction_maxabs": 16236145.599748116,
+      "initial_eta": 3.678575146655873e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 3.678575146655873e-16,
+          "trials": [
+            {
+              "eta": 3.678575146655873e-16,
+              "slope": -0.005682341580453169,
+              "changed": true,
+              "objective": -285.1591130081431,
+              "complete_objective": -285.1591130081431,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.678575146655873e-16,
+      "actual_step_l2": 2.9802322182571752e-09,
+      "actual_displacement_slope": -0.005682341580453169,
+      "accepted_objective": -285.1591130081431
+    }
+  },
+  {
+    "iteration": 66,
+    "objective": -285.1630990562952,
+    "projected_residual": 7.054484752714732,
+    "objective_decrease": 0.003986048152114563,
+    "elapsed_seconds": 98.68196973402519,
+    "line_search": {
+      "iteration": 65,
+      "direction_restart": null,
+      "beta_prplus": 0.18484080074510137,
+      "direction_l2": 2093500.031584399,
+      "raw_direction_maxabs": 4372118.490036003,
+      "initial_eta": 2.8471288973439195e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.8471288973439195e-15,
+          "trials": [
+            {
+              "eta": 2.8471288973439195e-15,
+              "slope": -0.004291563541359041,
+              "changed": true,
+              "objective": -285.1630990562952,
+              "complete_objective": -285.1630990562952,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.8471288973439195e-15,
+      "actual_step_l2": 5.960464437050816e-09,
+      "actual_displacement_slope": -0.004291563541359041,
+      "accepted_objective": -285.1630990562952
+    }
+  },
+  {
+    "iteration": 67,
+    "objective": -285.16507894253556,
+    "projected_residual": 7.388176045512379,
+    "objective_decrease": 0.0019798862403490602,
+    "elapsed_seconds": 100.57602877001045,
+    "line_search": {
+      "iteration": 66,
+      "direction_restart": null,
+      "beta_prplus": 1.7760328003285442,
+      "direction_l2": 4449081.88416931,
+      "raw_direction_maxabs": 9151600.266895048,
+      "initial_eta": 2.6794132327657516e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.6794132327657516e-15,
+          "trials": [
+            {
+              "eta": 2.6794132327657516e-15,
+              "slope": -0.009884862470569751,
+              "changed": true,
+              "objective": -284.6125280072384,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.3397066163828758e-15,
+              "slope": -0.004942431235568134,
+              "changed": true,
+              "objective": -284.6099458409508,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.698533081914379e-16,
+              "slope": -0.0024712156178522786,
+              "changed": true,
+              "objective": -285.16507894253556,
+              "complete_objective": -285.16507894253556,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.698533081914379e-16,
+      "actual_step_l2": 2.980232217394676e-09,
+      "actual_displacement_slope": -0.0024712156178522786,
+      "accepted_objective": -285.16507894253556
+    }
+  },
+  {
+    "iteration": 68,
+    "objective": -285.169124218912,
+    "projected_residual": 7.384830558662444,
+    "objective_decrease": 0.004045276376416496,
+    "elapsed_seconds": 101.33403196602012,
+    "line_search": {
+      "iteration": 67,
+      "direction_restart": null,
+      "beta_prplus": 1.301886799415155,
+      "direction_l2": 6393264.247806762,
+      "raw_direction_maxabs": 13348595.79821227,
+      "initial_eta": 9.323037815673137e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 9.323037815673137e-16,
+          "trials": [
+            {
+              "eta": 9.323037815673137e-16,
+              "slope": -0.0040522727773280795,
+              "changed": true,
+              "objective": -285.169124218912,
+              "complete_objective": -285.169124218912,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 9.323037815673137e-16,
+      "actual_step_l2": 5.960464434432295e-09,
+      "actual_displacement_slope": -0.0040522727773280795,
+      "accepted_objective": -285.169124218912
+    }
+  },
+  {
+    "iteration": 69,
+    "objective": -285.16928157136186,
+    "projected_residual": 7.084893117422415,
+    "objective_decrease": 0.0001573524498894585,
+    "elapsed_seconds": 104.36040908101131,
+    "line_search": {
+      "iteration": 68,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 1157027.7023668007,
+      "raw_direction_maxabs": 3380215.9608909404,
+      "initial_eta": 1.0303062618534797e-14,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.0303062618534797e-14,
+          "trials": [
+            {
+              "eta": 1.0303062618534797e-14,
+              "slope": -0.013792844937900213,
+              "changed": true,
+              "objective": -284.8861025601755,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.151531309267398e-15,
+              "slope": -0.006896422469221186,
+              "changed": true,
+              "objective": -285.10993207367824,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.575765654633699e-15,
+              "slope": -0.0034482112348413834,
+              "changed": true,
+              "objective": -285.1584391617537,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.2878828273168496e-15,
+              "slope": -0.001724105618072382,
+              "changed": true,
+              "objective": -285.16774800928465,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.439414136584248e-16,
+              "slope": -0.000862052808408394,
+              "changed": true,
+              "objective": -285.16928157136186,
+              "complete_objective": -285.16928157136186,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.439414136584248e-16,
+      "actual_step_l2": 7.450580540509047e-10,
+      "actual_displacement_slope": -0.000862052808408394,
+      "accepted_objective": -285.16928157136186
+    }
+  },
+  {
+    "iteration": 70,
+    "objective": -285.1692819820227,
+    "projected_residual": 7.088557655552442,
+    "objective_decrease": 4.1066084577323636e-07,
+    "elapsed_seconds": 107.95671287202276,
+    "line_search": {
+      "iteration": 69,
+      "direction_restart": null,
+      "beta_prplus": 2.8527777831075563,
+      "direction_l2": 2862742.898749007,
+      "raw_direction_maxabs": 5674492.39951043,
+      "initial_eta": 5.205204102516425e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 5.205204102516425e-16,
+          "trials": [
+            {
+              "eta": 5.205204102516425e-16,
+              "slope": -3.8340520988965784e-05,
+              "changed": true,
+              "objective": -285.1684674225141,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.6026020512582127e-16,
+              "slope": -1.9170263319887455e-05,
+              "changed": true,
+              "objective": -285.1690935389277,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.3013010256291063e-16,
+              "slope": -9.585127792337483e-06,
+              "changed": true,
+              "objective": -285.1692401462855,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.506505128145532e-17,
+              "slope": -4.792567880868165e-06,
+              "changed": true,
+              "objective": -285.16927371263097,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.253252564072766e-17,
+              "slope": -2.396278816297812e-06,
+              "changed": true,
+              "objective": -285.1692808188993,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.626626282036383e-17,
+              "slope": -1.1981448982302554e-06,
+              "changed": true,
+              "objective": -285.1692819820227,
+              "complete_objective": -285.1692819820227,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.626626282036383e-17,
+      "actual_step_l2": 4.656612864161408e-11,
+      "actual_displacement_slope": -1.1981448982302554e-06,
+      "accepted_objective": -285.1692819820227
+    }
+  },
+  {
+    "iteration": 71,
+    "objective": -285.16942981726453,
+    "projected_residual": 7.070246843654618,
+    "objective_decrease": 0.0001478352418189388,
+    "elapsed_seconds": 108.71948507599882,
+    "line_search": {
+      "iteration": 70,
+      "direction_restart": null,
+      "beta_prplus": 0.049213391790873105,
+      "direction_l2": 1771243.989699487,
+      "raw_direction_maxabs": 5927708.891024459,
+      "initial_eta": 5.258014018668832e-17,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 5.258014018668832e-17,
+          "trials": [
+            {
+              "eta": 5.258014018668832e-17,
+              "slope": -0.00016397597286897742,
+              "changed": true,
+              "objective": -285.16942981726453,
+              "complete_objective": -285.16942981726453,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.258014018668832e-17,
+      "actual_step_l2": 9.313225690678068e-11,
+      "actual_displacement_slope": -0.00016397597286897742,
+      "accepted_objective": -285.16942981726453
+    }
+  },
+  {
+    "iteration": 72,
+    "objective": -285.1696334512181,
+    "projected_residual": 7.034688714115846,
+    "objective_decrease": 0.00020363395356071123,
+    "elapsed_seconds": 109.48002714902395,
+    "line_search": {
+      "iteration": 71,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 1416267.0988186393,
+      "raw_direction_maxabs": 4640191.85399365,
+      "initial_eta": 1.3151792763450586e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 1.3151792763450586e-16,
+          "trials": [
+            {
+              "eta": 1.3151792763450586e-16,
+              "slope": -0.0002638003018749533,
+              "changed": true,
+              "objective": -285.1696334512181,
+              "complete_objective": -285.1696334512181,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.3151792763450586e-16,
+      "actual_step_l2": 1.8626451330756568e-10,
+      "actual_displacement_slope": -0.0002638003018749533,
+      "accepted_objective": -285.1696334512181
+    }
+  },
+  {
+    "iteration": 73,
+    "objective": -285.1698471687237,
+    "projected_residual": 7.245267869651799,
+    "objective_decrease": 0.00021371750563048408,
+    "elapsed_seconds": 110.24021877601626,
+    "line_search": {
+      "iteration": 72,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 852950.8300205391,
+      "raw_direction_maxabs": 1873223.0175266345,
+      "initial_eta": 4.3675322598157367e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 4.3675322598157367e-16,
+          "trials": [
+            {
+              "eta": 4.3675322598157367e-16,
+              "slope": -0.00031774894321423493,
+              "changed": true,
+              "objective": -285.1698471687237,
+              "complete_objective": -285.1698471687237,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.3675322598157367e-16,
+      "actual_step_l2": 3.725290275016077e-10,
+      "actual_displacement_slope": -0.00031774894321423493,
+      "accepted_objective": -285.1698471687237
+    }
+  },
+  {
+    "iteration": 74,
+    "objective": -285.17036940348106,
+    "projected_residual": 7.099293126397603,
+    "objective_decrease": 0.0005222347573408115,
+    "elapsed_seconds": 111.00404756702483,
+    "line_search": {
+      "iteration": 73,
+      "direction_restart": null,
+      "beta_prplus": 0.49425643082888093,
+      "direction_l2": 1027686.3659847871,
+      "raw_direction_maxabs": 2173567.1016199053,
+      "initial_eta": 7.249858319267072e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 7.249858319267072e-16,
+          "trials": [
+            {
+              "eta": 7.249858319267072e-16,
+              "slope": -0.0005433440460403615,
+              "changed": true,
+              "objective": -285.17036940348106,
+              "complete_objective": -285.17036940348106,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.249858319267072e-16,
+      "actual_step_l2": 7.450580532525457e-10,
+      "actual_displacement_slope": -0.0005433440460403615,
+      "accepted_objective": -285.17036940348106
+    }
+  },
+  {
+    "iteration": 75,
+    "objective": -285.17138258838656,
+    "projected_residual": 7.12268088195541,
+    "objective_decrease": 0.0010131849055028397,
+    "elapsed_seconds": 111.76363068202045,
+    "line_search": {
+      "iteration": 74,
+      "direction_restart": null,
+      "beta_prplus": 0.005486991655109696,
+      "direction_l2": 685928.9757695339,
+      "raw_direction_maxabs": 1454719.9630069584,
+      "initial_eta": 2.172405830841818e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.172405830841818e-15,
+          "trials": [
+            {
+              "eta": 2.172405830841818e-15,
+              "slope": -0.0010138123667648576,
+              "changed": true,
+              "objective": -285.17138258838656,
+              "complete_objective": -285.17138258838656,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.172405830841818e-15,
+      "actual_step_l2": 1.4901161059316497e-09,
+      "actual_displacement_slope": -0.0010138123667648576,
+      "accepted_objective": -285.17138258838656
+    }
+  },
+  {
+    "iteration": 76,
+    "objective": -285.17327012545627,
+    "projected_residual": 7.062295427532536,
+    "objective_decrease": 0.0018875370697060134,
+    "elapsed_seconds": 112.52950557600707,
+    "line_search": {
+      "iteration": 75,
+      "direction_restart": null,
+      "beta_prplus": 0.010079236960002328,
+      "direction_l2": 690194.6709611407,
+      "raw_direction_maxabs": 1452227.4362261742,
+      "initial_eta": 4.317958885010129e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.317958885010129e-15,
+          "trials": [
+            {
+              "eta": 4.317958885010129e-15,
+              "slope": -0.0020364484737176456,
+              "changed": true,
+              "objective": -285.17327012545627,
+              "complete_objective": -285.17327012545627,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.317958885010129e-15,
+      "actual_step_l2": 2.9802322116205116e-09,
+      "actual_displacement_slope": -0.0020364484737176456,
+      "accepted_objective": -285.17327012545627
+    }
+  },
+  {
+    "iteration": 77,
+    "objective": -285.1742279100123,
+    "projected_residual": 7.391892407592633,
+    "objective_decrease": 0.0009577845560215792,
+    "elapsed_seconds": 114.43105930500315,
+    "line_search": {
+      "iteration": 76,
+      "direction_restart": null,
+      "beta_prplus": 2.662048716806765,
+      "direction_l2": 2674067.762086898,
+      "raw_direction_maxabs": 5294304.69347428,
+      "initial_eta": 2.228987801935637e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.228987801935637e-15,
+          "trials": [
+            {
+              "eta": 2.228987801935637e-15,
+              "slope": -0.006034027894344543,
+              "changed": true,
+              "objective": -284.6184656882991,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.1144939009678185e-15,
+              "slope": -0.003017013945670264,
+              "changed": true,
+              "objective": -284.618046497052,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 5.572469504839093e-16,
+              "slope": -0.001508506972346379,
+              "changed": true,
+              "objective": -285.1742279100123,
+              "complete_objective": -285.1742279100123,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.572469504839093e-16,
+      "actual_step_l2": 1.4901161046324168e-09,
+      "actual_displacement_slope": -0.001508506972346379,
+      "accepted_objective": -285.1742279100123
+    }
+  },
+  {
+    "iteration": 78,
+    "objective": -285.1761241847204,
+    "projected_residual": 7.44139346049019,
+    "objective_decrease": 0.0018962747080877307,
+    "elapsed_seconds": 115.19640631601214,
+    "line_search": {
+      "iteration": 77,
+      "direction_restart": null,
+      "beta_prplus": 1.209306972050793,
+      "direction_l2": 3721067.4396050596,
+      "raw_direction_maxabs": 7856220.518921005,
+      "initial_eta": 8.009078732475605e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 8.009078732475605e-16,
+          "trials": [
+            {
+              "eta": 8.009078732475605e-16,
+              "slope": -0.0019173310865562851,
+              "changed": true,
+              "objective": -285.1761241847204,
+              "complete_objective": -285.1761241847204,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 8.009078732475605e-16,
+      "actual_step_l2": 2.9802322081692883e-09,
+      "actual_displacement_slope": -0.0019173310865562851,
+      "accepted_objective": -285.1761241847204
+    }
+  },
+  {
+    "iteration": 79,
+    "objective": -285.1768556541525,
+    "projected_residual": 7.099517913239405,
+    "objective_decrease": 0.00073146943213942,
+    "elapsed_seconds": 117.09295026000473,
+    "line_search": {
+      "iteration": 78,
+      "direction_restart": null,
+      "beta_prplus": 0.36097419719451845,
+      "direction_l2": 2400524.174016958,
+      "raw_direction_maxabs": 5672771.768660377,
+      "initial_eta": 2.48298454181552e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.48298454181552e-15,
+          "trials": [
+            {
+              "eta": 2.48298454181552e-15,
+              "slope": -0.007729241433074209,
+              "changed": true,
+              "objective": -285.1580719903983,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.24149227090776e-15,
+              "slope": -0.00386462071801838,
+              "changed": true,
+              "objective": -285.17451668860053,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.2074613545388e-16,
+              "slope": -0.0019323103569092435,
+              "changed": true,
+              "objective": -285.1768556541525,
+              "complete_objective": -285.1768556541525,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.2074613545388e-16,
+      "actual_step_l2": 1.4901161037075079e-09,
+      "actual_displacement_slope": -0.0019323103569092435,
+      "accepted_objective": -285.1768556541525
+    }
+  },
+  {
+    "iteration": 80,
+    "objective": -285.1769072010379,
+    "projected_residual": 7.12313781962436,
+    "objective_decrease": 5.154688540187635e-05,
+    "elapsed_seconds": 118.99096903399914,
+    "line_search": {
+      "iteration": 79,
+      "direction_restart": null,
+      "beta_prplus": 2.708354043862969,
+      "direction_l2": 6369116.146203337,
+      "raw_direction_maxabs": 13060549.663675083,
+      "initial_eta": 4.679192746691466e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.679192746691466e-16,
+          "trials": [
+            {
+              "eta": 4.679192746691466e-16,
+              "slope": -0.0005516678057019225,
+              "changed": true,
+              "objective": -285.1759514549602,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.339596373345733e-16,
+              "slope": -0.0002758339030836013,
+              "changed": true,
+              "objective": -285.17677952931797,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.1697981866728664e-16,
+              "slope": -0.0001379169448059137,
+              "changed": true,
+              "objective": -285.1769072010379,
+              "complete_objective": -285.1769072010379,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.1697981866728664e-16,
+      "actual_step_l2": 7.450580499503552e-10,
+      "actual_displacement_slope": -0.0001379169448059137,
+      "accepted_objective": -285.1769072010379
+    }
+  },
+  {
+    "iteration": 81,
+    "objective": -285.1786760112293,
+    "projected_residual": 7.043132714364793,
+    "objective_decrease": 0.0017688101913790888,
+    "elapsed_seconds": 119.7550055020256,
+    "line_search": {
+      "iteration": 80,
+      "direction_restart": null,
+      "beta_prplus": 0.6505891398687853,
+      "direction_l2": 5023789.192874866,
+      "raw_direction_maxabs": 9911704.329666357,
+      "initial_eta": 2.966119880217328e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.966119880217328e-16,
+          "trials": [
+            {
+              "eta": 2.966119880217328e-16,
+              "slope": -0.0024533762329858903,
+              "changed": true,
+              "objective": -285.1786760112293,
+              "complete_objective": -285.1786760112293,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.966119880217328e-16,
+      "actual_step_l2": 1.4901161014237257e-09,
+      "actual_displacement_slope": -0.0024533762329858903,
+      "accepted_objective": -285.1786760112293
+    }
+  },
+  {
+    "iteration": 82,
+    "objective": -285.17893855710685,
+    "projected_residual": 7.567183090240344,
+    "objective_decrease": 0.00026254587754692693,
+    "elapsed_seconds": 121.0950326770253,
+    "line_search": {
+      "iteration": 81,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 759324.487576176,
+      "raw_direction_maxabs": 1438470.1344853053,
+      "initial_eta": 3.924846691512069e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 3.924846691512069e-15,
+          "trials": [
+            {
+              "eta": 3.924846691512069e-15,
+              "slope": -0.002262963290869888,
+              "changed": true,
+              "objective": -284.62269478571665,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.9624233457560347e-15,
+              "slope": -0.0011314816442560675,
+              "changed": true,
+              "objective": -285.17893855710685,
+              "complete_objective": -285.17893855710685,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.9624233457560347e-15,
+      "actual_step_l2": 1.4901161002562262e-09,
+      "actual_displacement_slope": -0.0011314816442560675,
+      "accepted_objective": -285.17893855710685
+    }
+  },
+  {
+    "iteration": 83,
+    "objective": -285.1795794176112,
+    "projected_residual": 7.044413895449283,
+    "objective_decrease": 0.0006408605043475291,
+    "elapsed_seconds": 122.99952062801458,
+    "line_search": {
+      "iteration": 82,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 9606646.786719585,
+      "raw_direction_maxabs": 37484332.708853364,
+      "initial_eta": 3.102260618796127e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 3.102260618796127e-16,
+          "trials": [
+            {
+              "eta": 3.102260618796127e-16,
+              "slope": -0.02863003809872413,
+              "changed": true,
+              "objective": -285.16448269623754,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.5511303093980635e-16,
+              "slope": -0.014315019040817965,
+              "changed": true,
+              "objective": -285.1777379541666,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 7.755651546990317e-17,
+              "slope": -0.0071575095281918005,
+              "changed": true,
+              "objective": -285.1795794176112,
+              "complete_objective": -285.1795794176112,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.755651546990317e-17,
+      "actual_step_l2": 7.450580506495265e-10,
+      "actual_displacement_slope": -0.0071575095281918005,
+      "accepted_objective": -285.1795794176112
+    }
+  },
+  {
+    "iteration": 84,
+    "objective": -285.18049578112743,
+    "projected_residual": 7.06986503584705,
+    "objective_decrease": 0.0009163635162394712,
+    "elapsed_seconds": 123.82263348202105,
+    "line_search": {
+      "iteration": 83,
+      "direction_restart": null,
+      "beta_prplus": 0.08180162151597847,
+      "direction_l2": 741598.6653807289,
+      "raw_direction_maxabs": 1561644.422991049,
+      "initial_eta": 2.009329534774774e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.009329534774774e-15,
+          "trials": [
+            {
+              "eta": 2.009329534774774e-15,
+              "slope": -0.0009401495646131202,
+              "changed": true,
+              "objective": -285.18049578112743,
+              "complete_objective": -285.18049578112743,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.009329534774774e-15,
+      "actual_step_l2": 1.490116099720275e-09,
+      "actual_displacement_slope": -0.0009401495646131202,
+      "accepted_objective": -285.18049578112743
+    }
+  },
+  {
+    "iteration": 85,
+    "objective": -285.1808698817016,
+    "projected_residual": 7.397122291616129,
+    "objective_decrease": 0.0003741005741630943,
+    "elapsed_seconds": 125.71821573801572,
+    "line_search": {
+      "iteration": 84,
+      "direction_restart": null,
+      "beta_prplus": 0.5583342956037529,
+      "direction_l2": 1604059.7770358464,
+      "raw_direction_maxabs": 4009642.685053993,
+      "initial_eta": 1.8579308839398384e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.8579308839398384e-15,
+          "trials": [
+            {
+              "eta": 1.8579308839398384e-15,
+              "slope": -0.004001313986896276,
+              "changed": true,
+              "objective": -284.6231092572146,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 9.289654419699192e-16,
+              "slope": -0.002000656994233258,
+              "changed": true,
+              "objective": -284.62405955311914,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.644827209849596e-16,
+              "slope": -0.001000328498433056,
+              "changed": true,
+              "objective": -285.1808698817016,
+              "complete_objective": -285.1808698817016,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.644827209849596e-16,
+      "actual_step_l2": 7.450580514731631e-10,
+      "actual_displacement_slope": -0.001000328498433056,
+      "accepted_objective": -285.1808698817016
+    }
+  },
+  {
+    "iteration": 86,
+    "objective": -285.181500760335,
+    "projected_residual": 7.494027868678592,
+    "objective_decrease": 0.0006308786333875105,
+    "elapsed_seconds": 126.4865731500031,
+    "line_search": {
+      "iteration": 85,
+      "direction_restart": null,
+      "beta_prplus": 1.1424223940751868,
+      "direction_l2": 1967890.6692485367,
+      "raw_direction_maxabs": 4111868.566502194,
+      "initial_eta": 7.572148830378597e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 7.572148830378597e-16,
+          "trials": [
+            {
+              "eta": 7.572148830378597e-16,
+              "slope": -0.0007455326585488475,
+              "changed": true,
+              "objective": -285.181500760335,
+              "complete_objective": -285.181500760335,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.572148830378597e-16,
+      "actual_step_l2": 1.4901161058483998e-09,
+      "actual_displacement_slope": -0.0007455326585488475,
+      "accepted_objective": -285.181500760335
+    }
+  },
+  {
+    "iteration": 87,
+    "objective": -285.18313250050215,
+    "projected_residual": 7.12145743457718,
+    "objective_decrease": 0.0016317401671699372,
+    "elapsed_seconds": 127.25670031900518,
+    "line_search": {
+      "iteration": 86,
+      "direction_restart": null,
+      "beta_prplus": 1.6323591187672684,
+      "direction_l2": 4149540.871129091,
+      "raw_direction_maxabs": 8187108.351730759,
+      "initial_eta": 7.182077015874476e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 7.182077015874476e-16,
+          "trials": [
+            {
+              "eta": 7.182077015874476e-16,
+              "slope": -0.004253098476310606,
+              "changed": true,
+              "objective": -285.18313250050215,
+              "complete_objective": -285.18313250050215,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 7.182077015874476e-16,
+      "actual_step_l2": 2.9802322109526175e-09,
+      "actual_displacement_slope": -0.004253098476310606,
+      "accepted_objective": -285.18313250050215
+    }
+  },
+  {
+    "iteration": 88,
+    "objective": -285.18350812670536,
+    "projected_residual": 7.158136714321358,
+    "objective_decrease": 0.00037562620320841233,
+    "elapsed_seconds": 128.02413926200825,
+    "line_search": {
+      "iteration": 87,
+      "direction_restart": null,
+      "beta_prplus": 2.6584894135787915,
+      "direction_l2": 11004450.551431747,
+      "raw_direction_maxabs": 23181102.33190594,
+      "initial_eta": 5.4164125633058e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 5.4164125633058e-16,
+          "trials": [
+            {
+              "eta": 5.4164125633058e-16,
+              "slope": -0.001967391848429322,
+              "changed": true,
+              "objective": -285.18350812670536,
+              "complete_objective": -285.18350812670536,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 5.4164125633058e-16,
+      "actual_step_l2": 5.9604644210309265e-09,
+      "actual_displacement_slope": -0.001967391848429322,
+      "accepted_objective": -285.18350812670536
+    }
+  },
+  {
+    "iteration": 89,
+    "objective": -285.194262898077,
+    "projected_residual": 7.144017882856736,
+    "objective_decrease": 0.010754771371637162,
+    "elapsed_seconds": 128.79820872002165,
+    "line_search": {
+      "iteration": 88,
+      "direction_restart": null,
+      "beta_prplus": 3.8166716217208316,
+      "direction_l2": 42369089.95409398,
+      "raw_direction_maxabs": 89844978.3292767,
+      "initial_eta": 2.8135909586394066e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.8135909586394066e-16,
+          "trials": [
+            {
+              "eta": 2.8135909586394066e-16,
+              "slope": -0.011341533834543546,
+              "changed": true,
+              "objective": -285.194262898077,
+              "complete_objective": -285.194262898077,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.8135909586394066e-16,
+      "actual_step_l2": 1.1920928840328043e-08,
+      "actual_displacement_slope": -0.011341533834543546,
+      "accepted_objective": -285.194262898077
+    }
+  },
+  {
+    "iteration": 90,
+    "objective": -285.1956605630813,
+    "projected_residual": 7.56016331504896,
+    "objective_decrease": 0.001397665004276405,
+    "elapsed_seconds": 131.8274870669993,
+    "line_search": {
+      "iteration": 89,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 4440074.920393416,
+      "raw_direction_maxabs": 15659649.064660857,
+      "initial_eta": 5.369697157845157e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 5.369697157845157e-15,
+          "trials": [
+            {
+              "eta": 5.369697157845157e-15,
+              "slope": -0.10585963435127038,
+              "changed": true,
+              "objective": -284.5913005865132,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.6848485789225786e-15,
+              "slope": -0.052929817171809446,
+              "changed": true,
+              "objective": -284.6207047496174,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.3424242894612893e-15,
+              "slope": -0.026464908581106585,
+              "changed": true,
+              "objective": -284.6322359297974,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.7121214473064465e-16,
+              "slope": -0.013232454296304286,
+              "changed": true,
+              "objective": -284.6372713398454,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 3.3560607236532232e-16,
+              "slope": -0.006616227140112473,
+              "changed": true,
+              "objective": -285.1956605630813,
+              "complete_objective": -285.1956605630813,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 3.3560607236532232e-16,
+      "actual_step_l2": 1.4901161036098565e-09,
+      "actual_displacement_slope": -0.006616227140112473,
+      "accepted_objective": -285.1956605630813
+    }
+  },
+  {
+    "iteration": 91,
+    "objective": -285.19629888775864,
+    "projected_residual": 7.051168299565296,
+    "objective_decrease": 0.0006383246773680185,
+    "elapsed_seconds": 133.72451006399933,
+    "line_search": {
+      "iteration": 90,
+      "direction_restart": "non_descent_raw_direction",
+      "beta_prplus": 0.0,
+      "direction_l2": 7062217.571012711,
+      "raw_direction_maxabs": 28063039.057459444,
+      "initial_eta": 4.2199665717638777e-16,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 4.2199665717638777e-16,
+          "trials": [
+            {
+              "eta": 4.2199665717638777e-16,
+              "slope": -0.02104704824831409,
+              "changed": true,
+              "objective": -285.181340108507,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.1099832858819389e-16,
+              "slope": -0.010523524134619069,
+              "changed": true,
+              "objective": -285.19448660499813,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.0549916429409694e-16,
+              "slope": -0.005261762045773939,
+              "changed": true,
+              "objective": -285.19629888775864,
+              "complete_objective": -285.19629888775864,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.0549916429409694e-16,
+      "actual_step_l2": 7.450580490993616e-10,
+      "actual_displacement_slope": -0.005261762045773939,
+      "accepted_objective": -285.19629888775864
+    }
+  },
+  {
+    "iteration": 92,
+    "objective": -285.1971988636127,
+    "projected_residual": 7.0766896262054075,
+    "objective_decrease": 0.0008999758540539915,
+    "elapsed_seconds": 134.49049100701814,
+    "line_search": {
+      "iteration": 91,
+      "direction_restart": null,
+      "beta_prplus": 0.11257635624008258,
+      "direction_l2": 783042.0221033358,
+      "raw_direction_maxabs": 1571690.5157663836,
+      "initial_eta": 1.9029835642742517e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.9029835642742517e-15,
+          "trials": [
+            {
+              "eta": 1.9029835642742517e-15,
+              "slope": -0.0009490798512962203,
+              "changed": true,
+              "objective": -285.1971988636127,
+              "complete_objective": -285.1971988636127,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 1.9029835642742517e-15,
+      "actual_step_l2": 1.490116097918679e-09,
+      "actual_displacement_slope": -0.0009490798512962203,
+      "accepted_objective": -285.1971988636127
+    }
+  },
+  {
+    "iteration": 93,
+    "objective": -285.19763710802636,
+    "projected_residual": 7.381555924963362,
+    "objective_decrease": 0.0004382444136581398,
+    "elapsed_seconds": 136.3871950780158,
+    "line_search": {
+      "iteration": 92,
+      "direction_restart": null,
+      "beta_prplus": 0.7010178118597922,
+      "direction_l2": 1745363.3016237097,
+      "raw_direction_maxabs": 3761290.699899924,
+      "initial_eta": 1.707513956014115e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.707513956014115e-15,
+          "trials": [
+            {
+              "eta": 1.707513956014115e-15,
+              "slope": -0.004152346265510982,
+              "changed": true,
+              "objective": -284.63993114796534,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.537569780070575e-16,
+              "slope": -0.0020761731318978288,
+              "changed": true,
+              "objective": -284.6407896790429,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.2687848900352877e-16,
+              "slope": -0.0010380865696957935,
+              "changed": true,
+              "objective": -285.19763710802636,
+              "complete_objective": -285.19763710802636,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.2687848900352877e-16,
+      "actual_step_l2": 7.450580515395368e-10,
+      "actual_displacement_slope": -0.0010380865696957935,
+      "accepted_objective": -285.19763710802636
+    }
+  },
+  {
+    "iteration": 94,
+    "objective": -285.1984227224493,
+    "projected_residual": 7.459478102673515,
+    "objective_decrease": 0.0007856144229663187,
+    "elapsed_seconds": 137.15525391401025,
+    "line_search": {
+      "iteration": 93,
+      "direction_restart": null,
+      "beta_prplus": 0.9126573825280038,
+      "direction_l2": 1829661.0593685138,
+      "raw_direction_maxabs": 3832979.3231098442,
+      "initial_eta": 8.14421936483345e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 8.14421936483345e-16,
+          "trials": [
+            {
+              "eta": 8.14421936483345e-16,
+              "slope": -0.0008478861718892818,
+              "changed": true,
+              "objective": -285.1984227224493,
+              "complete_objective": -285.1984227224493,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 8.14421936483345e-16,
+      "actual_step_l2": 1.4901161032591154e-09,
+      "actual_displacement_slope": -0.0008478861718892818,
+      "accepted_objective": -285.1984227224493
+    }
+  },
+  {
+    "iteration": 95,
+    "objective": -285.1993120729934,
+    "projected_residual": 7.095222817988303,
+    "objective_decrease": 0.0008893505440710214,
+    "elapsed_seconds": 138.48597438802244,
+    "line_search": {
+      "iteration": 94,
+      "direction_restart": null,
+      "beta_prplus": 0.7576927746527816,
+      "direction_l2": 2464018.261043237,
+      "raw_direction_maxabs": 5794449.895341191,
+      "initial_eta": 1.2095008602965607e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 1.2095008602965607e-15,
+          "trials": [
+            {
+              "eta": 1.2095008602965607e-15,
+              "slope": -0.004202341246819947,
+              "changed": true,
+              "objective": -285.19707601244176,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 6.047504301482803e-16,
+              "slope": -0.002101170623154251,
+              "changed": true,
+              "objective": -285.1993120729934,
+              "complete_objective": -285.1993120729934,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.047504301482803e-16,
+      "actual_step_l2": 1.490116104195692e-09,
+      "actual_displacement_slope": -0.002101170623154251,
+      "accepted_objective": -285.1993120729934
+    }
+  },
+  {
+    "iteration": 96,
+    "objective": -285.1995098276594,
+    "projected_residual": 7.146604229226557,
+    "objective_decrease": 0.00019775466603277891,
+    "elapsed_seconds": 139.25641010300023,
+    "line_search": {
+      "iteration": 95,
+      "direction_restart": null,
+      "beta_prplus": 1.9736049742745572,
+      "direction_l2": 4862654.300740811,
+      "raw_direction_maxabs": 10178898.291937295,
+      "initial_eta": 6.128817769211672e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 6.128817769211672e-16,
+          "trials": [
+            {
+              "eta": 6.128817769211672e-16,
+              "slope": -0.0010418750788041495,
+              "changed": true,
+              "objective": -285.1995098276594,
+              "complete_objective": -285.1995098276594,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 6.128817769211672e-16,
+      "actual_step_l2": 2.9802322067302223e-09,
+      "actual_displacement_slope": -0.0010418750788041495,
+      "accepted_objective": -285.1995098276594
+    }
+  },
+  {
+    "iteration": 97,
+    "objective": -285.2045815638702,
+    "projected_residual": 7.134519683695056,
+    "objective_decrease": 0.005071736210766176,
+    "elapsed_seconds": 140.026890817011,
+    "line_search": {
+      "iteration": 96,
+      "direction_restart": null,
+      "beta_prplus": 4.17609124356937,
+      "direction_l2": 20633119.989762604,
+      "raw_direction_maxabs": 43939050.568028376,
+      "initial_eta": 2.8887848354576564e-16,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.8887848354576564e-16,
+          "trials": [
+            {
+              "eta": 2.8887848354576564e-16,
+              "slope": -0.005216964668806108,
+              "changed": true,
+              "objective": -285.2045815638702,
+              "complete_objective": -285.2045815638702,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.8887848354576564e-16,
+      "actual_step_l2": 5.96046441207462e-09,
+      "actual_displacement_slope": -0.005216964668806108,
+      "accepted_objective": -285.2045815638702
+    }
+  },
+  {
+    "iteration": 98,
+    "objective": -285.20588976898597,
+    "projected_residual": 7.120070809106502,
+    "objective_decrease": 0.0013082051157766728,
+    "elapsed_seconds": 143.0543073680019,
+    "line_search": {
+      "iteration": 97,
+      "direction_restart": null,
+      "beta_prplus": 0.0,
+      "direction_l2": 3528427.4890794302,
+      "raw_direction_maxabs": 12502994.849615423,
+      "initial_eta": 3.3785387006094946e-15,
+      "attempts": [
+        {
+          "kind": "gradient",
+          "initial_eta": 3.3785387006094946e-15,
+          "trials": [
+            {
+              "eta": 3.3785387006094946e-15,
+              "slope": -0.04206213295993076,
+              "changed": true,
+              "objective": -284.6302231829249,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 1.6892693503047473e-15,
+              "slope": -0.021031066475655516,
+              "changed": true,
+              "objective": -284.6416290486777,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 8.446346751523736e-16,
+              "slope": -0.010515533242898459,
+              "changed": true,
+              "objective": -284.6466632389964,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 4.223173375761868e-16,
+              "slope": -0.005257766619430302,
+              "changed": true,
+              "objective": -284.64866810359564,
+              "rejection": "projected_Armijo_failed"
+            },
+            {
+              "eta": 2.111586687880934e-16,
+              "slope": -0.0026288833065920107,
+              "changed": true,
+              "objective": -285.20588976898597,
+              "complete_objective": -285.20588976898597,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.111586687880934e-16,
+      "actual_step_l2": 7.450580505702556e-10,
+      "actual_displacement_slope": -0.0026288833065920107,
+      "accepted_objective": -285.20588976898597
+    }
+  },
+  {
+    "iteration": 99,
+    "objective": -285.2069261731729,
+    "projected_residual": 7.1189815910859835,
+    "objective_decrease": 0.001036404186947948,
+    "elapsed_seconds": 143.82189755901345,
+    "line_search": {
+      "iteration": 98,
+      "direction_restart": null,
+      "beta_prplus": 0.0021048871569338376,
+      "direction_l2": 699069.1776253249,
+      "raw_direction_maxabs": 1454701.401834788,
+      "initial_eta": 2.131571736866302e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 2.131571736866302e-15,
+          "trials": [
+            {
+              "eta": 2.131571736866302e-15,
+              "slope": -0.0010395105322195124,
+              "changed": true,
+              "objective": -285.2069261731729,
+              "complete_objective": -285.2069261731729,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 2.131571736866302e-15,
+      "actual_step_l2": 1.4901160986111164e-09,
+      "actual_displacement_slope": -0.0010395105322195124,
+      "accepted_objective": -285.2069261731729
+    }
+  },
+  {
+    "iteration": 100,
+    "objective": -285.2089998102779,
+    "projected_residual": 7.086586386035424,
+    "objective_decrease": 0.0020736371049565605,
+    "elapsed_seconds": 144.59402141202008,
+    "line_search": {
+      "iteration": 99,
+      "direction_restart": null,
+      "beta_prplus": 0.0010202449548191305,
+      "direction_l2": 696617.328556383,
+      "raw_direction_maxabs": 1480309.4043135894,
+      "initial_eta": 4.278148238715566e-15,
+      "attempts": [
+        {
+          "kind": "PR",
+          "initial_eta": 4.278148238715566e-15,
+          "trials": [
+            {
+              "eta": 4.278148238715566e-15,
+              "slope": -0.002073963373380872,
+              "changed": true,
+              "objective": -285.2089998102779,
+              "complete_objective": -285.2089998102779,
+              "accepted": true
+            }
+          ]
+        }
+      ],
+      "accepted": true,
+      "accepted_eta": 4.278148238715566e-15,
+      "actual_step_l2": 2.9802321966517983e-09,
+      "actual_displacement_slope": -0.002073963373380872,
+      "accepted_objective": -285.2089998102779
+    }
+  }
+]

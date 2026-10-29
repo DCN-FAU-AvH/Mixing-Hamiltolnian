@@ -1,0 +1,619 @@
+{
+  "schema": "FROZEN_PAPER_STYLE_v1",
+  "panels": {
+    "C1": {
+      "interface_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t0.png",
+        "sha256": "e01ddf34a9c414ad92721d0ba0f198903f94f1ee9ca1be89e47c15d9b848ff4a",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t1.png",
+        "sha256": "071655cb6b4413f931033caccb54b8b918386661851d2d4db2be6f1df92080e1",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t2.png",
+        "sha256": "9c092be81f69fa120ddf92eae53959e18442709f087b56c9c81061586b6431a9",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t3.png",
+        "sha256": "e680229e7c9f7d435dd3272b46e5129e89d8a901cd1282281535336cf7d27e41",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t4.png",
+        "sha256": "5f99700babe40a818d1594de4ca073c9b9aa91756fb72944d3449a0543c0702e",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t5.png",
+        "sha256": "67a9019ad74ad84ddda3b42618760a27ad3dc187252ed056f09d56f2a03d63f0",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "theta_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t0.png",
+        "sha256": "7a51969de4af7921d795443e2ac2bd39ee08f89396448bafdc971375b5cbf9a9",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t1.png",
+        "sha256": "5d756c3a9df707a4bda7ff4ec5061da68bbda0b178179261ce85ec0b03908a25",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t2.png",
+        "sha256": "113e55c5d20baad75bf2cc7d4a6a8fa65fd7d583e5a152bd8ceacc17a468d521",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t3.png",
+        "sha256": "1932e81ccf9e59a456a29d9bf81389451c11cfbc1f775f1a822faf8600afe5b8",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t4.png",
+        "sha256": "b3ba54986d2a1db91a94bc771360b667d61b9a374ce824f77a7e302e31e50434",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t5.png",
+        "sha256": "ac117eaae7373512d0a54b8b6835317ce6fb2e07bcec348af2308a5672bd9c41",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "interface_length": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_length.png",
+        "sha256": "2de776c452cf048eee8b2dff6a80c54d033825bdb2116c4fc3c89e0187ae1bc0",
+        "pixels": [
+          726,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 81
+        }
+      },
+      "mixnorm": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_mixnorm.png",
+        "sha256": "dfcd487a94ebc762ce918e0df1ff2857bd4c7608fdc6d05807b6662f1fe0c671",
+        "pixels": [
+          751,
+          537
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 16,
+          "left_dark_column": 54
+        }
+      },
+      "controls": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_controls.png",
+        "sha256": "6d441626e4036b48aa27b187bedfaf79f1af7e3a1ea4376ee340333f7e731be7",
+        "pixels": [
+          724,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 97
+        }
+      }
+    },
+    "C2": {
+      "interface_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t0.png",
+        "sha256": "e01ddf34a9c414ad92721d0ba0f198903f94f1ee9ca1be89e47c15d9b848ff4a",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t1.png",
+        "sha256": "071655cb6b4413f931033caccb54b8b918386661851d2d4db2be6f1df92080e1",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t2.png",
+        "sha256": "9c092be81f69fa120ddf92eae53959e18442709f087b56c9c81061586b6431a9",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t3.png",
+        "sha256": "e680229e7c9f7d435dd3272b46e5129e89d8a901cd1282281535336cf7d27e41",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t4.png",
+        "sha256": "5f99700babe40a818d1594de4ca073c9b9aa91756fb72944d3449a0543c0702e",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_interface_t5.png",
+        "sha256": "67a9019ad74ad84ddda3b42618760a27ad3dc187252ed056f09d56f2a03d63f0",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "theta_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t0.png",
+        "sha256": "7a51969de4af7921d795443e2ac2bd39ee08f89396448bafdc971375b5cbf9a9",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t1.png",
+        "sha256": "5d756c3a9df707a4bda7ff4ec5061da68bbda0b178179261ce85ec0b03908a25",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t2.png",
+        "sha256": "113e55c5d20baad75bf2cc7d4a6a8fa65fd7d583e5a152bd8ceacc17a468d521",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t3.png",
+        "sha256": "1932e81ccf9e59a456a29d9bf81389451c11cfbc1f775f1a822faf8600afe5b8",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t4.png",
+        "sha256": "b3ba54986d2a1db91a94bc771360b667d61b9a374ce824f77a7e302e31e50434",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "theta_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_constant_theta_t5.png",
+        "sha256": "ac117eaae7373512d0a54b8b6835317ce6fb2e07bcec348af2308a5672bd9c41",
+        "pixels": [
+          1232,
+          1232
+        ],
+        "dpi": 200
+      },
+      "interface_length": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_oscillatory_interface_length.png",
+        "sha256": "e61fe8a8a15f467435dfc2988e5908b139cbd49c3af55652822c3131c7ebfa55",
+        "pixels": [
+          726,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 81
+        }
+      },
+      "mixnorm": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_oscillatory_mixnorm.png",
+        "sha256": "e723f859df79a341aa42ba5f8633042a54b13555e2bec44cb6c1f51a8f556f16",
+        "pixels": [
+          751,
+          537
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 146
+        }
+      },
+      "controls": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/cellular_oscillatory_controls.png",
+        "sha256": "566a8abf0ef5b78cea60c2ff9dfcf0101513a2febad1dbe50ac1b1838232f161",
+        "pixels": [
+          721,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 83
+        }
+      }
+    },
+    "D1": {
+      "interface_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t0.png",
+        "sha256": "804dfd5540bd3e071112e29b5c37d9c9f201a268cc1562d66bd09af281caa814",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t1.png",
+        "sha256": "1e7bfbe753bd22dbcba01483ad8bfea658688a20d1a8f41dd992602bd96e5e79",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t2.png",
+        "sha256": "af121806c59f0e4f18d4888306b9505e275c460438b7165b6092272e70e0ba22",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t3.png",
+        "sha256": "47c858d6a210129a353448edd0bf6049dd93948124e4ace9ad62de59ffaf9eb2",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t4.png",
+        "sha256": "101a7c895aa3a03251e0b89982600d356490dd0e5a09d07110c19a878a77923d",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t5.png",
+        "sha256": "db303072a154aebe020d0dc35afc8668ccf9f382b6bff2a591a3270d68791dff",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "theta_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t0.png",
+        "sha256": "d7af1bf88b2f2e280cb8d8c0289decdfae5f02d76059d345b63212670d5cf64d",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t1.png",
+        "sha256": "30b1ebb41f5b115ea8ce6e0e5733cb91724723fc4d42f084b69e4019a68c26d3",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t2.png",
+        "sha256": "ab83e6430965e42d534204cd75d4a694a0fb37ab7f619ca78fcf5e35244f0fbf",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t3.png",
+        "sha256": "9ea754d6958afd9502c005ae83af32f72bffa3d61f36f6ccda80cf8f923f4e80",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t4.png",
+        "sha256": "1e08da4141b33e0b7dd592158fa6ace2d5468a326df9eb0d15fadcc44b2316a1",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t5.png",
+        "sha256": "cb49685eeae9eda6c764c865f29fd2175728a5d83eaf3f8efd096fa682d70ad1",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "interface_length": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_length.png",
+        "sha256": "dada900631b447d2bab1b04457223dcda419a986e39ec3d629af45621628e49a",
+        "pixels": [
+          717,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 12,
+          "left_dark_column": 41
+        }
+      },
+      "mixnorm": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_mixnorm.png",
+        "sha256": "c15fc96904928d3241a5c0b088e7577e78b7d6b3400f2ea5a9d69967e6ad274a",
+        "pixels": [
+          740,
+          537
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 146
+        }
+      },
+      "controls": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_controls.png",
+        "sha256": "e4bbcd89382d40da0df028d7ebdaeec93ccec1cd80d82a539af29a57e45ac4ad",
+        "pixels": [
+          712,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 76
+        }
+      }
+    },
+    "D2": {
+      "interface_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t0.png",
+        "sha256": "804dfd5540bd3e071112e29b5c37d9c9f201a268cc1562d66bd09af281caa814",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t1.png",
+        "sha256": "1e7bfbe753bd22dbcba01483ad8bfea658688a20d1a8f41dd992602bd96e5e79",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t2.png",
+        "sha256": "af121806c59f0e4f18d4888306b9505e275c460438b7165b6092272e70e0ba22",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t3.png",
+        "sha256": "47c858d6a210129a353448edd0bf6049dd93948124e4ace9ad62de59ffaf9eb2",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t4.png",
+        "sha256": "101a7c895aa3a03251e0b89982600d356490dd0e5a09d07110c19a878a77923d",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "interface_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_interface_t5.png",
+        "sha256": "db303072a154aebe020d0dc35afc8668ccf9f382b6bff2a591a3270d68791dff",
+        "pixels": [
+          693,
+          693
+        ],
+        "dpi": 150
+      },
+      "theta_t0": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t0.png",
+        "sha256": "d7af1bf88b2f2e280cb8d8c0289decdfae5f02d76059d345b63212670d5cf64d",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t1": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t1.png",
+        "sha256": "30b1ebb41f5b115ea8ce6e0e5733cb91724723fc4d42f084b69e4019a68c26d3",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t2": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t2.png",
+        "sha256": "ab83e6430965e42d534204cd75d4a694a0fb37ab7f619ca78fcf5e35244f0fbf",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t3": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t3.png",
+        "sha256": "9ea754d6958afd9502c005ae83af32f72bffa3d61f36f6ccda80cf8f923f4e80",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t4": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t4.png",
+        "sha256": "1e08da4141b33e0b7dd592158fa6ace2d5468a326df9eb0d15fadcc44b2316a1",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "theta_t5": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_constant_theta_t5.png",
+        "sha256": "cb49685eeae9eda6c764c865f29fd2175728a5d83eaf3f8efd096fa682d70ad1",
+        "pixels": [
+          924,
+          924
+        ],
+        "dpi": 150
+      },
+      "interface_length": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_oscillatory_interface_length.png",
+        "sha256": "44054c6449440afa753f68953f6f9a384c8dd7abc22295a74349fd13a976868b",
+        "pixels": [
+          717,
+          535
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 81
+        }
+      },
+      "mixnorm": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_oscillatory_mixnorm.png",
+        "sha256": "aad55a6200c3a151e4eb27c3b1d6311d74803a9ca756e23726a5434060c696ff",
+        "pixels": [
+          740,
+          537
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 10,
+          "left_dark_column": 146
+        }
+      },
+      "controls": {
+        "source": "tex/SISC-revision/images/revision/full_resolution/doswell_oscillatory_controls.png",
+        "sha256": "06148715ebee41a0d85188c1f1360fdb2997d0ab2d63f47180a90120f7d38b65",
+        "pixels": [
+          714,
+          541
+        ],
+        "dpi": 100,
+        "crop_anchor": {
+          "top_dark_row": 16,
+          "left_dark_column": 71
+        }
+      }
+    }
+  },
+  "colormap": {
+    "file": "style/original_colormap.py",
+    "origin": "tex/SISC-revision/Mixing-Hamiltolnian/utils/colormap.py",
+    "sha256": "e1e88458cb44e8ff4e7994818570cd4a19ef64c547a0c442cc9a9a6f90fd529c"
+  },
+  "style_source": [
+    {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section52_54_update_20261011/render_current_figures.py",
+      "file": "style/reference_render_current_figures.py",
+      "sha256": "382561a5dbb0ad55ec63d0ec81f2279025633b976e83d0e11088ce00e531e6b4"
+    },
+    {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section52_54_update_20261011/render_length_figures.py",
+      "file": "style/reference_render_length_figures.py",
+      "sha256": "0b00ba1cccf2309be13b5a9fb31a4e15efb30fcdac23b6b0d76288eda7208288"
+    }
+  ],
+  "canvas_contract": "Same original canvas pixels/DPI and crop anchor; redraw scientific data without panel image resampling. Overview alone uses thumbnails."
+}

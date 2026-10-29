@@ -1,0 +1,10 @@
+{
+  "verified_norm_samples": 1001,
+  "completed_macrosteps": 1000,
+  "counts": {
+    "projection": 1000,
+    "transport": 8504,
+    "norm": 1001
+  },
+  "seconds": 410.77613834600197
+}

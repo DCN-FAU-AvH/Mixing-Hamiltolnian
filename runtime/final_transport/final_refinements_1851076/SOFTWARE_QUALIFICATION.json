@@ -1,0 +1,916 @@
+{
+  "status": "PASS_SOFTWARE_ONLY",
+  "checks": [
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "polar/run_compatible_rate.py exact original bytes restored",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py unique reversible transform",
+      "passed": true
+    },
+    {
+      "name": "cartesian/run_interval_control.py exact original bytes restored",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/INPUTS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/README.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/SOFTWARE_QUALIFICATION.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/SOURCE_ORIGINS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/SOURCE_PINS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/advance_dispatch.diff",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C1/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C1/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C2/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/C2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N2/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N4/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N4/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/baselines/N4/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/check_interval_control.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/interval_common.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/interval_transport.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/C1_cached_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/C2_cached_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/N2_cached_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/N4_cached_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/N4_fused_n4_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/marker_reference/N4_graph_cached_marker.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/old_baseline_audit.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/ADAPTER_TRANSFORMS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/CPU_QUALIFICATION.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/INPUTS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/PREDECLARED_PROTOCOL.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/README.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/SCHEDULER_QUALIFICATION.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/SOURCE_PINS.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/check_refinement.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/checked_cartesian_transport.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/fast_cartesian_norm.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/historical_provenance/N2_source_freeze.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/historical_provenance/N4_source_freeze.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C1/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C1/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C2/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/C2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N2/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N4/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N4/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/N4/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC1/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC1/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC2/bound_control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/inputs/SobC2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/n4_scalar.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_run_cartesian_rate.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/scalar_report.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/shared_cartesian/FONC_mixnorm.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/shared_cartesian/__init__.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/shared_cartesian/mix_norm.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/original_runtime/shared_cartesian/tools.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/refinement_common.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/refinement_transport.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/run_refinement.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/run_suite.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/test_cartesian_evaluation.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/test_refinement.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/reference/test_suite.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/run_interval_control.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/run_suite.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy vendor/cartesian/selfcheck_dispatch.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/SOURCE_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/checked_polar_bicgstab.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/ima_mix_norm_polar.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/original_source_manifest.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/reference_entry.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/utils/__init__.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/utils/operators_polar.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/utils/tools_polar.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/eval_runtime/utils/util.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/fast_polar_norm.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/compatible_polar_flux.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/run_known_solution.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/verify_known_solution.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/return_inventory.py",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/interface_D1.npy",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_interface_D1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_interface_D1/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/interface_D2.npy",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_interface_D2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_interface_D2/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/sobolev_D1.npy",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_sobolev_D1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_sobolev_D1/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/sobolev_D2.npy",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_sobolev_D2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/polar_sobolev_D2/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/C1/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_C1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_C1/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/C2/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_C2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_C2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_base500/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_base500/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_dt_half/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_dt_half/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_grid1000/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC1_grid1000/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_base500/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_base500/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_dt_half/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_dt_half/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_grid1000/summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy reuse/cartesian_SobC2_grid1000/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/initial_C1/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/initial_C1/source_summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/initial_C2/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy cartesian/inputs/initial_C2/source_summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/initial_D1/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/initial_D1/source_summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/initial_D2/control.npz",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/inputs/initial_D2/source_summary.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy polar/TRANSFORM_MANIFEST.json",
+      "passed": true
+    },
+    {
+      "name": "unchanged copy INITIAL_CONTROL_BINDINGS_1848962.json",
+      "passed": true
+    },
+    {
+      "name": "fixed16 new trajectories only",
+      "passed": true
+    },
+    {
+      "name": "12 refinements plus4 exact initials",
+      "passed": true
+    },
+    {
+      "name": "8 coarse and4 SobC refinements reused",
+      "passed": true
+    },
+    {
+      "name": "no new SobC or750 or highmode",
+      "passed": true
+    },
+    {
+      "name": "reused status polar_interface_D1",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_interface_D1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_interface_D1/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status polar_interface_D2",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_interface_D2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_interface_D2/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status polar_sobolev_D1",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_sobolev_D1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_sobolev_D1/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status polar_sobolev_D2",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_sobolev_D2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact polar_sobolev_D2/complete_history.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_C1",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_C1/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_C1/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_C1",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_C2",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_C2/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_C2/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_C2",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC1_base500",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_base500/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_base500/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC1_dt_half",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_dt_half/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_dt_half/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_SobC1_dt_half",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC1_grid1000",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_grid1000/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC1_grid1000/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_SobC1_grid1000",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC2_base500",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_base500/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_base500/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC2_dt_half",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_dt_half/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_dt_half/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_SobC2_dt_half",
+      "passed": true
+    },
+    {
+      "name": "reused status cartesian_SobC2_grid1000",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_grid1000/summary.json",
+      "passed": true
+    },
+    {
+      "name": "reused artifact cartesian_SobC2_grid1000/curve.npz",
+      "passed": true
+    },
+    {
+      "name": "full strict Cartesian reuse cartesian_SobC2_grid1000",
+      "passed": true
+    },
+    {
+      "name": "pinned full input C1",
+      "passed": true
+    },
+    {
+      "name": "pinned full input C2",
+      "passed": true
+    },
+    {
+      "name": "pinned full input initial_C1",
+      "passed": true
+    },
+    {
+      "name": "pinned full input initial_C2",
+      "passed": true
+    },
+    {
+      "name": "same Cartesian numerical advance AST",
+      "passed": true
+    },
+    {
+      "name": "interval CN dense independent factor1",
+      "passed": true,
+      "max_absolute_difference": 3.3286706724311443e-12
+    },
+    {
+      "name": "strict original residuals factor1",
+      "passed": true
+    },
+    {
+      "name": "interval CN dense independent factor2",
+      "passed": true,
+      "max_absolute_difference": 2.5914825840800404e-12
+    },
+    {
+      "name": "strict original residuals factor2",
+      "passed": true
+    },
+    {
+      "name": "factor2 splits each ORIGINAL CFL substep and holds row",
+      "passed": true
+    },
+    {
+      "name": "failed first case retains failure and continues all6 independent Cartesian cases",
+      "passed": true
+    },
+    {
+      "name": "fixture commands use exact declared parameters",
+      "passed": true
+    },
+    {
+      "name": "polar numerical advance call retains original expression",
+      "passed": true
+    },
+    {
+      "name": "polar observation factor used consistently",
+      "passed": true
+    },
+    {
+      "name": "polar saved equation inventory 1",
+      "passed": true
+    },
+    {
+      "name": "polar saved equation inventory 2",
+      "passed": true
+    },
+    {
+      "name": "empty/missing return fails without fabricating completeness",
+      "passed": true
+    }
+  ],
+  "source_hashes": {
+    "cartesian/final_common.py": "eef56f5017a354e1c7ca1f9acc13a279ede19b0da88ccf2d42cd1d299f3a1f33",
+    "cartesian/run_interval_control.py": "0ed355b2ac6a54f364a0544964107f064645bdc7ff9e500639af33413b85ab8c",
+    "cartesian/supplement_guard.py": "6b255eee9323ac3505fefdcbb491f081cb1f07ba463ec4c20492aa53a15126ba",
+    "polar/compatible_polar_flux.py": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+    "polar/eval_runtime/checked_polar_bicgstab.py": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa",
+    "polar/eval_runtime/ima_mix_norm_polar.py": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93",
+    "polar/eval_runtime/reference_entry.py": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070",
+    "polar/eval_runtime/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "polar/eval_runtime/utils/operators_polar.py": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+    "polar/eval_runtime/utils/tools_polar.py": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+    "polar/eval_runtime/utils/util.py": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f",
+    "polar/fast_polar_norm.py": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+    "polar/return_inventory.py": "0396f4e0e5b9935d6f24b9d23661060b306e158930991b9f69d15d9c2903e1c4",
+    "polar/run_compatible_rate.py": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+    "polar/run_known_solution.py": "f1b1db257e31520fdb2542441196cb54ef996d46dc1a9c4efdde42835eda4609",
+    "polar/supplement_guard.py": "6b255eee9323ac3505fefdcbb491f081cb1f07ba463ec4c20492aa53a15126ba",
+    "polar/verify_known_solution.py": "2f27ef5c505060312560035611ce771cc5d9245d5a97c20df9d2b59bbc3c55d7",
+    "run_final_transport.py": "8d514c69ce623c519757fd5d42df0966d8a963004039184196f746e375dcf212",
+    "selfcheck.py": "311d7211f1046f5008ed069b43ec88c48fc4f79b931f0fc1ef3a819fd3ce3558",
+    "transport_guard.py": "8e64b554f7e948e407dfc4c89013ce09915592aa70b33360c9de090abce1faf8",
+    "vendor/cartesian/check_interval_control.py": "e7f6a0d953969abb902216b1802776d5e6dbe6c917dc196e8035a81c164d4126",
+    "vendor/cartesian/interval_common.py": "0794fae5f14c3459f198e24ee63e3d36149aa164f45d3159fca9baad9b25077d",
+    "vendor/cartesian/interval_transport.py": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44",
+    "vendor/cartesian/marker_reference/C1_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "vendor/cartesian/marker_reference/C2_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "vendor/cartesian/marker_reference/N2_cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "vendor/cartesian/marker_reference/N4_cached_marker.py": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a",
+    "vendor/cartesian/marker_reference/N4_fused_n4_marker.py": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3",
+    "vendor/cartesian/marker_reference/N4_graph_cached_marker.py": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef",
+    "vendor/cartesian/reference/check_refinement.py": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc",
+    "vendor/cartesian/reference/checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+    "vendor/cartesian/reference/fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+    "vendor/cartesian/reference/n4_scalar.py": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a",
+    "vendor/cartesian/reference/original_run_cartesian_rate.py": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e",
+    "vendor/cartesian/reference/original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "vendor/cartesian/reference/original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "vendor/cartesian/reference/original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "vendor/cartesian/reference/original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "vendor/cartesian/reference/original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "vendor/cartesian/reference/refinement_common.py": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27",
+    "vendor/cartesian/reference/refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca",
+    "vendor/cartesian/reference/run_refinement.py": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135",
+    "vendor/cartesian/reference/run_suite.py": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3",
+    "vendor/cartesian/reference/test_cartesian_evaluation.py": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+    "vendor/cartesian/reference/test_refinement.py": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977",
+    "vendor/cartesian/reference/test_suite.py": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75",
+    "vendor/cartesian/run_interval_control.py": "079c15afe1bcf6530c141c292d7be5fcbffa633cd164fb95dd6fed9148a94c17",
+    "vendor/cartesian/run_suite.py": "97ffa16c9c33f7a8ba7a59e49689b069aa930e06009b3e362cd38aef5033137b",
+    "vendor/cartesian/selfcheck_dispatch.py": "547aa34082505b20b906d9e53f26ded93890933f569abc89a9288c7f58fc35ab",
+    "verify_return.py": "3eeb597bbdf0fe5c3ccca8bcbabde55a957d5a8315614bb34eae6fcc74bc755f"
+  },
+  "scope": "Exact source transformations and pins, tiny6x6 CPU dense CN reference, subprocess mocks only; no full production evolution or accuracy certification"
+}

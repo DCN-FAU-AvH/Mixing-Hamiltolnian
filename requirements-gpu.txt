@@ -1,0 +1,8 @@
+# Optional scientific runtime dependencies. Install for the target GPU/platform.
+# Original interface runs recorded torch 2.8.0+cu128, CUDA 12.8, A100-SXM4-40GB.
+# Unrecorded package versions are deliberately not presented as a certified lock.
+numpy
+scipy
+matplotlib
+torch
+triton

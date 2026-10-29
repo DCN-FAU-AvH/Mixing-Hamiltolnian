@@ -1,0 +1,41 @@
+{
+  "lambda": 4e-05,
+  "modes": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "basis": "h_k=sin(k*pi*x)*sin(k*pi*y) on (0,1)^2",
+  "Gram": "M_ij=integral h_i*h_j=delta_ij/4 by product sine orthogonality",
+  "Q": [
+    [
+      1e-05,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1e-05,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1e-05,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1e-05
+    ]
+  ],
+  "functional": "0.5*dt*sum_n u_n^T Q u_n",
+  "coordinate_gradient": "dt*u@Q",
+  "source_N2_contract_sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+  "derivation": "Analytic extension of same stream-function L2 penalty to four sine modes; no numerical quadrature."
+}

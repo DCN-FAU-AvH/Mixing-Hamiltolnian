@@ -1,0 +1,918 @@
+{
+  "schema": 1,
+  "scope": "Exact fixed production source closures; observation-only wrapper; no optimizer or PDE execution",
+  "cases": {
+    "C1": {
+      "job_id": "1848629",
+      "backend": "cartesian_fused",
+      "steps": 1000,
+      "T": 1.0,
+      "dt": 0.001,
+      "markers": 100000,
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "max_newton_checks": 30,
+      "radius": 10.0,
+      "frozen_root": "frozen/C1",
+      "source_files": {
+        "runtime/triton_pointwise.py": {
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7464
+        },
+        "runtime/model_core.py": {
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3230
+        },
+        "runtime/graph_marker.py": {
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7938
+        },
+        "runtime/graph_cached_marker.py": {
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2484
+        },
+        "runtime/cached_marker.py": {
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5263
+        },
+        "runtime/fused_marker.py": {
+          "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5504
+        },
+        "runtime/utils/tools.py": {
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3398
+        },
+        "runtime/utils/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 0
+        },
+        "runtime/utils/validated_midpoint.py": {
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2162
+        },
+        "runtime/utils/ODE_solver.py": {
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5393
+        },
+        "runtime/utils/tools_polar.py": {
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13189
+        },
+        "runtime/shared_control_cost.json": {
+          "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2031
+        },
+        "interface_optimizer.py": {
+          "sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 25473
+        },
+        "run_optimize.py": {
+          "sha256": "8bf963c8a9f6fbd3b632ab6dde371ab4a6af51a448175c8767593440c408b335",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13324
+        },
+        "A100_STAGE_MANIFEST.json": {
+          "sha256": "8ba59ebe6c9e037752492eb74159890f5843cdd4387c8ddfa75c4ace0b2fd007",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2188
+        },
+        "SOURCE_MANIFEST.json": {
+          "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 6410
+        },
+        "model_adapter.py": {
+          "sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 1328
+        },
+        "probe_cartesian_refined.py": {
+          "sha256": "b90006b1842ccf43dfb5503b841f450842ca743250729e346ea42b169a30ec90",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 19557
+        }
+      },
+      "source_manifest_sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+      "source_summary": {
+        "file": "inputs/C1/source_summary.json",
+        "sha256": "1398a72b3a618a3d283142b0ad6e010abb7d97a5f4af3785d11c6973f464bdf8"
+      },
+      "points": {
+        "initial": {
+          "file": "inputs/C1/initial.npz",
+          "sha256": "b37c5f1fd5f216332b41aedfd69f7d6d34be06edb3f3941d60c03e67e21cde84",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "870b36792ae621beca139158da8f8e4d410986de6bec425b9a816fb6e34326d8"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "d8df3b2843a34443b7de1f062343fb15a3d29a3df4f4717beddaa7c368daa037"
+            },
+            "stored_direction": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "2238e025c558793317e6c80ad9acd46e9652ed85607729be9c57a58bf55df680"
+            }
+          },
+          "objective": -24.2155319347053
+        },
+        "final": {
+          "file": "inputs/C1/final.npz",
+          "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "7b8774d03fdd79f732280ca50ded30ce95b3cedf7d303b353388c1a67c354df4"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "e3687e1fe13468775207354a1067325215be99cd578fd75cab205a608f50b864"
+            },
+            "stored_direction": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "148e80bd01cfdd074a548c4266d91fe10716963b479b33ac543b92bbb37f93d4"
+            }
+          },
+          "objective": -285.2089998102779
+        }
+      },
+      "directions": {
+        "file": "inputs/C1/directions.npy",
+        "sha256": "bdc3c85af631ed929b5462100a069b5982a41d1194335b5d4610fd8a066946d9",
+        "values_sha256": "fb52ed6f4b73e96e7f87031ff141e35b7e2f2f3c67f83a8b382623ea903a776c",
+        "shape": [
+          3,
+          1000,
+          2
+        ],
+        "norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "Gram": [
+          [
+            0.9999999999999994,
+            -0.012285374023777634,
+            -0.016763975467812216
+          ],
+          [
+            -0.012285374023777638,
+            1.0000000000000004,
+            0.013366749946853055
+          ],
+          [
+            -0.01676397546781221,
+            0.013366749946853057,
+            0.9999999999999999
+          ]
+        ]
+      }
+    },
+    "C2": {
+      "job_id": "1848630",
+      "backend": "cartesian_fused",
+      "steps": 1000,
+      "T": 1.0,
+      "dt": 0.001,
+      "markers": 100000,
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "max_newton_checks": 30,
+      "radius": 10.0,
+      "frozen_root": "frozen/C2",
+      "source_files": {
+        "runtime/triton_pointwise.py": {
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7464
+        },
+        "runtime/model_core.py": {
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3230
+        },
+        "runtime/graph_marker.py": {
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7938
+        },
+        "runtime/graph_cached_marker.py": {
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2484
+        },
+        "runtime/cached_marker.py": {
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5263
+        },
+        "runtime/fused_marker.py": {
+          "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5504
+        },
+        "runtime/utils/tools.py": {
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3398
+        },
+        "runtime/utils/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 0
+        },
+        "runtime/utils/validated_midpoint.py": {
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2162
+        },
+        "runtime/utils/ODE_solver.py": {
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5393
+        },
+        "runtime/utils/tools_polar.py": {
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13189
+        },
+        "runtime/shared_control_cost.json": {
+          "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2031
+        },
+        "interface_optimizer.py": {
+          "sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 25473
+        },
+        "run_optimize.py": {
+          "sha256": "8bf963c8a9f6fbd3b632ab6dde371ab4a6af51a448175c8767593440c408b335",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13324
+        },
+        "A100_STAGE_MANIFEST.json": {
+          "sha256": "fda4cd40692770d2b3ac0be272a3a3a42c1659827c59f86005d4b753cb5bc25b",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2188
+        },
+        "SOURCE_MANIFEST.json": {
+          "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 6410
+        },
+        "model_adapter.py": {
+          "sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 1328
+        },
+        "probe_cartesian_refined.py": {
+          "sha256": "b90006b1842ccf43dfb5503b841f450842ca743250729e346ea42b169a30ec90",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 19557
+        }
+      },
+      "source_manifest_sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+      "source_summary": {
+        "file": "inputs/C2/source_summary.json",
+        "sha256": "e4d6117df8a71717069030dbb9a8b501672563f311f40afb0b8865a27e2e2d15"
+      },
+      "points": {
+        "initial": {
+          "file": "inputs/C2/initial.npz",
+          "sha256": "e45fc727f7854ac661ed12a3a42decb8b6dc52beb7c6df776f4cfc25deb8f68f",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "b735568a31a2ea2d2b80fb2a330bc9c0e7d6ceef08a2eab6c99b202dbb16fed5"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "83610dae839ef1624584efe03e1ed881cc28229e1b7c0007e0293c108d9e69d2"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "af98531714ad37a0594cd2aa3f845289e3ea4021058d9fe09c38677ff821b6ee"
+            },
+            "stored_direction": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "0af4ebe495e41cfcb2a70091c49cdef096e536ccb4d87bff687755d88b58bd9c"
+            }
+          },
+          "objective": -46.99807032332759
+        },
+        "final": {
+          "file": "inputs/C2/final.npz",
+          "sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "c75e9cbae58c1bc92a8252fa93652fedaf8efc8f2b473bc22a9df8b3b409140a"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "25a9af6efe3ae68c2cb2bc4f86800622139d13c701590556d9562fe587aca4a0"
+            },
+            "stored_direction": {
+              "shape": [
+                1000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "aba1c5d0d9aff4caa908aa8cd4fb08a128b4d70983b9a3d0606a3c05774662fa"
+            }
+          },
+          "objective": -48.687890673209324
+        }
+      },
+      "directions": {
+        "file": "inputs/C2/directions.npy",
+        "sha256": "bdc3c85af631ed929b5462100a069b5982a41d1194335b5d4610fd8a066946d9",
+        "values_sha256": "fb52ed6f4b73e96e7f87031ff141e35b7e2f2f3c67f83a8b382623ea903a776c",
+        "shape": [
+          3,
+          1000,
+          2
+        ],
+        "norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "Gram": [
+          [
+            0.9999999999999994,
+            -0.012285374023777634,
+            -0.016763975467812216
+          ],
+          [
+            -0.012285374023777638,
+            1.0000000000000004,
+            0.013366749946853055
+          ],
+          [
+            -0.01676397546781221,
+            0.013366749946853057,
+            0.9999999999999999
+          ]
+        ]
+      }
+    },
+    "D1": {
+      "job_id": "1848605",
+      "backend": "support_pruned",
+      "steps": 5000,
+      "T": 5.0,
+      "dt": 0.001,
+      "markers": 100000,
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "max_newton_checks": 30,
+      "radius": 10.0,
+      "frozen_root": "frozen/D1",
+      "source_files": {
+        "runtime/triton_pointwise.py": {
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7464
+        },
+        "runtime/model_core.py": {
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3230
+        },
+        "runtime/polar_triton_pointwise.py": {
+          "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 9654
+        },
+        "runtime/graph_marker.py": {
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7938
+        },
+        "runtime/fused_polar_marker.py": {
+          "sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 8623
+        },
+        "runtime/graph_cached_marker.py": {
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2484
+        },
+        "runtime/optimized_loop.py": {
+          "sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 27146
+        },
+        "runtime/cached_marker.py": {
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5263
+        },
+        "runtime/utils/tools.py": {
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3398
+        },
+        "runtime/utils/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 0
+        },
+        "runtime/utils/validated_midpoint.py": {
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2162
+        },
+        "runtime/utils/ODE_solver.py": {
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5393
+        },
+        "runtime/utils/tools_polar.py": {
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13189
+        },
+        "runtime/shared_control_cost.json": {
+          "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2031
+        },
+        "interface_optimizer.py": {
+          "sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 25473
+        },
+        "run_optimize.py": {
+          "sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 10519
+        },
+        "A100_STAGE_MANIFEST.json": {
+          "sha256": "5499edcfe726c5609e8ede9bc38bf44bb307d28428239f98bf30f127095e76cb",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 4068
+        },
+        "source_manifest.json": {
+          "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 4413
+        },
+        "perf_pruned_polar_marker.py": {
+          "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 8823
+        },
+        "perf_pruned_polar_pointwise.py": {
+          "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 6037
+        },
+        "inputs/D1_archived.npz": {
+          "sha256": "dd12752ee19b5ef0161a9870d447ed3e8006729bcb9b4603db5308cb3086414b",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 160796
+        },
+        "inputs/D2_archived.npz": {
+          "sha256": "f1f7e26d6b7fc6a369294198f5eb149476650036416982d3c16b863329ef9256",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 160796
+        }
+      },
+      "source_manifest_sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+      "source_summary": {
+        "file": "inputs/D1/source_summary.json",
+        "sha256": "cd30a4ee6d820a4521d37e34e98bd019bb0ebac8bf412f1945f90aab3bf31567"
+      },
+      "points": {
+        "initial": {
+          "file": "inputs/D1/initial.npz",
+          "sha256": "88f8f9227f70dfde9c519bc574fc8a25b17f00b311e9929a1b46f0d35fdb8abd",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "37895d84a413e2ff48ab788e8d576c42d7511ab125de1f5feb225d15ca7c8e59"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "a0aa3103208440013b98466c471eca99a1f4132ccd263252b55cd7199042877e"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "2c5e437c00b6b424ef55f83a73306999c7d4b148378cce106a3bee9747db35ce"
+            },
+            "stored_direction": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "64340daceef58ef1c4611e9cefe79303ad3a191a5a2b8a21ac81df35ff288caf"
+            }
+          },
+          "objective": -4.36737359471203
+        },
+        "final": {
+          "file": "inputs/D1/final.npz",
+          "sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "40f3d4acc3e59f46d76f2c8f7cdc94fcdeba004884a36b89ce6ddf2eec4e7573"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "e0294f0880b5024630c21a57aa4cde6032110798d8cc50f52227ee5087df32d2"
+            },
+            "stored_direction": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "f3cc02f6c34687f150d52f95ecab3d675087700b395d23114b3042691f08a336"
+            }
+          },
+          "objective": -39.95757246021939
+        }
+      },
+      "directions": {
+        "file": "inputs/D1/directions.npy",
+        "sha256": "c64c9372ec49166a8d0612ff9ddb81675366cf253ed4228a61637a6c26e9d922",
+        "values_sha256": "9c12ef2d7518342d660375a4420b607ad2ea9d08dd64bf7701f6ac98fc21516e",
+        "shape": [
+          3,
+          5000,
+          2
+        ],
+        "norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "Gram": [
+          [
+            1.0000000000000002,
+            -0.0052010196052934285,
+            0.0016843646713671336
+          ],
+          [
+            -0.005201019605293442,
+            1.0000000000000002,
+            -0.004294762532642348
+          ],
+          [
+            0.0016843646713671319,
+            -0.004294762532642343,
+            0.9999999999999988
+          ]
+        ]
+      }
+    },
+    "D2": {
+      "job_id": "1848606",
+      "backend": "support_pruned",
+      "steps": 5000,
+      "T": 5.0,
+      "dt": 0.001,
+      "markers": 100000,
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "max_newton_checks": 30,
+      "radius": 10.0,
+      "frozen_root": "frozen/D2",
+      "source_files": {
+        "runtime/triton_pointwise.py": {
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7464
+        },
+        "runtime/model_core.py": {
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3230
+        },
+        "runtime/polar_triton_pointwise.py": {
+          "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 9654
+        },
+        "runtime/graph_marker.py": {
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 7938
+        },
+        "runtime/fused_polar_marker.py": {
+          "sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 8623
+        },
+        "runtime/graph_cached_marker.py": {
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2484
+        },
+        "runtime/optimized_loop.py": {
+          "sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 27146
+        },
+        "runtime/cached_marker.py": {
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5263
+        },
+        "runtime/utils/tools.py": {
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 3398
+        },
+        "runtime/utils/__init__.py": {
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 0
+        },
+        "runtime/utils/validated_midpoint.py": {
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2162
+        },
+        "runtime/utils/ODE_solver.py": {
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 5393
+        },
+        "runtime/utils/tools_polar.py": {
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 13189
+        },
+        "runtime/shared_control_cost.json": {
+          "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 2031
+        },
+        "interface_optimizer.py": {
+          "sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 25473
+        },
+        "run_optimize.py": {
+          "sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 10519
+        },
+        "A100_STAGE_MANIFEST.json": {
+          "sha256": "c8e51ad8031186f2ba60b6ce9ba187f3791453fb01165ba7e9e0d546e3654869",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 4068
+        },
+        "source_manifest.json": {
+          "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 4413
+        },
+        "perf_pruned_polar_marker.py": {
+          "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 8823
+        },
+        "perf_pruned_polar_pointwise.py": {
+          "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 6037
+        },
+        "inputs/D1_archived.npz": {
+          "sha256": "dd12752ee19b5ef0161a9870d447ed3e8006729bcb9b4603db5308cb3086414b",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 160796
+        },
+        "inputs/D2_archived.npz": {
+          "sha256": "f1f7e26d6b7fc6a369294198f5eb149476650036416982d3c16b863329ef9256",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "bytes": 160796
+        }
+      },
+      "source_manifest_sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+      "source_summary": {
+        "file": "inputs/D2/source_summary.json",
+        "sha256": "9daf27234f3e42725135a323c4700098c31ec7fa04662a24229bdbbf6ad985bc"
+      },
+      "points": {
+        "initial": {
+          "file": "inputs/D2/initial.npz",
+          "sha256": "21e1e98f095b445ecc9929c30ff47cf1656c32ebe052e47edb1aa358d63c2bc6",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "c9e3434c17c85daa0b16a03d1a4c2865738f0df2a34abef8bee1aba7b086d72d"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "8c68120572e6bface0102d51901c63cc67934fa9fc59106e2b9d867502a7da3d"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "4420856e6e1f296b54c11003b6138117cd6440724e94b2685c80a094b22b7f4c"
+            },
+            "stored_direction": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "2c3cf6d38093b33300f5633446c42dda432d3a63162ca2cbe3f28d2dc35feb3d"
+            }
+          },
+          "objective": -2.0987332507302643
+        },
+        "final": {
+          "file": "inputs/D2/final.npz",
+          "sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c",
+          "origin": "ARCHIVED_MACHINE_PATH",
+          "arrays": {
+            "control": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da"
+            },
+            "objective": {
+              "shape": [],
+              "dtype": "float64",
+              "sha256": "6b5852e97694c396cd0a5547b6299100bd1c1bd00c6fb11e593667dea75e4c03"
+            },
+            "coordinate_gradient": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "5a13a2abfcc813692453f0e7c8b3f87b656f61131154437bfdc82bc7776392f0"
+            },
+            "stored_direction": {
+              "shape": [
+                5000,
+                2
+              ],
+              "dtype": "float64",
+              "sha256": "fc354443a97258eb3bf63f043e9af9de2593d2b768e69560c2cbff8a5a92fd67"
+            }
+          },
+          "objective": -21.40392054513451
+        }
+      },
+      "directions": {
+        "file": "inputs/D2/directions.npy",
+        "sha256": "c64c9372ec49166a8d0612ff9ddb81675366cf253ed4228a61637a6c26e9d922",
+        "values_sha256": "9c12ef2d7518342d660375a4420b607ad2ea9d08dd64bf7701f6ac98fc21516e",
+        "shape": [
+          3,
+          5000,
+          2
+        ],
+        "norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "Gram": [
+          [
+            1.0000000000000002,
+            -0.0052010196052934285,
+            0.0016843646713671336
+          ],
+          [
+            -0.005201019605293442,
+            1.0000000000000002,
+            -0.004294762532642348
+          ],
+          [
+            0.0016843646713671319,
+            -0.004294762532642343,
+            0.9999999999999988
+          ]
+        ]
+      }
+    }
+  }
+}

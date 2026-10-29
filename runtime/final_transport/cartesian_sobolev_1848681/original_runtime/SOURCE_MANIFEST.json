@@ -1,0 +1,31 @@
+{
+  "schema": "cartesian_original_evaluation_source_v1",
+  "purpose": "Immutable copy of the existing matched C1/C2 scalar evaluator; original source files not modified.",
+  "files": {
+    "shared_cartesian/__init__.py": {
+      "source": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/shared_cartesian/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "shared_cartesian/tools.py": {
+      "source": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/shared_cartesian/tools.py",
+      "sha256": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+      "bytes": 6530
+    },
+    "shared_cartesian/mix_norm.py": {
+      "source": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/shared_cartesian/mix_norm.py",
+      "sha256": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+      "bytes": 2579
+    },
+    "shared_cartesian/FONC_mixnorm.py": {
+      "source": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/shared_cartesian/FONC_mixnorm.py",
+      "sha256": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+      "bytes": 31996
+    },
+    "scalar_report.py": {
+      "source": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/scalar_report.py",
+      "sha256": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+      "bytes": 3124
+    }
+  }
+}

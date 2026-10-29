@@ -1,0 +1,188 @@
+{
+  "style": {
+    "four_case_source": {
+      "path": "figures/style/render_paper.py",
+      "sha256": "83efdc1d1eeffaa6e3cafdf1a195ae91cdd8c3e97aa16fd37002223fc7f762b1"
+    },
+    "four_case_style": {
+      "path": "figures/style/STYLE_MANIFEST.json",
+      "sha256": "37961bc03159c49e4341f620a8b0d0a6955dfb81f94d7284124a8073bf76289d"
+    },
+    "n4_source": {
+      "path": "figures/style/n4_plot.py",
+      "sha256": "d18691f1a3c462bd7eb47e762b732d39faa840340def6429cc08c5f0b87592ec"
+    }
+  },
+  "evidence": [],
+  "cases": [
+    {
+      "case": "C1",
+      "curve": {
+        "path": "data/evaluations/cartesian_C1/curve.npz",
+        "sha256": "a634cd3501adeadec1da131b8f375b6d0a2ad84c5e8e61c1030c4e0839e2bca6"
+      },
+      "summary": {
+        "path": "data/evaluations/cartesian_C1/summary.json",
+        "sha256": "059a59367b06a2d655ecaefb6cd6dbfd29737615eb03c3deb0fcb69956f37c18"
+      },
+      "time_key": "t",
+      "fit_key": "full_fit",
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison",
+      "target": "images/revision/current_results_20261011/cellular_constant_mixnorm.png",
+      "before": {
+        "path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_mixnorm.png",
+        "sha256": "e55ebecba68a9038ed37f8aec968cc3a1ed8d34dcc282c512ceef47e27ea94a1"
+      }
+    },
+    {
+      "case": "C2",
+      "curve": {
+        "path": "data/evaluations/cartesian_C2/curve.npz",
+        "sha256": "d9d62bddb4e71b0443b7fbd5196c2682755fdad3626791e46d90a0de04d7b99a"
+      },
+      "summary": {
+        "path": "data/evaluations/cartesian_C2/summary.json",
+        "sha256": "f07e7459857509957bd22a402454aa751df3d5b6251f45375620b467a2aa1870"
+      },
+      "time_key": "t",
+      "fit_key": "full_fit",
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison",
+      "target": "images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png",
+      "before": {
+        "path": "figures/frozen/images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png",
+        "sha256": "de50521561e3b794471537b33cf8abe71b175aa9bd72d4118b1aa1a6acfbaceb"
+      }
+    },
+    {
+      "case": "D1",
+      "curve": {
+        "path": "data/evaluations/polar_interface_D1/complete_history.npz",
+        "sha256": "0ded45baac2f94c6eda4544b42f33f433773934d90e5212f47e016095b805521"
+      },
+      "summary": {
+        "path": "data/evaluations/polar_interface_D1/summary.json",
+        "sha256": "f08fd16a0f4c384f6c8ff09b6991cca607b35b69dc30f8f9171fe252bfe50316"
+      },
+      "time_key": "time",
+      "fit_key": "rate_full_primary",
+      "samples": 5001,
+      "window": [
+        0.0,
+        5.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison",
+      "target": "images/revision/current_results_20261011/doswell_constant_mixnorm.png",
+      "before": {
+        "path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_mixnorm.png",
+        "sha256": "cc29402575c79b93fb521a1a2b15c5c53ce5a8c88b01d8b6dea0f6fc77492eb3"
+      }
+    },
+    {
+      "case": "D2",
+      "curve": {
+        "path": "data/evaluations/polar_interface_D2/complete_history.npz",
+        "sha256": "f19b87806e6135d162eb6c233d0d4ab038a13f15931e817620f7cda6a308f7f1"
+      },
+      "summary": {
+        "path": "data/evaluations/polar_interface_D2/summary.json",
+        "sha256": "e2383f44a1d294c5362869dc6eb87abd0c5a73837d3d4f4748ad5263fba26285"
+      },
+      "time_key": "time",
+      "fit_key": "rate_full_primary",
+      "samples": 5001,
+      "window": [
+        0.0,
+        5.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison",
+      "target": "images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png",
+      "before": {
+        "path": "figures/frozen/images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png",
+        "sha256": "9d9ee675b57804392da44b0b1d20c6516ba4773249aa902e472ac22a6e0b05ad"
+      }
+    },
+    {
+      "case": "N4",
+      "curve": {
+        "path": "data/evaluations/historical_N4/curve.npz",
+        "sha256": "5b569738a77732235e5dbcc22a7ef7f06f083388729af4e97b52ce21455b5bdd"
+      },
+      "summary": {
+        "path": "data/evaluations/historical_N4/summary.json",
+        "sha256": "432d6311134d673c3130f2d56169114390d9ec14a4d80dd806f4e8d4a616d4ba"
+      },
+      "time_key": "t",
+      "fit_key": "full_fit",
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison",
+      "target": "images/revision/current_n4_20261011/cellular_n4_mixnorm.png",
+      "before": {
+        "path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_mixnorm.png",
+        "sha256": "7eb43c576e30777ac3d3addedd73b259656d83f5e83831dd4678a97f8274f3d8"
+      }
+    },
+    {
+      "case": "N2",
+      "curve": {
+        "path": "data/evaluations/historical_N2/curve.npz",
+        "sha256": "a6a00389b623325f4d030a21244d41aea69f0682d40326929ecec651ffe37fcd"
+      },
+      "summary": {
+        "path": "data/evaluations/historical_N2/summary.json",
+        "sha256": "9d50d2bf72336dcedee31f8604c0455483da87a28b6d6e33d3cc15f10c2679f2"
+      },
+      "time_key": "t",
+      "fit_key": "full_fit",
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "schema": "cartesian_refinement_v1",
+  "status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+  "case": "SobC2",
+  "grid": 500,
+  "time_factor": 1,
+  "mode": "reuse-baseline",
+  "steps": 1000,
+  "T": 1.0,
+  "snapshot_indices": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "failures": [],
+  "rate_full_window": 1.8079762631996308,
+  "baseline_bounds": {
+    "norm_relative": 1e-08,
+    "norm_absolute": 1e-11,
+    "rate_absolute": 1e-07,
+    "time_absolute": 1e-15
+  },
+  "slurm_job_id": "1848681",
+  "control_time_map": "original adjacent State._v_center_cell(n), State._v_center_cell(n+1); unchanged 1001 nodal times",
+  "initial_scalar": "analytic tanh((Yc-.5)/.01), original 4-node cell-center arithmetic",
+  "solver_tolerances": {
+    "projection": 1e-12,
+    "transport": 1e-12,
+    "norm": 1e-08
+  },
+  "science_status": "FINITE_DISCRETIZATION_SENSITIVITY_ONLY",
+  "no_optimizer_or_adjoint": true,
+  "source_closure": {
+    "pin_manifest_sha256": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+    "files": {
+      "ADAPTER_TRANSFORMS.json": "c0100113ec6ae44080e948e93c74f690eddaab7eb962ababa3eb449c796cca46",
+      "CPU_QUALIFICATION.json": "8fb24822c9e094bdb81a910f9a5a6da1383770bef632c184fc13fea228e816f2",
+      "INPUTS.json": "26ee113ce58508d16bfa8ae431b9a1037c2fdc9de113bcf4aaab14dd836ba4d1",
+      "PREDECLARED_PROTOCOL.json": "3e61f0ba66c0ef782f06c9d35898e6f22e22cc29e4d96acd88a476f5360685c0",
+      "README.md": "9acb8cc22ae826f67a26432a7de342217f9ac19716b27b9cd4a536b793713ad5",
+      "SCHEDULER_QUALIFICATION.json": "5b271561adb2ffad214320427d4ad4281794b9db84697271bbe03511d67301d4",
+      "check_refinement.py": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc",
+      "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+      "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+      "historical_provenance/N2_source_freeze.json": "83c6e776f7a0d5691084073fae0e02d4ccbcc0a6712b0dc0e46cc22a669c14c7",
+      "historical_provenance/N4_source_freeze.json": "98b844f94da29e868c6b655f2eda6d1c91b42f20c384326c3475724137e4af9f",
+      "inputs/C1/bound_control.npz": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+      "inputs/C1/curve.npz": "c4856a298431dfb556b1f3094468d8a056f91183dcb33a8853b699282139d09b",
+      "inputs/C1/summary.json": "18311bbc7755419d20538460e6b301500e9c14ec714508b8ab1a02df145b15c1",
+      "inputs/C2/bound_control.npz": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+      "inputs/C2/curve.npz": "57b337490adaacfa25551f0de7ec3308ba63d081bac84758665fedc059ce7fbf",
+      "inputs/C2/summary.json": "ff0bb43231a0c4f3f313d5e2e497f5379e2d8ee3468dbebec25d206ce535e930",
+      "inputs/N2/bound_control.npz": "4a545d38e98ecd82c06946b41e3dea61c7aed3af16af1f2efbc710e9a5ebacdb",
+      "inputs/N2/curve.npz": "39844edc99036d791d7fd5a6d6ec1b72d8ab9e611dea9e5396541620bf66283b",
+      "inputs/N2/summary.json": "fb85a0da8bea0d8b3d2f9f975f37463979aab948652a6a45f5d6255ec9410cf5",
+      "inputs/N4/bound_control.npz": "209b723dc17a5f4865b24aa0eab91047207b165ccd84946e87e541b0e68031e2",
+      "inputs/N4/curve.npz": "49fe6dccd1ef80c24359586ba682e7148394f1f1d6729e2ebf54cc11cde86b5c",
+      "inputs/N4/summary.json": "92d484a2588b7c2e092ee90bb70b2e15dca265d42de7112ad6f187a2ea91188d",
+      "inputs/SobC1/bound_control.npz": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+      "inputs/SobC1/curve.npz": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33",
+      "inputs/SobC1/summary.json": "054688f96fe341a5d9a583f80249616f8c9d6c8137a1c131b89277d87fff6586",
+      "inputs/SobC2/bound_control.npz": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+      "inputs/SobC2/curve.npz": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c",
+      "inputs/SobC2/summary.json": "62c4d27944fe7cbc5d9757e1b21855f4fbe45c1fa6763a0f6f4c79cbbe31149d",
+      "n4_scalar.py": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a",
+      "original_run_cartesian_rate.py": "c16225325a75199ae3dbf45fdce1ab1f0251473ba2565edda9abc930b2d3e98c",
+      "original_runtime/SOURCE_MANIFEST.json": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c",
+      "original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+      "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+      "original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+      "original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+      "refinement_common.py": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27",
+      "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca",
+      "run_refinement.py": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135",
+      "run_suite.py": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3",
+      "test_cartesian_evaluation.py": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+      "test_refinement.py": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977",
+      "test_suite.py": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75"
+    }
+  },
+  "orchestration_qualification_sha256": "5b271561adb2ffad214320427d4ad4281794b9db84697271bbe03511d67301d4",
+  "expected_slurm_job_id": "1848681",
+  "adapter_reconstruction": {
+    "status": "PASS",
+    "reconstructed_original_advance_sha256": "07980bf105162bac6821c7072f15c44359d39fd5f327316e47bf92e27e99c633",
+    "changes": [
+      {
+        "original": "        dt_sub=dt/nsub",
+        "replacement": "        original_dt_sub=dt/nsub\n        dt_sub=original_dt_sub/self.time_factor"
+      },
+      {
+        "original": "        for sub in range(nsub):",
+        "replacement": "        for micro in range(nsub*self.time_factor):\n            sub, half = divmod(micro, self.time_factor)"
+      },
+      {
+        "original": "            def A_lin(z):\n                return orig._nz(z-0.5*dt_sub*A_op(z))",
+        "replacement": "            operator_calls = 0\n            def A_lin(z):\n                nonlocal operator_calls\n                operator_calls += 1\n                return orig._nz(z-0.5*dt_sub*A_op(z))"
+      },
+      {
+        "original": "            newx=orig.solve_linear_with_fallback(A_lin,RHS,x,kind='fwd',dt_sub=dt_sub)",
+        "replacement": "            newx, solver_calls = self.solve_counted(A_lin, RHS, x, dt_sub)"
+      },
+      {
+        "original": "'seconds':time.perf_counter()-substarted})",
+        "replacement": "'seconds':time.perf_counter()-substarted,\n                         'time_factor':self.time_factor,'original_dt_sub':original_dt_sub,\n                         'half_substep':half,'macro_velocity_control_indices':self.control_indices(n),\n                         'linear_operator_calls':operator_calls,'gmres_calls':solver_calls,\n                         'projection_reused_for_all_macro_substeps':True})"
+      }
+    ]
+  },
+  "input": {
+    "case": "SobC2",
+    "modes": 2,
+    "control": "inputs/SobC2/bound_control.npz",
+    "curve": "inputs/SobC2/curve.npz",
+    "summary": "inputs/SobC2/summary.json",
+    "baseline_kind": "existing_strict_DCT",
+    "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848614/files/outputs/sobolev_C2",
+    "source_control_provenance": {
+      "kind": "fixed_archived_sobolev_control",
+      "case": "C2",
+      "archive": "ARCHIVED_MACHINE_PATH",
+      "archive_sha256": "d6b0296017398adaed670d734f0c07b42cf3fde1c6479c06db2fa1f006501073",
+      "archive_bytes": 1625264887,
+      "archive_mtime_ns": 1791633242906175175,
+      "archive_inode": 1999317634997,
+      "members": {
+        "u1.npy": {
+          "crc32": 2446233044,
+          "bytes": 8128,
+          "compressed_bytes": 7614,
+          "payload_sha256": "b71913aef7dc7310382a45d75d3ff9a7f1a6b68fb5d2409833125e3595b441c8",
+          "original_dtype": "float64",
+          "cast_to_original_State_float64": true
+        },
+        "u2.npy": {
+          "crc32": 4198162309,
+          "bytes": 8128,
+          "compressed_bytes": 7533,
+          "payload_sha256": "9a2fe111ed54f0df16e0d317ee50b1349f810b7f063e1d0d1141ddbd8718a98f",
+          "original_dtype": "float64",
+          "cast_to_original_State_float64": true
+        }
+      },
+      "old_provenance": {
+        "job_id": "1836359",
+        "archive_path": "ARCHIVED_MACHINE_PATH",
+        "old_archive_bytes": 1625264887,
+        "local_control_status": "NOT_PREVIOUSLY_RETRIEVED",
+        "provenance": {
+          "summary.json": {
+            "file": "reference_metadata/C2_summary.json",
+            "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/summary.json",
+            "sha256": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152"
+          },
+          "extraction_receipt.json": {
+            "file": "reference_metadata/C2_extraction_receipt.json",
+            "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/saved_curve_arrays/extraction_receipt.json",
+            "sha256": "7ec3af32a382280d141316bdaf1bec83b17c94158c2a3e0aae591ae8a4b27f02"
+          },
+          "source_freeze.json": {
+            "file": "reference_metadata/C2_source_freeze.json",
+            "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/c2_source_freeze.json",
+            "sha256": "2d7e18c1fff4e06714e1ed69b6e23501ee54445781daaf9aa488120af74aad48"
+          }
+        },
+        "selected_control_budget": "TO_BE_MEASURED_FROM_EXTRACTED_CONTROL",
+        "old_rates_not_new_certified_targets": true
+      },
+      "extraction_and_hash_seconds": 3.5284798669745214,
+      "theta_or_adjoint_members_read": false,
+      "old_optimizer_rerun": false,
+      "array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+      "bound_control_file_sha256": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+      "l2": 0.9972422463090236,
+      "max_abs": 1.0116792416549578,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    }
+  },
+  "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+  "baseline_role": "existing_strict500_reused",
+  "original_evaluation_source": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848614/files/outputs/sobolev_C2",
+  "original_diagnostic_counts": {
+    "projection": 1000,
+    "transport": 3474,
+    "norm": 1001
+  },
+  "full_fit": {
+    "rate": 1.8079762631996308,
+    "slope": -1.8079762631996308,
+    "intercept": -1.1903922881070783,
+    "r_squared": 0.9084293039427858,
+    "samples": 1001,
+    "window": [
+      0.0,
+      1.0
+    ],
+    "discarded_samples": 0
+  },
+  "qualification_basis": "Pinned unchanged original runtime/norm/strict transport; inverse transform recovers exact original advance; nonconstant 2/4-mode paired CPU and dense CN tests; full prior strict1001 source/control-bound curve. No new grid500 production solve.",
+  "cpu_fixture_report_sha256": "8fb24822c9e094bdb81a910f9a5a6da1383770bef632c184fc13fea228e816f2",
+  "snapshot_artifacts": "Existing six strict FV snapshots remain at original source_directory; no new theta claimed for reuse.",
+  "verified_norm_samples": 1001,
+  "completed_macrosteps": 1000,
+  "diagnostic_counts": {
+    "projection": 0,
+    "transport": 0,
+    "norm": 0
+  },
+  "diagnostic_failure_counts": {
+    "projection": 0,
+    "transport": 0,
+    "norm": 0
+  },
+  "maximum_relative_true_residual": {
+    "projection": 0.0,
+    "transport": 0.0,
+    "norm": 0.0
+  },
+  "wall_seconds": 0.12047786402399652,
+  "outputs": {
+    "bound_control.npz": {
+      "sha256": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+      "bytes": 16268
+    },
+    "curve.npz": {
+      "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c",
+      "bytes": 49536
+    },
+    "historical_reference_curve.npz": {
+      "sha256": "adfe9304dbcde3f67fc2cbaa4d5725388499d90a1d5695ca29d08b12e29d545e",
+      "bytes": 16520
+    }
+  }
+}

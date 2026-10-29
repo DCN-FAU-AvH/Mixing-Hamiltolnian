@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "required_rate_ratio": 0.5,
+  "rate_budget_seconds": 80000,
+  "source_sha256": {
+    "interface_optimizer.py": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+    "run_optimize.py": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad",
+    "run_rate.py": "9aba0f069dfa447e168f8fc84eeb35d8482382b1eb904fe5ebc5526e833e6327",
+    "fast_polar_norm.py": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+    "perf_pruned_polar_marker.py": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8",
+    "perf_pruned_polar_pointwise.py": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34",
+    "source_manifest.json": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+    "eval_runtime/SOURCE_MANIFEST.json": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1"
+  },
+  "cases": {
+    "D2": {
+      "status": "QUALIFIED_RATE",
+      "policy": "manuscript_pr",
+      "step_policy": "l2_step_memory_all",
+      "updates": 100,
+      "trial_l2": 5.0,
+      "trial_component_bound": 25.0,
+      "backend": "support_pruned",
+      "fresh_sobolev_reference": {
+        "rate": 0.4837135742864022,
+        "verified": true,
+        "source_job": 1848480,
+        "summary_path": "reference_metadata/D2.json",
+        "summary_sha256": "a802c9999fabedd641b2b4c7c5a5757b9c73dafff51e0171c2db1bee52b0642c"
+      },
+      "qualification": {
+        "optimizer_job": 1848495,
+        "rate_job": 1848533,
+        "verified_rate": 0.3316105768280485,
+        "ratio_to_fresh_sobolev": 0.685551521511995,
+        "independent_report_sha256": "b943f587cb9707329c24eeae7fbaf13d48fe207f36dbc033a50664d6c4ded0b0",
+        "support_pruned_equivalence_job": 1848494,
+        "control_file_sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c",
+        "control_values_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+        "stationarity_met": false
+      }
+    },
+    "D1": {
+      "status": "QUALIFIED_RATE",
+      "policy": "manuscript_pr",
+      "step_policy": "l2_step_memory_all",
+      "updates": 100,
+      "trial_l2": 10.0,
+      "trial_component_bound": 50.0,
+      "backend": "support_pruned",
+      "fresh_sobolev_reference": {
+        "rate": 0.4258860757757397,
+        "verified": true,
+        "source_job": 1848480,
+        "summary_path": "reference_metadata/D1.json",
+        "summary_sha256": "9ec48b70fc4db3d794174dded3995f76934dc4cfe0ae99c3cac10b015e69fdbf"
+      },
+      "qualification": {
+        "optimizer_job": 1848535,
+        "rate_job": 1848590,
+        "verified_rate": 0.4298023807013806,
+        "ratio_to_fresh_sobolev": 1.009195663226386,
+        "independent_report_sha256": "6afcd1759f2084dac39f199d7895fcd099e616191cb00137f72dc17c7d0986e1",
+        "support_pruned_equivalence_job": 1848494,
+        "control_file_sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+        "control_values_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+        "stationarity_met": false
+      }
+    }
+  }
+}

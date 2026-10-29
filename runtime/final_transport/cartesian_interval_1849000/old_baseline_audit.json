@@ -1,0 +1,1144 @@
+{
+  "schema": "independent_cartesian_suite_return_v1",
+  "status": "VERIFIED_COMPLETE_SUITE",
+  "expected_job": "1848681",
+  "run": "ARCHIVED_MACHINE_PATH",
+  "snapshot": "ARCHIVED_MACHINE_PATH",
+  "errors": [],
+  "variants": [
+    {
+      "name": "C1/base500",
+      "case": "C1",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.417876126749023,
+        "final_norm": 0.05347374414396868,
+        "norm_samples": 1001,
+        "snapshots": "prior strict source only; no new fields"
+      },
+      "errors": [],
+      "artifact_status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "summary_sha256": "22dec2a8c711a1dffb82670fedf107ccc8f0cd707c03e3a359967a38f49993ec",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 0.13060074200620875,
+        "diagnostics": {
+          "projection": 0,
+          "transport": 0,
+          "norm": 0
+        }
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 20
+      },
+      "checks": 25
+    },
+    {
+      "name": "C2/base500",
+      "case": "C2",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8436278931885102,
+        "final_norm": 0.047893384543083985,
+        "norm_samples": 1001,
+        "snapshots": "prior strict source only; no new fields"
+      },
+      "errors": [],
+      "artifact_status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "summary_sha256": "acc3adac4ac4995a8085adb4047b52c23a20c28371fc447533be5b1ad96ed944",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 0.13111307501094416,
+        "diagnostics": {
+          "projection": 0,
+          "transport": 0,
+          "norm": 0
+        }
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 20
+      },
+      "checks": 25
+    },
+    {
+      "name": "SobC1/base500",
+      "case": "SobC1",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.5509242068209597,
+        "final_norm": 0.024890503758537227,
+        "norm_samples": 1001,
+        "snapshots": "prior strict source only; no new fields"
+      },
+      "errors": [],
+      "artifact_status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "summary_sha256": "9b1795430f14c9a1ca1c591de00b3f03baf1846033a434776b873c05d53403d0",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 0.12456450102035888,
+        "diagnostics": {
+          "projection": 0,
+          "transport": 0,
+          "norm": 0
+        }
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 20
+      },
+      "checks": 25
+    },
+    {
+      "name": "SobC2/base500",
+      "case": "SobC2",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8079762631996308,
+        "final_norm": 0.04432785088330327,
+        "norm_samples": 1001,
+        "snapshots": "prior strict source only; no new fields"
+      },
+      "errors": [],
+      "artifact_status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "summary_sha256": "cc1d64545384df8a04acc1df9b2aeb24383388aa53c6730da8122828ca405bff",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 0.12047786402399652,
+        "diagnostics": {
+          "projection": 0,
+          "transport": 0,
+          "norm": 0
+        }
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 20
+      },
+      "checks": 25
+    },
+    {
+      "name": "N2/base500",
+      "case": "N2",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.410885118362507,
+        "final_norm": 0.016468025925240798,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "226c83b3975e4bb80b82278b9230016930f0455ccd7228ac85802d4dbfefff92",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 231.1654183579958,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 5810,
+          "norm": 1001
+        },
+        "gmres_calls": 5810,
+        "linear_operator_calls": 93262,
+        "transport_seconds": 177.52585603948683,
+        "forward_seconds": 212.76847131215618,
+        "norm_and_output_seconds": 15.473956815782003
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 56
+      },
+      "checks": 39
+    },
+    {
+      "name": "N4/base500",
+      "case": "N4",
+      "variant": "base500",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.7757585791482473,
+        "final_norm": 0.010320134655252186,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "02ba110be47db32aa1138a4e87f92070db11429db2696db99bc6782a70ec2db0",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 374.96865910998895,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 8487,
+          "norm": 1001
+        },
+        "gmres_calls": 8487,
+        "linear_operator_calls": 153318,
+        "transport_seconds": 313.06623489488265,
+        "forward_seconds": 356.3930694934679,
+        "norm_and_output_seconds": 15.956214486184763
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 56
+      },
+      "checks": 39
+    },
+    {
+      "name": "C1/grid750",
+      "case": "C1",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.4176678305695707,
+        "final_norm": 0.053279787474073664,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "d6faa03e49a9f78946d7ec43bf2562088bfb760ed33804c70c626c85dd6dafad",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 269.72144116900745,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 7265,
+          "norm": 1001
+        },
+        "gmres_calls": 7265,
+        "linear_operator_calls": 102490,
+        "transport_seconds": 178.8463347685174,
+        "forward_seconds": 235.5461296311987,
+        "norm_and_output_seconds": 31.262470807909267
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "C2/grid750",
+      "case": "C2",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8440375934823292,
+        "final_norm": 0.047771645345942616,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "b9725ff9f6e6e773f273ab8fb4f61df46ca304c2e36d0c8390b721fba3c718e1",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 190.3127146080078,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 5175,
+          "norm": 1001
+        },
+        "gmres_calls": 5175,
+        "linear_operator_calls": 69440,
+        "transport_seconds": 118.3180256956548,
+        "forward_seconds": 159.78405069030123,
+        "norm_and_output_seconds": 27.870246094244067
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC1/grid750",
+      "case": "SobC1",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.554310605877945,
+        "final_norm": 0.024479358697263063,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "592042791bd30a8a7a45b9d65a283f4d5a366727d7278368458a1b9b65fde11c",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 252.47187932001543,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 6988,
+          "norm": 1001
+        },
+        "gmres_calls": 6988,
+        "linear_operator_calls": 99242,
+        "transport_seconds": 175.58706771378638,
+        "forward_seconds": 222.40426913503325,
+        "norm_and_output_seconds": 27.324390813475475
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC2/grid750",
+      "case": "SobC2",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8100492726009525,
+        "final_norm": 0.044229389316404126,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "30e46ab639c081f1ce8d5d10157754770b63aaec58171151ed212285ab1b6898",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 188.08160088199656,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 5134,
+          "norm": 1001
+        },
+        "gmres_calls": 5134,
+        "linear_operator_calls": 68236,
+        "transport_seconds": 115.9901296083408,
+        "forward_seconds": 156.60561094718287,
+        "norm_and_output_seconds": 28.776705984171713
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N2/grid750",
+      "case": "N2",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.437744081907414,
+        "final_norm": 0.015384649553172137,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "3456b13e61404e8729f553fb3ce488a9c11c5748005123a581c4e506bf6a071c",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 346.01540870798635,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 8735,
+          "norm": 1001
+        },
+        "gmres_calls": 8735,
+        "linear_operator_calls": 137608,
+        "transport_seconds": 259.883512256376,
+        "forward_seconds": 312.1046178874676,
+        "norm_and_output_seconds": 30.806145099835703
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N4/grid750",
+      "case": "N4",
+      "variant": "grid750",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.995247547833759,
+        "final_norm": 0.008579157730225441,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "ef79ca0035263da21a9a43cd3519abac9da09fc5bd865163873463c0dd4a26dc",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 564.4476425999892,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 12861,
+          "norm": 1001
+        },
+        "gmres_calls": 12861,
+        "linear_operator_calls": 231755,
+        "transport_seconds": 469.0944805566396,
+        "forward_seconds": 532.2788015868282,
+        "norm_and_output_seconds": 28.181629774015164
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "C1/grid1000",
+      "case": "C1",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.4100956983655095,
+        "final_norm": 0.05392344114701332,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "15883829954835f6f2657bae9aa10e3b5c653a4f36c86356f84261785ff32d04",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 373.7032033370051,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 9289,
+          "norm": 1001
+        },
+        "gmres_calls": 9289,
+        "linear_operator_calls": 134309,
+        "transport_seconds": 239.32523922098335,
+        "forward_seconds": 320.55220263215597,
+        "norm_and_output_seconds": 50.337416752503486
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "C2/grid1000",
+      "case": "C2",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8446039934370106,
+        "final_norm": 0.04771893538440964,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "f4a40f5df68fd2e6c15604ab9453271fab07412e06ed17daee85cfc040c157dc",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 273.2203720010002,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 6759,
+          "norm": 1001
+        },
+        "gmres_calls": 6759,
+        "linear_operator_calls": 88484,
+        "transport_seconds": 150.88351140997838,
+        "forward_seconds": 221.09585707922815,
+        "norm_and_output_seconds": 49.342304588179104
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC1/grid1000",
+      "case": "SobC1",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.5548330184880035,
+        "final_norm": 0.02439000180409837,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "978f2836c074019f930ecd29f1b31f092cd31b5e874ac6f56431184fde729429",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 359.9427931460086,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 9106,
+          "norm": 1001
+        },
+        "gmres_calls": 9106,
+        "linear_operator_calls": 128875,
+        "transport_seconds": 226.59299831694807,
+        "forward_seconds": 306.87678949697874,
+        "norm_and_output_seconds": 50.31903020050959
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC2/grid1000",
+      "case": "SobC2",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.810329435622994,
+        "final_norm": 0.0442131482597367,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "7980d8557049186d97bcd2b65525d163c706abb22272f15ff78ec7d08ecfc502",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 268.9537482089945,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 6660,
+          "norm": 1001
+        },
+        "gmres_calls": 6660,
+        "linear_operator_calls": 85850,
+        "transport_seconds": 144.0120970311982,
+        "forward_seconds": 215.59874058139394,
+        "norm_and_output_seconds": 50.59832204974373
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N2/grid1000",
+      "case": "N2",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.4323821523361793,
+        "final_norm": 0.015102312409328515,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "e6ba2479aec9dcf39ea244c82e3165286fcdf3973ac620d14ffeaccd1a988cd6",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 485.371142442018,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 11293,
+          "norm": 1001
+        },
+        "gmres_calls": 11293,
+        "linear_operator_calls": 180306,
+        "transport_seconds": 347.6852377996547,
+        "forward_seconds": 432.261413902801,
+        "norm_and_output_seconds": 50.14802790584508
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N4/grid1000",
+      "case": "N4",
+      "variant": "grid1000",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 3.001987658312853,
+        "final_norm": 0.008835185070065707,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "48c68c9623d93b34cd5a69eb3c6fe23a5bebb8956b9fd94f84324a58b248ccd2",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 773.5775064899935,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 16703,
+          "norm": 1001
+        },
+        "gmres_calls": 16703,
+        "linear_operator_calls": 299432,
+        "transport_seconds": 616.9866425351065,
+        "forward_seconds": 720.54788327188,
+        "norm_and_output_seconds": 50.042693955183495
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "C1/dt_half",
+      "case": "C1",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.417389157317378,
+        "final_norm": 0.05344328450767838,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "acb544ddd571c35276b721c0e75a64cdf044e73026ec599b00c13ca2cc90415c",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 230.08472488599364,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 9516,
+          "norm": 1001
+        },
+        "gmres_calls": 9516,
+        "linear_operator_calls": 106962,
+        "transport_seconds": 166.53945284165093,
+        "forward_seconds": 211.79949749974185,
+        "norm_and_output_seconds": 15.02105887819198
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "C2/dt_half",
+      "case": "C2",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8436475140109605,
+        "final_norm": 0.047889659536656325,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "d559b5fae8fe91806071122c15335c86d2cc18e5bec72be51fdd9aa5eb9eb6fa",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 172.22515570098767,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 7146,
+          "norm": 1001
+        },
+        "gmres_calls": 7146,
+        "linear_operator_calls": 76130,
+        "transport_seconds": 115.96631210602936,
+        "forward_seconds": 153.25658892086358,
+        "norm_and_output_seconds": 15.311380907573039
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC1/dt_half",
+      "case": "SobC1",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.55142498569828,
+        "final_norm": 0.024871590033746355,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "badb0742ce2ffee218a44783bc6b27abf689da14e58bfd7924761609d6ed1ed4",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 230.25296754899318,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 9622,
+          "norm": 1001
+        },
+        "gmres_calls": 9622,
+        "linear_operator_calls": 106226,
+        "transport_seconds": 165.6964162410586,
+        "forward_seconds": 209.5155299610633,
+        "norm_and_output_seconds": 16.896896203485085
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "SobC2/dt_half",
+      "case": "SobC2",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 1.8079946176221255,
+        "final_norm": 0.04432543841221491,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "f27fcba28902b50da9d367dc2223bee96f72009c43170c4dcf2ac93ca9665d2c",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 170.44149531898438,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 6948,
+          "norm": 1001
+        },
+        "gmres_calls": 6948,
+        "linear_operator_calls": 74702,
+        "transport_seconds": 114.78389399524895,
+        "forward_seconds": 151.85686101653846,
+        "norm_and_output_seconds": 15.058925961755449
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N2/dt_half",
+      "case": "N2",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.4127223001375047,
+        "final_norm": 0.01647255487619249,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "3ceb68c15eb6249abb4727cfe219a7cdeee7270c100e9046cc203988a0e6b3da",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 297.83286568999756,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 11620,
+          "norm": 1001
+        },
+        "gmres_calls": 11620,
+        "linear_operator_calls": 139668,
+        "transport_seconds": 227.82226455863565,
+        "forward_seconds": 278.762444113876,
+        "norm_and_output_seconds": 15.262243638106156
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    },
+    {
+      "name": "N4/dt_half",
+      "case": "N4",
+      "variant": "dt_half",
+      "reported_status": "COMPLETE_CHECKED",
+      "certified": true,
+      "metrics": {
+        "rate_full_window": 2.7847594932050876,
+        "final_norm": 0.01042235283486783,
+        "norm_samples": 1001,
+        "snapshots": 6
+      },
+      "errors": [],
+      "artifact_status": "COMPLETE_VERIFIED",
+      "summary_sha256": "ff3d65dfffebffe2dbd07ec1bbcb4d4e38670cddf7ab51d259c852575f167d66",
+      "observed_counts": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000,
+        "wall_seconds": 477.3244286770059,
+        "diagnostics": {
+          "projection": 1000,
+          "transport": 16974,
+          "norm": 1001
+        },
+        "gmres_calls": 16974,
+        "linear_operator_calls": 226808,
+        "transport_seconds": 389.80828325421317,
+        "forward_seconds": 457.8812582643877,
+        "norm_and_output_seconds": 15.289352030435111
+      },
+      "individual_checker": {
+        "status": "PASS",
+        "errors": [],
+        "checks": 58
+      },
+      "checks": 41
+    }
+  ],
+  "sensitivity": {
+    "C1": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 2.417876126749023,
+          "final_norm": 0.05347374414396868,
+          "norm_samples": 1001,
+          "snapshots": "prior strict source only; no new fields"
+        },
+        "grid750": {
+          "rate_full_window": 2.4176678305695707,
+          "final_norm": 0.053279787474073664,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 2.4100956983655095,
+          "final_norm": 0.05392344114701332,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 2.417389157317378,
+          "final_norm": 0.05344328450767838,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.00020829617945228307,
+        "grid1000": -0.007780428383513449,
+        "dt_half": -0.0004869694316451678
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.003627138383518136,
+        "grid1000": 0.008409678623473749,
+        "dt_half": -0.0005696185441642632
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    },
+    "C2": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 1.8436278931885102,
+          "final_norm": 0.047893384543083985,
+          "norm_samples": 1001,
+          "snapshots": "prior strict source only; no new fields"
+        },
+        "grid750": {
+          "rate_full_window": 1.8440375934823292,
+          "final_norm": 0.047771645345942616,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 1.8446039934370106,
+          "final_norm": 0.04771893538440964,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 1.8436475140109605,
+          "final_norm": 0.047889659536656325,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": 0.0004097002938190375,
+        "grid1000": 0.0009761002485004777,
+        "dt_half": 1.9620822450328035e-05
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.0025418791823295095,
+        "grid1000": -0.0036424479150646283,
+        "dt_half": -7.777705549938396e-05
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    },
+    "SobC1": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 2.5509242068209597,
+          "final_norm": 0.024890503758537227,
+          "norm_samples": 1001,
+          "snapshots": "prior strict source only; no new fields"
+        },
+        "grid750": {
+          "rate_full_window": 2.554310605877945,
+          "final_norm": 0.024479358697263063,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 2.5548330184880035,
+          "final_norm": 0.02439000180409837,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 2.55142498569828,
+          "final_norm": 0.024871590033746355,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": 0.0033863990569851232,
+        "grid1000": 0.003908811667043821,
+        "dt_half": 0.0005007788773201405
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.016518149462248055,
+        "grid1000": -0.020108148846412544,
+        "dt_half": -0.0007598771392638426
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    },
+    "SobC2": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 1.8079762631996308,
+          "final_norm": 0.04432785088330327,
+          "norm_samples": 1001,
+          "snapshots": "prior strict source only; no new fields"
+        },
+        "grid750": {
+          "rate_full_window": 1.8100492726009525,
+          "final_norm": 0.044229389316404126,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 1.810329435622994,
+          "final_norm": 0.0442131482597367,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 1.8079946176221255,
+          "final_norm": 0.04432543841221491,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": 0.0020730094013217126,
+        "grid1000": 0.0023531724233631923,
+        "dt_half": 1.8354422494759604e-05
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.0022212122838608517,
+        "grid1000": -0.002587597216669457,
+        "dt_half": -5.4423371318224056e-05
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    },
+    "N2": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 2.410885118362507,
+          "final_norm": 0.016468025925240798,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid750": {
+          "rate_full_window": 2.437744081907414,
+          "final_norm": 0.015384649553172137,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 2.4323821523361793,
+          "final_norm": 0.015102312409328515,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 2.4127223001375047,
+          "final_norm": 0.01647255487619249,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": 0.026858963544907244,
+        "grid1000": 0.02149703397367242,
+        "dt_half": 0.0018371817749978092
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.0657866569427823,
+        "grid1000": -0.08293122212171355,
+        "dt_half": 0.00027501480579705806
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    },
+    "N4": {
+      "status": "COMPLETE_OBSERVED_SENSITIVITY",
+      "variants": {
+        "base500": {
+          "rate_full_window": 2.7757585791482473,
+          "final_norm": 0.010320134655252186,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid750": {
+          "rate_full_window": 2.995247547833759,
+          "final_norm": 0.008579157730225441,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "grid1000": {
+          "rate_full_window": 3.001987658312853,
+          "final_norm": 0.008835185070065707,
+          "norm_samples": 1001,
+          "snapshots": 6
+        },
+        "dt_half": {
+          "rate_full_window": 2.7847594932050876,
+          "final_norm": 0.01042235283486783,
+          "norm_samples": 1001,
+          "snapshots": 6
+        }
+      },
+      "rate_difference_from_base": {
+        "base500": 0.0,
+        "grid750": 0.2194889686855115,
+        "grid1000": 0.22622907916460555,
+        "dt_half": 0.009000914056840337
+      },
+      "final_norm_relative_difference_from_base": {
+        "base500": 0.0,
+        "grid750": -0.16869711328240433,
+        "grid1000": -0.1438885862240905,
+        "dt_half": 0.009904733129002752
+      },
+      "interpretation": "Descriptive finite-discretization comparison only; no post hoc convergence or accuracy threshold."
+    }
+  },
+  "aggregate_certified": true,
+  "suite_reported_status": "COMPLETE_CHECKED",
+  "suite_summary_sha256": "8a8618e3e94b2535e5765d57c3f390ec227514f587fd7a0417769da085668c49",
+  "source_pin_manifest_sha256": "1428ff95bfe9f3c052a903bacb2c862e763df6f504bc47671a3b2d15d086ef18",
+  "checks": 2286,
+  "certified_variant_count": 24,
+  "limits": [
+    "No dynamics rerun. The frozen individual checker verifies complete curves, original residual diagnostics and six new fields for production items.",
+    "Four current strict baselines reuse prior source-qualified curves and do not claim new field snapshots or new production sweeps.",
+    "Failed, partial, timed-out or budget-exhausted items have null certified metrics. Full fit retained by an unverified complete artifact is explicitly separated.",
+    "Source return versus submitted stage comparison is a separate root collection audit; this checker validates the supplied frozen stage and result source bindings."
+  ]
+}

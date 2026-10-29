@@ -1,0 +1,89 @@
+"""Bounded six-marker-track arithmetic screen against existing80digit endpoints.
+
+No full curve/objective/gradient, GPU, optimization, tolerance relaxation or
+production edit. Saved Newton schedules are diagnostic counterfactuals only.
+"""
+from pathlib import Path
+import argparse
+import hashlib
+import json
+import math
+import time
+import numpy as np
+import mpmath as mp
+from dd_cpu import DD,sin_dd,integrate
+
+HERE=Path(__file__).resolve().parent
+AUDIT=HERE.parents[1]
+N=AUDIT/'zuazua_numerical_closure_20261024'
+P=N/'c1_endpoint_supplement_20261025'
+RESULT=P/'returns/1849817/files/results/gradient/C1'
+def sha(p):return hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def arrsha(a):return hashlib.sha256(np.ascontiguousarray(a).tobytes()).hexdigest()
+def exact(v):
+    a,b=float(v).as_integer_ratio();return mp.mpf(a)/b
+
+
+def inputs():
+    summary=json.loads((RESULT/'summary.json').read_text());old=json.loads((N/'returns/1848962/files/results/gradient/C1/summary.json').read_text())
+    assert summary['slurm_job_id']=='1849817' and summary['completed_tests']
+    assert summary['supplement']['original_stage_manifest_sha256']=='130b0d6527ff9aeb48f07982a23b89c322e166907c76da9436bfa765aa84c133'
+    initial=summary['supplement']['initial_state_artifact'];ip=RESULT/initial['file'];assert sha(ip)==initial['sha256']
+    with np.load(ip,allow_pickle=False) as z:x0=z['actual_x0'].copy()
+    prepared=[];bindings={'actual_initial_archive':sha(ip),'summary':sha(RESULT/'summary.json'),'old_summary':sha(N/'returns/1848962/files/results/gradient/C1/summary.json'),'references':{},'artifacts':{}}
+    for point,di,h,marker,refname in [('initial',0,1e-11,49998,'dominant_reference_tight_80.json'),('final',1,1e-10,49945,'even_reference_tight_80.json')]:
+        rp=P/'independent_math'/refname;reference=json.loads(rp.read_text());bindings['references'][refname]=sha(rp)
+        assert reference['digits']==80 and reference['mode']=='tight' and reference['job_id']=='1849817'
+        row=next(r for r in summary['points'][point]['rows'] if r['direction']==di and r['h']==h)
+        oldrow=next(r for r in old['points'][point]['rows'] if r['direction']==di and r['h']==h)
+        for sign in ['base','plus','minus']:
+            item=summary['points'][point]['base'] if sign=='base' else row[sign]
+            prior=old['points'][point]['base'] if sign=='base' else oldrow[sign]
+            path=RESULT/item['artifact']['file'];assert sha(path)==item['artifact']['sha256']
+            with np.load(path,allow_pickle=False) as z:
+                control=z['control'].copy();counts=z['newton_checks'].copy();limits=z['forward_diagnostics'][:,1].copy();endpoint=z['endpoint'][:,marker].copy()
+                assert arrsha(z['endpoint'])==prior['endpoint_values_sha256']
+                assert arrsha(control)==prior['artifact']['arrays']['control']['sha256']
+            rr=next(r for r in reference['rows'] if r['point']==point and r['marker']==marker and r['sign']==sign and (sign=='base' or (r['direction']==di and r['h']==h)))
+            prepared.append(dict(point=point,direction=None if sign=='base' else di,h=None if sign=='base' else h,sign=sign,marker=marker,evaluation=path.stem,x0=x0[:,marker],control=control,counts=counts,residual_limits=limits,gpu_endpoint=endpoint,reference=rr['endpoint']))
+            bindings['artifacts'][path.name]=sha(path)
+    return bindings,prepared
+
+
+def primitive_checks():
+    mp.mp.dps=90;rows=[]
+    for a,b in [(.1,.2),(1.,2**-54),(.001,math.pi),(-.49999,.0321),(100.,-.0043),(2**-35,2**-57)]:
+        x,y=DD(a),DD(b)
+        for name,v,target in [('add',x+y,exact(a)+exact(b)),('multiply',x*y,exact(a)*exact(b)),('divide',x/y,exact(a)/exact(b))]:
+            error=abs(exact(v.hi)+exact(v.lo)-target)
+            rows.append(dict(operation=name,a=a,b=b,absolute_error=mp.nstr(error,20)))
+            assert error<=mp.mpf('2e-31')*max(1,abs(target))
+    trig=[]
+    for a in [0.,1e-12,-.37,1.,math.pi/2,-math.pi/2]:
+        x=DD(a,2**-58);v=sin_dd(x);target=mp.sin(exact(x.hi)+exact(x.lo))
+        error=abs(exact(v.hi)+exact(v.lo)-target);trig.append(dict(argument_high_low=[x.hi,x.lo],absolute_error=mp.nstr(error,20)))
+        assert error<mp.mpf('3e-31')
+    return dict(status='PASS_BOUNDED_PRIMITIVE_FIXTURES',arithmetic=rows,sine=trig,scope='Selected fixtures, not a uniform interval error certificate')
+
+
+def main():
+    ap=argparse.ArgumentParser(description=__doc__);ap.add_argument('--schedule',choices=['saved','original_guard'],default='saved');ap.add_argument('--variants',nargs='+',choices=['fp64_original','fp64_delta','dd_libm','dd_poly'],default=['fp64_original','fp64_delta','dd_libm','dd_poly']);ap.add_argument('--out',type=Path,required=True);args=ap.parse_args()
+    if args.out.exists():raise RuntimeError('refuse overwrite')
+    bindings,prepared=inputs();start=time.monotonic()
+    out=dict(status='RUNNING',scope=__doc__,script_sha256=sha(__file__),arithmetic_sha256=sha(HERE/'dd_cpu.py'),bindings=bindings,schedule=args.schedule,variants=args.variants,primitive_checks=primitive_checks(),rows=[])
+    def save():
+        out['seconds']=time.monotonic()-start;args.out.parent.mkdir(parents=True,exist_ok=True);args.out.write_text(json.dumps(out,indent=2)+'\n')
+    try:
+        for variant in args.variants:
+            for item in prepared:
+                tick=time.monotonic();r=integrate(item['x0'],item['control'],item['counts'],variant,args.schedule,item['residual_limits'])
+                mp.mp.dps=90;end=[exact(hi)+exact(lo) for hi,lo in r['endpoint_high_low']];target=list(map(mp.mpf,item['reference']))
+                r.update({k:item[k] for k in ['point','direction','h','sign','marker','evaluation']})
+                r.update(variant=variant,endpoint_error=[mp.nstr(a-b,30) for a,b in zip(end,target)],maximum_endpoint_error=mp.nstr(max(abs(a-b) for a,b in zip(end,target)),30),saved_GPU_maximum_endpoint_error=mp.nstr(max(abs(exact(a)-b) for a,b in zip(item['gpu_endpoint'],target)),30),seconds=time.monotonic()-tick)
+                out['rows'].append(r);save();print(variant,item['evaluation'],item['marker'],r['maximum_endpoint_error'],flush=True)
+        out['status']='COMPLETE_SELECTED_TRACKS_ONLY'
+    except BaseException as exc:out.update(status='PARTIAL_SCREEN_RETAINED',error=repr(exc));raise
+    finally:save()
+
+
+if __name__=='__main__':main()

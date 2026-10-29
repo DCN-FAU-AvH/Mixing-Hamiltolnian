@@ -1,0 +1,531 @@
+{
+  "status": "FIVE_SAVED_CURVE_PANELS_RENDERED",
+  "script_sha256": "773a57092cdd79419713b50c6eec47afaa4d393e081f990c76d64fa470874fa5",
+  "bindings_sha256": "cb312dff4c81069ea97689eed4db38fc2efcd27c0229494655d7c488d8feac12",
+  "matplotlib_version": "3.8.4",
+  "numpy_version": "1.26.4",
+  "font_file": "DejaVuSans.ttf",
+  "font_sha256": "3fdf69cabf06049ea70a00b5919340e2ce1e6d02b0cc3c4b44fb6801bd1e0d22",
+  "omitted_unsupported_raster_only_setting": "image.interpolation_stage=data; no raster artists in these panels",
+  "tick_compatibility": "Original visible log minor labels retained with explicit minor_thresholds=(1.5,0.4); original C2 x ticks 0.2 through 1.0 retained.",
+  "full_window": true,
+  "discarded_samples": 0,
+  "resampled_scientific_pixels": false,
+  "solver_calls": 0,
+  "optimizer_calls": 0,
+  "norm_evaluations": 0,
+  "fit_calls": 0,
+  "tex_or_reply_modified_by_this_script": false,
+  "changed_images": [
+    "results/paper_mixnorms/cellular_constant_mixnorm.png",
+    "results/paper_mixnorms/cellular_oscillatory_mixnorm.png",
+    "results/paper_mixnorms/doswell_constant_mixnorm.png",
+    "results/paper_mixnorms/doswell_oscillatory_mixnorm.png",
+    "results/paper_mixnorms/cellular_n4_mixnorm.png"
+  ],
+  "other_image_count": 74,
+  "all_other_images_unchanged": true,
+  "panels": [
+    {
+      "case": "C1",
+      "source": {
+        "case": "C1",
+        "curve": {
+          "path": "data/evaluations/cartesian_C1/curve.npz",
+          "sha256": "a634cd3501adeadec1da131b8f375b6d0a2ad84c5e8e61c1030c4e0839e2bca6"
+        },
+        "summary": {
+          "path": "data/evaluations/cartesian_C1/summary.json",
+          "sha256": "059a59367b06a2d655ecaefb6cd6dbfd29737615eb03c3deb0fcb69956f37c18"
+        },
+        "time_key": "t",
+        "fit_key": "full_fit",
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "grid": [
+          500,
+          500
+        ],
+        "time_factor": 1,
+        "curve_scope": "returned fixed control; no initial-control comparison",
+        "target": "images/revision/current_results_20261011/cellular_constant_mixnorm.png",
+        "before": {
+          "path": "figures/frozen/images/revision/current_results_20261011/cellular_constant_mixnorm.png",
+          "sha256": "e55ebecba68a9038ed37f8aec968cc3a1ed8d34dcc282c512ceef47e27ea94a1"
+        }
+      },
+      "fit_copied_from_summary": {
+        "rate": 2.4215724210355587,
+        "slope": -2.4215724210355587,
+        "intercept": -1.4612450267526649,
+        "r_squared": 0.8664481865001367,
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0
+      },
+      "fit_canonical_sha256": "7de53af93b4eb2a03af44ae81aa60a1ea3d47328268aabdc13227560c56cd2ca",
+      "terminal_norm": 0.053246733806950136,
+      "initial_scalar_norm": 0.28853361565415736,
+      "r_squared": 0.8664481865001367,
+      "prefactor": 0.23194731427385634,
+      "new_fit_computed": false,
+      "scientific_evolution_performed": false,
+      "plot": {
+        "all_samples_plotted": true,
+        "samples": 1001,
+        "time_array_sha256": "0a663f240eabb5d41b92dc3f1f023f0196b6598d382dbe4e9fc0cfb2b069c994",
+        "norm_array_sha256": "c99b3128f3b8f7f56cb21cb26f57820d6badea5b394637020603f7120be66fff",
+        "fit_line_array_sha256": "fd850a680e4298b3c63dc867732e831947273983ba67bab35c93a49739892749",
+        "x_label": "$t$",
+        "y_label": "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+        "y_scale": "log",
+        "font_size": 16.0,
+        "figure_inches": [
+          8.0,
+          6.0
+        ],
+        "legend": [
+          "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+          "$0.23 \\times e^{-2.42\\,t}$"
+        ],
+        "colors": [
+          "b",
+          "r"
+        ],
+        "linewidths": [
+          2.0,
+          2.0
+        ]
+      },
+      "pixels": [
+        751,
+        537
+      ],
+      "dpi": [
+        99.9998,
+        99.9998
+      ],
+      "generated_file": "results/paper_mixnorms/cellular_constant_mixnorm.png",
+      "sha256": "e55ebecba68a9038ed37f8aec968cc3a1ed8d34dcc282c512ceef47e27ea94a1",
+      "target": "images/revision/current_results_20261011/cellular_constant_mixnorm.png"
+    },
+    {
+      "case": "C2",
+      "source": {
+        "case": "C2",
+        "curve": {
+          "path": "data/evaluations/cartesian_C2/curve.npz",
+          "sha256": "d9d62bddb4e71b0443b7fbd5196c2682755fdad3626791e46d90a0de04d7b99a"
+        },
+        "summary": {
+          "path": "data/evaluations/cartesian_C2/summary.json",
+          "sha256": "f07e7459857509957bd22a402454aa751df3d5b6251f45375620b467a2aa1870"
+        },
+        "time_key": "t",
+        "fit_key": "full_fit",
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "grid": [
+          500,
+          500
+        ],
+        "time_factor": 1,
+        "curve_scope": "returned fixed control; no initial-control comparison",
+        "target": "images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png",
+        "before": {
+          "path": "figures/frozen/images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png",
+          "sha256": "de50521561e3b794471537b33cf8abe71b175aa9bd72d4118b1aa1a6acfbaceb"
+        }
+      },
+      "fit_copied_from_summary": {
+        "rate": 1.840539465385401,
+        "slope": -1.840539465385401,
+        "intercept": -1.1796858005592754,
+        "r_squared": 0.9103861396433567,
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0
+      },
+      "fit_canonical_sha256": "5d6000c39dc00fcad5cde8ae8ae547e4201264763fb7ab675aa4a68db4a2650d",
+      "terminal_norm": 0.04812448237050319,
+      "initial_scalar_norm": 0.28853361565415736,
+      "r_squared": 0.9103861396433567,
+      "prefactor": 0.30737530057801143,
+      "new_fit_computed": false,
+      "scientific_evolution_performed": false,
+      "plot": {
+        "all_samples_plotted": true,
+        "samples": 1001,
+        "time_array_sha256": "0a663f240eabb5d41b92dc3f1f023f0196b6598d382dbe4e9fc0cfb2b069c994",
+        "norm_array_sha256": "3a97a47a8b0a40117f3caf4f6cc706c8251a9e7b67f730ce7a80c3f05da5a0a6",
+        "fit_line_array_sha256": "5f0442900a16594bb46079ed0d82e07b9fcac7575a5b594dfa1a1dacdf84efd0",
+        "x_label": "$t$",
+        "y_label": "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+        "y_scale": "log",
+        "font_size": 16.0,
+        "figure_inches": [
+          8.0,
+          6.0
+        ],
+        "legend": [
+          "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+          "$0.31 \\times e^{-1.84\\,t}$"
+        ],
+        "colors": [
+          "b",
+          "r"
+        ],
+        "linewidths": [
+          2.0,
+          2.0
+        ]
+      },
+      "pixels": [
+        751,
+        537
+      ],
+      "dpi": [
+        99.9998,
+        99.9998
+      ],
+      "generated_file": "results/paper_mixnorms/cellular_oscillatory_mixnorm.png",
+      "sha256": "de50521561e3b794471537b33cf8abe71b175aa9bd72d4118b1aa1a6acfbaceb",
+      "target": "images/revision/current_results_20261011/cellular_oscillatory_mixnorm.png"
+    },
+    {
+      "case": "D1",
+      "source": {
+        "case": "D1",
+        "curve": {
+          "path": "data/evaluations/polar_interface_D1/complete_history.npz",
+          "sha256": "0ded45baac2f94c6eda4544b42f33f433773934d90e5212f47e016095b805521"
+        },
+        "summary": {
+          "path": "data/evaluations/polar_interface_D1/summary.json",
+          "sha256": "f08fd16a0f4c384f6c8ff09b6991cca607b35b69dc30f8f9171fe252bfe50316"
+        },
+        "time_key": "time",
+        "fit_key": "rate_full_primary",
+        "samples": 5001,
+        "window": [
+          0.0,
+          5.0
+        ],
+        "grid": [
+          500,
+          500
+        ],
+        "time_factor": 1,
+        "curve_scope": "returned fixed control; no initial-control comparison",
+        "target": "images/revision/current_results_20261011/doswell_constant_mixnorm.png",
+        "before": {
+          "path": "figures/frozen/images/revision/current_results_20261011/doswell_constant_mixnorm.png",
+          "sha256": "cc29402575c79b93fb521a1a2b15c5c53ce5a8c88b01d8b6dea0f6fc77492eb3"
+        }
+      },
+      "fit_copied_from_summary": {
+        "first_frame": 0,
+        "last_frame": 5000,
+        "points": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "rate": 0.42840974232120554,
+        "slope": -0.42840974232120554,
+        "intercept": -1.246738340725154,
+        "R_squared": 0.942627267257292,
+        "verified": true,
+        "qualification": "VERIFIED_FULL_CURVE",
+        "curve": "Original GPU area inner product of FastPolarNorm returned eta and original mean-free RHS"
+      },
+      "fit_canonical_sha256": "476bde8f7d552b3246deb641b76390404703d970086dfba87a3c1b182f83f48d",
+      "terminal_norm": 0.0434813654987557,
+      "initial_scalar_norm": 0.21247378680915285,
+      "r_squared": 0.942627267257292,
+      "prefactor": 0.28744080352576545,
+      "new_fit_computed": false,
+      "scientific_evolution_performed": false,
+      "plot": {
+        "all_samples_plotted": true,
+        "samples": 5001,
+        "time_array_sha256": "9a4e2bc6103a3b8d3f552d09b913750f09296c2712ce58ded4071c8b2b90bf2a",
+        "norm_array_sha256": "339fd967809c869792c29b767905465b79ab46180a57f210348655f257a9ce47",
+        "fit_line_array_sha256": "e24687b30423be567df8526c839b25c38a9053119cd44e613cb4fafca0b44e3e",
+        "x_label": "$t$",
+        "y_label": "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+        "y_scale": "log",
+        "font_size": 16.0,
+        "figure_inches": [
+          8.0,
+          6.0
+        ],
+        "legend": [
+          "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+          "$0.29 \\times e^{-0.43\\,t}$"
+        ],
+        "colors": [
+          "b",
+          "r"
+        ],
+        "linewidths": [
+          2.0,
+          2.0
+        ]
+      },
+      "pixels": [
+        740,
+        537
+      ],
+      "dpi": [
+        99.9998,
+        99.9998
+      ],
+      "generated_file": "results/paper_mixnorms/doswell_constant_mixnorm.png",
+      "sha256": "cc29402575c79b93fb521a1a2b15c5c53ce5a8c88b01d8b6dea0f6fc77492eb3",
+      "target": "images/revision/current_results_20261011/doswell_constant_mixnorm.png"
+    },
+    {
+      "case": "D2",
+      "source": {
+        "case": "D2",
+        "curve": {
+          "path": "data/evaluations/polar_interface_D2/complete_history.npz",
+          "sha256": "f19b87806e6135d162eb6c233d0d4ab038a13f15931e817620f7cda6a308f7f1"
+        },
+        "summary": {
+          "path": "data/evaluations/polar_interface_D2/summary.json",
+          "sha256": "e2383f44a1d294c5362869dc6eb87abd0c5a73837d3d4f4748ad5263fba26285"
+        },
+        "time_key": "time",
+        "fit_key": "rate_full_primary",
+        "samples": 5001,
+        "window": [
+          0.0,
+          5.0
+        ],
+        "grid": [
+          500,
+          500
+        ],
+        "time_factor": 1,
+        "curve_scope": "returned fixed control; no initial-control comparison",
+        "target": "images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png",
+        "before": {
+          "path": "figures/frozen/images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png",
+          "sha256": "9d9ee675b57804392da44b0b1d20c6516ba4773249aa902e472ac22a6e0b05ad"
+        }
+      },
+      "fit_copied_from_summary": {
+        "first_frame": 0,
+        "last_frame": 5000,
+        "points": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "rate": 0.330707393651487,
+        "slope": -0.330707393651487,
+        "intercept": -1.7419696690503732,
+        "R_squared": 0.8076693343305653,
+        "verified": true,
+        "qualification": "VERIFIED_FULL_CURVE",
+        "curve": "Original GPU area inner product of FastPolarNorm returned eta and original mean-free RHS"
+      },
+      "fit_canonical_sha256": "636b96b5c08a2483fe07b864001fa0538b4915b32dbcc9a4e711de8961a11da7",
+      "terminal_norm": 0.037869197311542466,
+      "initial_scalar_norm": 0.21247378680915285,
+      "r_squared": 0.8076693343305653,
+      "prefactor": 0.17517502376689886,
+      "new_fit_computed": false,
+      "scientific_evolution_performed": false,
+      "plot": {
+        "all_samples_plotted": true,
+        "samples": 5001,
+        "time_array_sha256": "9a4e2bc6103a3b8d3f552d09b913750f09296c2712ce58ded4071c8b2b90bf2a",
+        "norm_array_sha256": "5aabd6d55c84592a36baeedf0a2763088f624738ea08f36c9941478e497fee57",
+        "fit_line_array_sha256": "529a64691c06e4a6c7283d5b202a34f52cea645a60fbd5e14c50b85d0b08eabb",
+        "x_label": "$t$",
+        "y_label": "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+        "y_scale": "log",
+        "font_size": 16.0,
+        "figure_inches": [
+          8.0,
+          6.0
+        ],
+        "legend": [
+          "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+          "$0.18 \\times e^{-0.33\\,t}$"
+        ],
+        "colors": [
+          "b",
+          "r"
+        ],
+        "linewidths": [
+          2.0,
+          2.0
+        ]
+      },
+      "pixels": [
+        740,
+        537
+      ],
+      "dpi": [
+        99.9998,
+        99.9998
+      ],
+      "generated_file": "results/paper_mixnorms/doswell_oscillatory_mixnorm.png",
+      "sha256": "9d9ee675b57804392da44b0b1d20c6516ba4773249aa902e472ac22a6e0b05ad",
+      "target": "images/revision/current_results_20261011/doswell_oscillatory_mixnorm.png"
+    },
+    {
+      "case": "N4",
+      "source": {
+        "case": "N4",
+        "curve": {
+          "path": "data/evaluations/historical_N4/curve.npz",
+          "sha256": "5b569738a77732235e5dbcc22a7ef7f06f083388729af4e97b52ce21455b5bdd"
+        },
+        "summary": {
+          "path": "data/evaluations/historical_N4/summary.json",
+          "sha256": "432d6311134d673c3130f2d56169114390d9ec14a4d80dd806f4e8d4a616d4ba"
+        },
+        "time_key": "t",
+        "fit_key": "full_fit",
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "grid": [
+          500,
+          500
+        ],
+        "time_factor": 1,
+        "curve_scope": "returned fixed control; no initial-control comparison",
+        "target": "images/revision/current_n4_20261011/cellular_n4_mixnorm.png",
+        "before": {
+          "path": "figures/frozen/images/revision/current_n4_20261011/cellular_n4_mixnorm.png",
+          "sha256": "7eb43c576e30777ac3d3addedd73b259656d83f5e83831dd4678a97f8274f3d8"
+        }
+      },
+      "fit_copied_from_summary": {
+        "rate": 2.781486163207023,
+        "slope": -2.781486163207023,
+        "intercept": -2.559674656460695,
+        "r_squared": 0.7225257275366226,
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0
+      },
+      "fit_canonical_sha256": "132b1eb20b800a03c680d34f793829ecef9fb48fc97b6eb28be0c35ad1a7b169",
+      "terminal_norm": 0.010437275817554964,
+      "initial_scalar_norm": 0.28853361565415736,
+      "r_squared": 0.7225257275366226,
+      "prefactor": 0.07732989513289662,
+      "new_fit_computed": false,
+      "scientific_evolution_performed": false,
+      "plot": {
+        "all_samples_plotted": true,
+        "samples": 1001,
+        "time_array_sha256": "0a663f240eabb5d41b92dc3f1f023f0196b6598d382dbe4e9fc0cfb2b069c994",
+        "norm_array_sha256": "eb3058fc67af6ccb7ee3b9fbd24c4822986996c953b11afa5e3b1e85d7185e5e",
+        "fit_line_array_sha256": "d6637d11059bed8c91c23d72e1f12fad2644ad830951a3eb4225552104c4a4fc",
+        "x_label": "$t$",
+        "y_label": "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+        "y_scale": "log",
+        "font_size": 16.0,
+        "figure_inches": [
+          8.0,
+          6.0
+        ],
+        "legend": [
+          "$\\Vert \\theta_h \\Vert_{\\dot{H}^{-1}(\\Omega)}$",
+          "$0.08 \\times e^{-2.78\\,t}$"
+        ],
+        "colors": [
+          "blue",
+          "r"
+        ],
+        "linewidths": [
+          2.0,
+          2.0
+        ]
+      },
+      "pixels": [
+        751,
+        537
+      ],
+      "dpi": [
+        99.9998,
+        99.9998
+      ],
+      "generated_file": "results/paper_mixnorms/cellular_n4_mixnorm.png",
+      "sha256": "7eb43c576e30777ac3d3addedd73b259656d83f5e83831dd4678a97f8274f3d8",
+      "target": "images/revision/current_n4_20261011/cellular_n4_mixnorm.png"
+    }
+  ],
+  "historical_N2_numeric_record_only": {
+    "case": "N2",
+    "source": {
+      "case": "N2",
+      "curve": {
+        "path": "data/evaluations/historical_N2/curve.npz",
+        "sha256": "a6a00389b623325f4d030a21244d41aea69f0682d40326929ecec651ffe37fcd"
+      },
+      "summary": {
+        "path": "data/evaluations/historical_N2/summary.json",
+        "sha256": "9d50d2bf72336dcedee31f8604c0455483da87a28b6d6e33d3cc15f10c2679f2"
+      },
+      "time_key": "t",
+      "fit_key": "full_fit",
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "grid": [
+        500,
+        500
+      ],
+      "time_factor": 1,
+      "curve_scope": "returned fixed control; no initial-control comparison"
+    },
+    "fit_copied_from_summary": {
+      "rate": 2.4040591420818465,
+      "slope": -2.4040591420818465,
+      "intercept": -2.021400035463464,
+      "r_squared": 0.7790821887422378,
+      "samples": 1001,
+      "window": [
+        0.0,
+        1.0
+      ],
+      "discarded_samples": 0
+    },
+    "fit_canonical_sha256": "c94aacfcfe93ddc2dcdfb9b5c5c60ac91f685c7c686b4879f5d6b28ded55c3fd",
+    "terminal_norm": 0.016484740167952452,
+    "initial_scalar_norm": 0.28853361565415736,
+    "r_squared": 0.7790821887422378,
+    "prefactor": 0.13246987267287813,
+    "new_fit_computed": false,
+    "scientific_evolution_performed": false,
+    "rendered": false
+  },
+  "all_five_pngs_byte_identical_to_paper": true
+}

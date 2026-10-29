@@ -1,0 +1,100 @@
+{
+  "C1": {
+    "case": "C1",
+    "modes": 2,
+    "control": "inputs/C1/control.npz",
+    "curve": "../reuse/cartesian_C1/curve.npz",
+    "summary": "baselines/C1/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848638/files/outputs/interface_C1",
+    "source_control_provenance": {
+      "kind": "explicit_control",
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "key": "control",
+      "bytes": 49060,
+      "array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "bound_control_file_sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+      "l2": 1.3660194811585298,
+      "max_abs": 1.5154694874342682,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    },
+    "authorized_current_checkpoint": {
+      "path": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/outputs/optimization/latest.npz",
+      "file_sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "array_equal_to_bound_control": true
+    },
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681",
+    "comparison_role": "same-control corrected interval coarse baseline, sensitivity reference only"
+  },
+  "C2": {
+    "case": "C2",
+    "modes": 2,
+    "control": "inputs/C2/control.npz",
+    "curve": "../reuse/cartesian_C2/curve.npz",
+    "summary": "baselines/C2/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848639/files/outputs/interface_C2",
+    "source_control_provenance": {
+      "kind": "explicit_control",
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+      "key": "control",
+      "bytes": 49060,
+      "array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "bound_control_file_sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+      "l2": 1.002944916702027,
+      "max_abs": 1.0004511100347235,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    },
+    "authorized_current_checkpoint": {
+      "path": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/outputs/optimization/latest.npz",
+      "file_sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+      "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "array_equal_to_bound_control": true
+    },
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681",
+    "comparison_role": "same-control corrected interval coarse baseline, sensitivity reference only"
+  },
+  "initial_C1": {
+    "case": "initial_C1",
+    "modes": 2,
+    "control": "inputs/initial_C1/control.npz",
+    "control_array_sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3",
+    "curve": "../reuse/cartesian_C1/curve.npz",
+    "comparison_role": "returned-control coarse curve for explicit initial-vs-returned comparison; not an accuracy acceptance target",
+    "initial_provenance": {
+      "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C1/initial.npz",
+      "source_job": "1848962",
+      "initial_scalar_not_initial_control": true,
+      "control_values_sha256": "9c7d87294de0610ce1ba95775bb9e8ae510ec6e3b29772fa9d31f0a01fa99de3",
+      "original_file_sha256": "b37c5f1fd5f216332b41aedfd69f7d6d34be06edb3f3941d60c03e67e21cde84",
+      "meaning": "Exact original IF initial piecewise interval control; evaluated to original final time by canonical evaluator"
+    }
+  },
+  "initial_C2": {
+    "case": "initial_C2",
+    "modes": 2,
+    "control": "inputs/initial_C2/control.npz",
+    "control_array_sha256": "b735568a31a2ea2d2b80fb2a330bc9c0e7d6ceef08a2eab6c99b202dbb16fed5",
+    "curve": "../reuse/cartesian_C2/curve.npz",
+    "comparison_role": "returned-control coarse curve for explicit initial-vs-returned comparison; not an accuracy acceptance target",
+    "initial_provenance": {
+      "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C2/initial.npz",
+      "source_job": "1848962",
+      "initial_scalar_not_initial_control": true,
+      "control_values_sha256": "b735568a31a2ea2d2b80fb2a330bc9c0e7d6ceef08a2eab6c99b202dbb16fed5",
+      "original_file_sha256": "e45fc727f7854ac661ed12a3a42decb8b6dc52beb7c6df776f4cfc25deb8f68f",
+      "meaning": "Exact original IF initial piecewise interval control; evaluated to original final time by canonical evaluator"
+    }
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "status": "PASS_SOFTWARE_ONLY",
+  "tests": [
+    {
+      "name": "exact scalar quadratic exposes above-floor order-two windows",
+      "passed": true
+    },
+    {
+      "name": "extra dt in slope is rejected by Taylor-order requirement",
+      "passed": true
+    },
+    {
+      "name": "missing dt in slope is rejected by Taylor-order requirement",
+      "passed": true
+    },
+    {
+      "name": "flat roundoff-dominated zeros never count as quadratic evidence",
+      "passed": true
+    },
+    {
+      "name": "missing FD pairs cannot yield a quadratic window",
+      "passed": true
+    },
+    {
+      "name": "scaled and strict relative diagnostics are kept distinct for small slopes",
+      "passed": true
+    },
+    {
+      "name": "modified frozen production source is rejected without adaptation",
+      "passed": true
+    },
+    {
+      "name": "partial failed endpoints remain unvalidated and do not crash assessor",
+      "passed": true
+    },
+    {
+      "name": "wrong diagnostic SLURM job is rejected",
+      "passed": true
+    },
+    {
+      "name": "wrong diagnostic case is rejected",
+      "passed": true
+    },
+    {
+      "name": "writing into returned evidence is rejected",
+      "passed": true
+    },
+    {
+      "name": "writing into frozen candidate package is rejected",
+      "passed": true
+    }
+  ],
+  "source_check": {
+    "status": "PASS_SOURCE_INPUT_PROTOCOL_ONLY",
+    "cases": {
+      "C1": {
+        "job": "1848629",
+        "source_files": 18,
+        "direction_norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0,
+            -0.012285374023777636,
+            -0.01676397546781219
+          ],
+          [
+            -0.012285374023777636,
+            1.0000000000000002,
+            0.013366749946853055
+          ],
+          [
+            -0.01676397546781219,
+            0.013366749946853055,
+            0.9999999999999999
+          ]
+        ]
+      },
+      "C2": {
+        "job": "1848630",
+        "source_files": 18,
+        "direction_norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0,
+            -0.012285374023777636,
+            -0.01676397546781219
+          ],
+          [
+            -0.012285374023777636,
+            1.0000000000000002,
+            0.013366749946853055
+          ],
+          [
+            -0.01676397546781219,
+            0.013366749946853055,
+            0.9999999999999999
+          ]
+        ]
+      },
+      "D1": {
+        "job": "1848605",
+        "source_files": 22,
+        "direction_norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0000000000000056,
+            -0.00520101960529342,
+            0.001684364671367146
+          ],
+          [
+            -0.00520101960529342,
+            1.0000000000000004,
+            -0.004294762532642333
+          ],
+          [
+            0.001684364671367146,
+            -0.004294762532642333,
+            1.0000000000000002
+          ]
+        ]
+      },
+      "D2": {
+        "job": "1848606",
+        "source_files": 22,
+        "direction_norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0000000000000056,
+            -0.00520101960529342,
+            0.001684364671367146
+          ],
+          [
+            -0.00520101960529342,
+            1.0000000000000004,
+            -0.004294762532642333
+          ],
+          [
+            0.001684364671367146,
+            -0.004294762532642333,
+            1.0000000000000002
+          ]
+        ]
+      }
+    },
+    "numerical_validation_executed": false,
+    "gpu_imported": false
+  },
+  "production_numerical_validation_executed": false,
+  "torch_imported": false,
+  "recorded_utc": "2026-10-24T16:43:20.657267+00:00",
+  "script_sha256": {
+    "observation.py": "8349962109dd68689e862a8aad782daa962683d23fc19f8aa4e8c4fe44ea0c8e",
+    "selfcheck_software.py": "0d727ea9c1a0b88bdc960af0048206b780cb536f9879f773c5294ddde520b537",
+    "verify_gradient_return.py": "72099ddcd0471685e0e92950c4e4fed0850d8c3571163d4ff5073cbc6b3455aa",
+    "run_gradient_validation.py": "84dc5b83f75715ac167cf67aa4865ea4ec7dcc4524e903b28150b8b78d73aecd",
+    "common.py": "7fd675e806ce36f8435333d09e5a1739e7ec888acdf114cc9d21135e6d553f15"
+  }
+}

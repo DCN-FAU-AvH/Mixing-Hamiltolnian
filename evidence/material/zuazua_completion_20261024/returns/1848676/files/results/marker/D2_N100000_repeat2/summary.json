@@ -1,0 +1,130 @@
+{
+  "status": "COMPLETED_REFINEMENT",
+  "case": "D2",
+  "source_job": "1848606",
+  "markers": 100000,
+  "time_repeat": 2,
+  "T": 5.0,
+  "dt": 0.0005,
+  "steps": 10000,
+  "epsilon": 1e-08,
+  "epsilon_per_chord": 1.000010000100001e-13,
+  "midpoint_tol": 2e-16,
+  "midpoint_maxiter": 30,
+  "Q": [
+    [
+      7.428673923202195e-07,
+      9.832389155279354e-09
+    ],
+    [
+      9.832389155279354e-09,
+      4.5087355746874435e-10
+    ]
+  ],
+  "radius": 10.0,
+  "control_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+  "source_manifest_sha256": "152f620b07de0104c5df02b3bffc72845a41ade9fac80c4b9b16124c1dd6c669",
+  "bindings_sha256": "2dd0d9ebe01f4f5ae9e8d066a768c0aaf6088380594122566f2babf082be5e92",
+  "source_receipt_sha256": "b95a0f73d077f24aad6332e1cef820d2ca950529c0e47589bd7f958c87b7b7ec",
+  "original_objective": -21.40392054513451,
+  "original_summary_sha256": "83370a004da92b983451aaefed1db53c5a3bb618eacbf96e9ba04721976f9c81",
+  "display_200k_redistributed_terminal_length": 21.39621943029686,
+  "baseline_bound": {
+    "absolute": 1e-08,
+    "relative": 1e-10,
+    "formula": "abs(J_new-J_archive) <= absolute + relative*abs(J_archive)",
+    "purpose": "Original-resolution arithmetic qualification only; not refinement accuracy threshold."
+  },
+  "baseline_reused": false,
+  "baseline_summary_sha256": "196b2a6090d594a35c2e73bc4e09251ef1a0edb9791c1d338329a06a7e7c5e04",
+  "no_redistribution": true,
+  "no_clipping": true,
+  "full_trajectory_allocated": false,
+  "optimizer_calls": 0,
+  "gradient_calls": 0,
+  "adjoint_sweeps": 0,
+  "constructor_dummy_reverse_capture": true,
+  "scientific_status": "Finite resolution sensitivity only; no convergence theorem or automatic accuracy claim.",
+  "slurm_job_id": "1848676",
+  "failures": [],
+  "saved_snapshots": [
+    {
+      "index": 0,
+      "time": 0.0,
+      "path": "material_00000.npz",
+      "coordinates_sha256": "4fa45e58e91c367e2b02d30e5f00168342ace7ab0930d19d8bb0bbb58a89b65d",
+      "file_sha256": "90e14c483002fb4400130d6e12e53fb44d03497ec7989d222e1f61bc4b1abf06"
+    },
+    {
+      "index": 2000,
+      "time": 1.0,
+      "path": "material_02000.npz",
+      "coordinates_sha256": "73f0c65f5a0bede2af0449aa526a70461d50f549068ed50d0beefd1fa0c17bac",
+      "file_sha256": "a9b70169deff84d061b9dc977b437546c94f8b20e99258ece3b9c6fe252d7dd5"
+    },
+    {
+      "index": 4000,
+      "time": 2.0,
+      "path": "material_04000.npz",
+      "coordinates_sha256": "3633e040aac2226bd0ff3b1a1a0db1800efb2149d980af01dede92595afc7b18",
+      "file_sha256": "ce3c82cebc3a0d04181d646746302c41aca18ea62a7739302f049724e13d2312"
+    },
+    {
+      "index": 6000,
+      "time": 3.0,
+      "path": "material_06000.npz",
+      "coordinates_sha256": "6b794c15aa85623175032432a5cd2db9ad9bb142232d741cadcb2a1d12aa8f39",
+      "file_sha256": "9aa8f5e32c256c7290f3e60d266949e0cd38d47ad851160df2d0736dc07edbac"
+    },
+    {
+      "index": 8000,
+      "time": 4.0,
+      "path": "material_08000.npz",
+      "coordinates_sha256": "5b7f7007ba4f11bd64a4ab250e5932b93d90d0c04cb6633f245c47cf82b7b715",
+      "file_sha256": "1d5be6835a5ad6117498c399e339a2f564ff4f9f21f9bb136093cfc0334997d8"
+    },
+    {
+      "index": 10000,
+      "time": 5.0,
+      "path": "material_10000.npz",
+      "coordinates_sha256": "a32bfb7c8d6c382443f854cf6ffd31082fea5b63d3d12cd917c7a56a236073d3",
+      "file_sha256": "5b0571def7da29cc6c27db7f98324cb2f1427741413e2a2cd5291a327ab299d2"
+    }
+  ],
+  "diagnostic_jacobian": "det(I-dt/2*Dv) at every attempted Newton matrix and the accepted midpoint",
+  "output_scope": "All actual step lengths/diagnostics, exactly six shared physical snapshots, no fitted rate",
+  "elapsed_seconds": 33.54679757700069,
+  "completed_samples": 10001,
+  "torch_version": "2.8.0+cu128",
+  "cuda_version": "12.8",
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "control_penalty": 2.966183168572071e-05,
+  "original_control_penalty": 2.9661831685720706e-05,
+  "penalty_invariance_absolute_error": 3.3881317890172014e-21,
+  "expanded_control_sha256": "06af9abb3ff43b943b253d88b7f9b4ba7b7de1d42bd3abbaccbd57a7a7de3371",
+  "control_L2": 10.0,
+  "control_unchanged": true,
+  "setup_seconds": 7.784110259992303,
+  "stream_seconds": 25.65724732298986,
+  "final_regularized_length": 21.404517200065918,
+  "final_ordinary_length": 21.404517200065918,
+  "objective": -21.404487538234232,
+  "archived_inferred_regularized_length": 21.403950206966197,
+  "baseline_objective_difference": -0.0005669930997207473,
+  "max_domain_excess": 1.887379141862766e-15,
+  "max_residual_relative": 2.15101885142921e-17,
+  "max_newton_checks": 3,
+  "min_abs_jacobian_determinant": 0.9999965625722732,
+  "peak_cuda_allocated_bytes": 118752256,
+  "peak_cuda_reserved_bytes": 178257920,
+  "length_series_sha256": "4059cdecbe692a972c77df73fb8c9168011d840bcb831e1d4dc872b9433ebc7d",
+  "output_files": {
+    "material_04000.npz": "ce3c82cebc3a0d04181d646746302c41aca18ea62a7739302f049724e13d2312",
+    "material_00000.npz": "90e14c483002fb4400130d6e12e53fb44d03497ec7989d222e1f61bc4b1abf06",
+    "material_10000.npz": "5b0571def7da29cc6c27db7f98324cb2f1427741413e2a2cd5291a327ab299d2",
+    "material_06000.npz": "9aa8f5e32c256c7290f3e60d266949e0cd38d47ad851160df2d0736dc07edbac",
+    "material_02000.npz": "a9b70169deff84d061b9dc977b437546c94f8b20e99258ece3b9c6fe252d7dd5",
+    "length_series.npz": "4059cdecbe692a972c77df73fb8c9168011d840bcb831e1d4dc872b9433ebc7d",
+    "material_08000.npz": "1d5be6835a5ad6117498c399e339a2f564ff4f9f21f9bb136093cfc0334997d8"
+  }
+}

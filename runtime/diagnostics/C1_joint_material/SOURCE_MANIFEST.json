@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "state": "PREPARATION_ONLY_NO_RUN_AUTHORIZATION_FROM_THIS_MANIFEST",
+  "files": {
+    "bindings.json": "91183b8e4e2b2138363d675c40626e9754594edafdd8c24186179fce16a3ae73",
+    "check_material.py": "a1b753ae5eb48e9290f9d818413998e5fbac0eee83cbceb5ec90cb5277524c8d",
+    "dd_triton.py": "33a51cb5e23a4178246c434fea324196930e8e27c8a2d31efd78da4f634f5c68",
+    "inputs/control.npy": "632070ffb22cd344d9e7ad48324688ed20485a20bebfd72f8986cbf1e7b57db3",
+    "inputs/dd_100k_r1_baseline.npz": "dba2f6b30ca675b94fb1ecc16d15a395e920c1355bbce0b072eb7f861f03b8bd",
+    "inputs/dd_100k_r1_summary.json": "bdc3076070480c752e519b13f56a60db1ca51ec58a4550db35ef9a9a093028e2",
+    "run_material.py": "24163ea947148fabe174f4b60ce00a4d783de0f94076874a8a77e9cd4a139e1d",
+    "run_suite.py": "320d1cf28f7c75598d32c448dd123d20ee3d629724724eeb926be61ee46dd5f4"
+  },
+  "plan": [
+    {
+      "N": 400000,
+      "repeat": 1
+    },
+    {
+      "N": 400000,
+      "repeat": 2
+    }
+  ],
+  "reused_baseline": "1851082 DD100k/repeat1 terminal; no baseline full-time series"
+}

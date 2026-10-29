@@ -1,0 +1,522 @@
+{
+  "vendor/cartesian/INPUTS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/INPUTS.json",
+    "sha256": "0633c92e790796bdd992d156ab63225c838bffe8ca44b192405616959dd3b449"
+  },
+  "vendor/cartesian/README.md": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/README.md",
+    "sha256": "fe451e9d622b5734559dd6158ef6aa57ad8607e0fe2975d12835c7a03c3e0e0e"
+  },
+  "vendor/cartesian/SOFTWARE_QUALIFICATION.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/SOFTWARE_QUALIFICATION.json",
+    "sha256": "fda05b11380a44f449c3bf095fbc448308d6b6cd72729df050a9d4ece76fb34b"
+  },
+  "vendor/cartesian/SOURCE_ORIGINS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/SOURCE_ORIGINS.json",
+    "sha256": "fa81c50e35acd53459eaff78378d70511ed52f7c797efdc3ae595da20ae1431c"
+  },
+  "vendor/cartesian/SOURCE_PINS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/SOURCE_PINS.json",
+    "sha256": "727320cea4e0f83791fe462a1e6cc80ce56bf2ba04fba63585388a3a0b3d7db1"
+  },
+  "vendor/cartesian/advance_dispatch.diff": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/advance_dispatch.diff",
+    "sha256": "e52076368019adb264b3b9479a0cd7d548bf7cc6f3b0adfb3817897d1df317ad"
+  },
+  "vendor/cartesian/baselines/C1/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C1/bound_control.npz",
+    "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13"
+  },
+  "vendor/cartesian/baselines/C1/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C1/curve.npz",
+    "sha256": "c4856a298431dfb556b1f3094468d8a056f91183dcb33a8853b699282139d09b"
+  },
+  "vendor/cartesian/baselines/C1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C1/summary.json",
+    "sha256": "22dec2a8c711a1dffb82670fedf107ccc8f0cd707c03e3a359967a38f49993ec"
+  },
+  "vendor/cartesian/baselines/C2/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C2/bound_control.npz",
+    "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c"
+  },
+  "vendor/cartesian/baselines/C2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C2/curve.npz",
+    "sha256": "57b337490adaacfa25551f0de7ec3308ba63d081bac84758665fedc059ce7fbf"
+  },
+  "vendor/cartesian/baselines/C2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C2/summary.json",
+    "sha256": "acc3adac4ac4995a8085adb4047b52c23a20c28371fc447533be5b1ad96ed944"
+  },
+  "vendor/cartesian/baselines/N2/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N2/bound_control.npz",
+    "sha256": "318845de704dead9a7ef491d94ade48922f1757bc253bb74d760c85562769073"
+  },
+  "vendor/cartesian/baselines/N2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N2/curve.npz",
+    "sha256": "3d64e70daff16557f3a6033a84c0e052a0ac5d2adb216c344c0848073dce04c5"
+  },
+  "vendor/cartesian/baselines/N2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N2/summary.json",
+    "sha256": "226c83b3975e4bb80b82278b9230016930f0455ccd7228ac85802d4dbfefff92"
+  },
+  "vendor/cartesian/baselines/N4/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N4/bound_control.npz",
+    "sha256": "a3ed5e6a7dee1d3cbe69c2eb184418f63d3d91e60584eddc325d5e655fa3c27d"
+  },
+  "vendor/cartesian/baselines/N4/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N4/curve.npz",
+    "sha256": "f11b81fe712d78474bf8f1b4866d07ef2ded4c973a197011ff037de83c9216d9"
+  },
+  "vendor/cartesian/baselines/N4/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/N4/summary.json",
+    "sha256": "02ba110be47db32aa1138a4e87f92070db11429db2696db99bc6782a70ec2db0"
+  },
+  "vendor/cartesian/check_interval_control.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/check_interval_control.py",
+    "sha256": "e7f6a0d953969abb902216b1802776d5e6dbe6c917dc196e8035a81c164d4126"
+  },
+  "vendor/cartesian/interval_common.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/interval_common.py",
+    "sha256": "0794fae5f14c3459f198e24ee63e3d36149aa164f45d3159fca9baad9b25077d"
+  },
+  "vendor/cartesian/interval_transport.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/interval_transport.py",
+    "sha256": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44"
+  },
+  "vendor/cartesian/marker_reference/C1_cached_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/C1_cached_marker.py",
+    "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+  },
+  "vendor/cartesian/marker_reference/C2_cached_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/C2_cached_marker.py",
+    "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+  },
+  "vendor/cartesian/marker_reference/N2_cached_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/N2_cached_marker.py",
+    "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+  },
+  "vendor/cartesian/marker_reference/N4_cached_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/N4_cached_marker.py",
+    "sha256": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a"
+  },
+  "vendor/cartesian/marker_reference/N4_fused_n4_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/N4_fused_n4_marker.py",
+    "sha256": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3"
+  },
+  "vendor/cartesian/marker_reference/N4_graph_cached_marker.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/marker_reference/N4_graph_cached_marker.py",
+    "sha256": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef"
+  },
+  "vendor/cartesian/old_baseline_audit.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/old_baseline_audit.json",
+    "sha256": "344532aa6cc946778ff4da8823d94783263803c73566a44e0671276d63e2c713"
+  },
+  "vendor/cartesian/reference/ADAPTER_TRANSFORMS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/ADAPTER_TRANSFORMS.json",
+    "sha256": "c0100113ec6ae44080e948e93c74f690eddaab7eb962ababa3eb449c796cca46"
+  },
+  "vendor/cartesian/reference/CPU_QUALIFICATION.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/CPU_QUALIFICATION.json",
+    "sha256": "5b270e04166c2571bf81be60223630dd3d965c38561ebd8702c2e66e4ae9bd88"
+  },
+  "vendor/cartesian/reference/INPUTS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/INPUTS.json",
+    "sha256": "12c829e24aaa8572fa397b5fe523cd575197adeb51b266d1d02fbb736ec6f02e"
+  },
+  "vendor/cartesian/reference/PREDECLARED_PROTOCOL.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/PREDECLARED_PROTOCOL.json",
+    "sha256": "3e61f0ba66c0ef782f06c9d35898e6f22e22cc29e4d96acd88a476f5360685c0"
+  },
+  "vendor/cartesian/reference/README.md": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/README.md",
+    "sha256": "9acb8cc22ae826f67a26432a7de342217f9ac19716b27b9cd4a536b793713ad5"
+  },
+  "vendor/cartesian/reference/SCHEDULER_QUALIFICATION.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/SCHEDULER_QUALIFICATION.json",
+    "sha256": "3b54338db4dc7c1bee1cccfe3885853e7ff81b19ed04dc27e8aefbb97256c9f5"
+  },
+  "vendor/cartesian/reference/SOURCE_PINS.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/SOURCE_PINS.json",
+    "sha256": "1428ff95bfe9f3c052a903bacb2c862e763df6f504bc47671a3b2d15d086ef18"
+  },
+  "vendor/cartesian/reference/check_refinement.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/check_refinement.py",
+    "sha256": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc"
+  },
+  "vendor/cartesian/reference/checked_cartesian_transport.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/checked_cartesian_transport.py",
+    "sha256": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc"
+  },
+  "vendor/cartesian/reference/fast_cartesian_norm.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/fast_cartesian_norm.py",
+    "sha256": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071"
+  },
+  "vendor/cartesian/reference/historical_provenance/N2_source_freeze.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/historical_provenance/N2_source_freeze.json",
+    "sha256": "838546ef6727fe260d66c1471fb74bcb2bf4ef9b89abe6bfbb3e3e6104fdbb51"
+  },
+  "vendor/cartesian/reference/historical_provenance/N4_source_freeze.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/historical_provenance/N4_source_freeze.json",
+    "sha256": "fdb9c06b86300e101da015f1b353111453ab4f3beae6e66b712165d3e6662985"
+  },
+  "vendor/cartesian/reference/inputs/C1/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C1/bound_control.npz",
+    "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13"
+  },
+  "vendor/cartesian/reference/inputs/C1/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C1/curve.npz",
+    "sha256": "c4856a298431dfb556b1f3094468d8a056f91183dcb33a8853b699282139d09b"
+  },
+  "vendor/cartesian/reference/inputs/C1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C1/summary.json",
+    "sha256": "38909d7e4789a25db9295c8d355d59d5bcef2df29cfc5c3a55f5edcfb03e2efd"
+  },
+  "vendor/cartesian/reference/inputs/C2/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C2/bound_control.npz",
+    "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c"
+  },
+  "vendor/cartesian/reference/inputs/C2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C2/curve.npz",
+    "sha256": "57b337490adaacfa25551f0de7ec3308ba63d081bac84758665fedc059ce7fbf"
+  },
+  "vendor/cartesian/reference/inputs/C2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/C2/summary.json",
+    "sha256": "a45b866c0417f244f6033c1c6d18a79df0c4f6b2ce47664a5fdcf72a6a75978a"
+  },
+  "vendor/cartesian/reference/inputs/N2/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N2/bound_control.npz",
+    "sha256": "4a545d38e98ecd82c06946b41e3dea61c7aed3af16af1f2efbc710e9a5ebacdb"
+  },
+  "vendor/cartesian/reference/inputs/N2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N2/curve.npz",
+    "sha256": "39844edc99036d791d7fd5a6d6ec1b72d8ab9e611dea9e5396541620bf66283b"
+  },
+  "vendor/cartesian/reference/inputs/N2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N2/summary.json",
+    "sha256": "fb85a0da8bea0d8b3d2f9f975f37463979aab948652a6a45f5d6255ec9410cf5"
+  },
+  "vendor/cartesian/reference/inputs/N4/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N4/bound_control.npz",
+    "sha256": "209b723dc17a5f4865b24aa0eab91047207b165ccd84946e87e541b0e68031e2"
+  },
+  "vendor/cartesian/reference/inputs/N4/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N4/curve.npz",
+    "sha256": "49fe6dccd1ef80c24359586ba682e7148394f1f1d6729e2ebf54cc11cde86b5c"
+  },
+  "vendor/cartesian/reference/inputs/N4/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/N4/summary.json",
+    "sha256": "6b0dfb3b7d87a2ecfe3f1700d58e768c45fa393550ff7e9837cffc3e70abd1d7"
+  },
+  "vendor/cartesian/reference/inputs/SobC1/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC1/bound_control.npz",
+    "sha256": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778"
+  },
+  "vendor/cartesian/reference/inputs/SobC1/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC1/curve.npz",
+    "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33"
+  },
+  "vendor/cartesian/reference/inputs/SobC1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC1/summary.json",
+    "sha256": "124afdd28e5b11ece697d09cb36f39b8e449cdf1fdda8354c053dd742e7be045"
+  },
+  "vendor/cartesian/reference/inputs/SobC2/bound_control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC2/bound_control.npz",
+    "sha256": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6"
+  },
+  "vendor/cartesian/reference/inputs/SobC2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC2/curve.npz",
+    "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c"
+  },
+  "vendor/cartesian/reference/inputs/SobC2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/inputs/SobC2/summary.json",
+    "sha256": "0adfebde97ed355a3bd6e702e45d8f7f82a299a775d122519eb146b7c5bfdad0"
+  },
+  "vendor/cartesian/reference/n4_scalar.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/n4_scalar.py",
+    "sha256": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a"
+  },
+  "vendor/cartesian/reference/original_run_cartesian_rate.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_run_cartesian_rate.py",
+    "sha256": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e"
+  },
+  "vendor/cartesian/reference/original_runtime/SOURCE_MANIFEST.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/SOURCE_MANIFEST.json",
+    "sha256": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c"
+  },
+  "vendor/cartesian/reference/original_runtime/scalar_report.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/scalar_report.py",
+    "sha256": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb"
+  },
+  "vendor/cartesian/reference/original_runtime/shared_cartesian/FONC_mixnorm.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/shared_cartesian/FONC_mixnorm.py",
+    "sha256": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c"
+  },
+  "vendor/cartesian/reference/original_runtime/shared_cartesian/__init__.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/shared_cartesian/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "vendor/cartesian/reference/original_runtime/shared_cartesian/mix_norm.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/shared_cartesian/mix_norm.py",
+    "sha256": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235"
+  },
+  "vendor/cartesian/reference/original_runtime/shared_cartesian/tools.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/original_runtime/shared_cartesian/tools.py",
+    "sha256": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3"
+  },
+  "vendor/cartesian/reference/refinement_common.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/refinement_common.py",
+    "sha256": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27"
+  },
+  "vendor/cartesian/reference/refinement_transport.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/refinement_transport.py",
+    "sha256": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+  },
+  "vendor/cartesian/reference/run_refinement.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/run_refinement.py",
+    "sha256": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135"
+  },
+  "vendor/cartesian/reference/run_suite.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/run_suite.py",
+    "sha256": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3"
+  },
+  "vendor/cartesian/reference/test_cartesian_evaluation.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/test_cartesian_evaluation.py",
+    "sha256": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41"
+  },
+  "vendor/cartesian/reference/test_refinement.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/test_refinement.py",
+    "sha256": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977"
+  },
+  "vendor/cartesian/reference/test_suite.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/reference/test_suite.py",
+    "sha256": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75"
+  },
+  "vendor/cartesian/run_interval_control.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/run_interval_control.py",
+    "sha256": "079c15afe1bcf6530c141c292d7be5fcbffa633cd164fb95dd6fed9148a94c17"
+  },
+  "vendor/cartesian/run_suite.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/run_suite.py",
+    "sha256": "97ffa16c9c33f7a8ba7a59e49689b069aa930e06009b3e362cd38aef5033137b"
+  },
+  "vendor/cartesian/selfcheck_dispatch.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/selfcheck_dispatch.py",
+    "sha256": "547aa34082505b20b906d9e53f26ded93890933f569abc89a9288c7f58fc35ab"
+  },
+  "polar/eval_runtime/SOURCE_MANIFEST.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/SOURCE_MANIFEST.json",
+    "sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1"
+  },
+  "polar/eval_runtime/checked_polar_bicgstab.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/checked_polar_bicgstab.py",
+    "sha256": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa"
+  },
+  "polar/eval_runtime/ima_mix_norm_polar.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/ima_mix_norm_polar.py",
+    "sha256": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93"
+  },
+  "polar/eval_runtime/original_source_manifest.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/original_source_manifest.json",
+    "sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06"
+  },
+  "polar/eval_runtime/reference_entry.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/reference_entry.py",
+    "sha256": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070"
+  },
+  "polar/eval_runtime/utils/__init__.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/utils/__init__.py",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "polar/eval_runtime/utils/operators_polar.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/utils/operators_polar.py",
+    "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1"
+  },
+  "polar/eval_runtime/utils/tools_polar.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/utils/tools_polar.py",
+    "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d"
+  },
+  "polar/eval_runtime/utils/util.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/eval_runtime/utils/util.py",
+    "sha256": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f"
+  },
+  "polar/fast_polar_norm.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/fast_polar_norm.py",
+    "sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582"
+  },
+  "polar/compatible_polar_flux.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/compatible_polar_flux.py",
+    "sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f"
+  },
+  "polar/run_known_solution.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/run_known_solution.py",
+    "sha256": "f1b1db257e31520fdb2542441196cb54ef996d46dc1a9c4efdde42835eda4609"
+  },
+  "polar/verify_known_solution.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/verify_known_solution.py",
+    "sha256": "2f27ef5c505060312560035611ce771cc5d9245d5a97c20df9d2b59bbc3c55d7"
+  },
+  "polar/return_inventory.py": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/return_inventory.py",
+    "sha256": "0396f4e0e5b9935d6f24b9d23661060b306e158930991b9f69d15d9c2903e1c4"
+  },
+  "polar/inputs/interface_D1.npy": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/inputs/interface_D1.npy",
+    "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced"
+  },
+  "reuse/polar_interface_D1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D1/summary.json",
+    "sha256": "8d32987d722e9d9b866444d0e426a66eb8bd2fa5442475fad80e1ea09006536e"
+  },
+  "reuse/polar_interface_D1/complete_history.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D1/complete_history.npz",
+    "sha256": "0ded45baac2f94c6eda4544b42f33f433773934d90e5212f47e016095b805521"
+  },
+  "polar/inputs/interface_D2.npy": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/inputs/interface_D2.npy",
+    "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e"
+  },
+  "reuse/polar_interface_D2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D2/summary.json",
+    "sha256": "163f3129848a7a5a407532b4cb3957da81ee1edcd5af3e4fc2cfb35a9d1983c4"
+  },
+  "reuse/polar_interface_D2/complete_history.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D2/complete_history.npz",
+    "sha256": "f19b87806e6135d162eb6c233d0d4ab038a13f15931e817620f7cda6a308f7f1"
+  },
+  "polar/inputs/sobolev_D1.npy": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/inputs/sobolev_D1.npy",
+    "sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133"
+  },
+  "reuse/polar_sobolev_D1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D1/summary.json",
+    "sha256": "93aaa35554a5fb1f0355e0681c9be106b90a2e9a34454e54aeeb32d0df6041bf"
+  },
+  "reuse/polar_sobolev_D1/complete_history.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D1/complete_history.npz",
+    "sha256": "cf0310d18ffb70c4f358cde5ef23c32b20a5cc74c9a17a7182aad7f8b80085a1"
+  },
+  "polar/inputs/sobolev_D2.npy": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/inputs/sobolev_D2.npy",
+    "sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef"
+  },
+  "reuse/polar_sobolev_D2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D2/summary.json",
+    "sha256": "ae9687cd80b128de2e5275551778a96510e941c7804368dac61ac54b61cc6a70"
+  },
+  "reuse/polar_sobolev_D2/complete_history.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D2/complete_history.npz",
+    "sha256": "c9218bb7f7faa46525f9e632e1bfcd34bbbac710a827e53c9a4a28720ca8294a"
+  },
+  "cartesian/inputs/C1/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C1/bound_control.npz",
+    "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13"
+  },
+  "reuse/cartesian_C1/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1/summary.json",
+    "sha256": "7302078a229d64fbf25c017cb2b8de2c1c9a7de7650e544d0d7e12a0a167aa0a"
+  },
+  "reuse/cartesian_C1/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1/curve.npz",
+    "sha256": "a634cd3501adeadec1da131b8f375b6d0a2ad84c5e8e61c1030c4e0839e2bca6"
+  },
+  "cartesian/inputs/C2/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/baselines/C2/bound_control.npz",
+    "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c"
+  },
+  "reuse/cartesian_C2/summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2/summary.json",
+    "sha256": "5346e2d7a65bfa4ca946284097d74a24647614eda3ab3c10a1922a015cd7f791"
+  },
+  "reuse/cartesian_C2/curve.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2/curve.npz",
+    "sha256": "d9d62bddb4e71b0443b7fbd5196c2682755fdad3626791e46d90a0de04d7b99a"
+  },
+  "reuse/cartesian_SobC1_base500/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/base500/summary.json",
+    "sha256": "9b1795430f14c9a1ca1c591de00b3f03baf1846033a434776b873c05d53403d0"
+  },
+  "reuse/cartesian_SobC1_base500/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/base500/curve.npz",
+    "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33"
+  },
+  "reuse/cartesian_SobC1_dt_half/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/dt_half/summary.json",
+    "sha256": "badb0742ce2ffee218a44783bc6b27abf689da14e58bfd7924761609d6ed1ed4"
+  },
+  "reuse/cartesian_SobC1_dt_half/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/dt_half/curve.npz",
+    "sha256": "91bbe169448fcb0611a507371577c178bb760dcb17e897622a2a3e575a05ea3d"
+  },
+  "reuse/cartesian_SobC1_grid1000/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/grid1000/summary.json",
+    "sha256": "978f2836c074019f930ecd29f1b31f092cd31b5e874ac6f56431184fde729429"
+  },
+  "reuse/cartesian_SobC1_grid1000/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/grid1000/curve.npz",
+    "sha256": "9d5452f6dd77d10f2c9b63006e0ab5321379400025d7eeeacec85d157b863f44"
+  },
+  "reuse/cartesian_SobC2_base500/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/base500/summary.json",
+    "sha256": "cc1d64545384df8a04acc1df9b2aeb24383388aa53c6730da8122828ca405bff"
+  },
+  "reuse/cartesian_SobC2_base500/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/base500/curve.npz",
+    "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c"
+  },
+  "reuse/cartesian_SobC2_dt_half/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/dt_half/summary.json",
+    "sha256": "f27fcba28902b50da9d367dc2223bee96f72009c43170c4dcf2ac93ca9665d2c"
+  },
+  "reuse/cartesian_SobC2_dt_half/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/dt_half/curve.npz",
+    "sha256": "d3d944527c291cc0fe8e842fd957b0abee4bef37895a3ed5e655df67c7fc62e6"
+  },
+  "reuse/cartesian_SobC2_grid1000/summary.json": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/grid1000/summary.json",
+    "sha256": "7980d8557049186d97bcd2b65525d163c706abb22272f15ff78ec7d08ecfc502"
+  },
+  "reuse/cartesian_SobC2_grid1000/curve.npz": {
+    "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/grid1000/curve.npz",
+    "sha256": "9a4413725ed05d6c88549ee2df43e468ab14c39d712c5f9bbe219de176b42294"
+  },
+  "cartesian/inputs/initial_C1/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C1/initial.npz",
+    "sha256": "b37c5f1fd5f216332b41aedfd69f7d6d34be06edb3f3941d60c03e67e21cde84"
+  },
+  "cartesian/inputs/initial_C1/source_summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C1/source_summary.json",
+    "sha256": "1398a72b3a618a3d283142b0ad6e010abb7d97a5f4af3785d11c6973f464bdf8"
+  },
+  "cartesian/inputs/initial_C2/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C2/initial.npz",
+    "sha256": "e45fc727f7854ac661ed12a3a42decb8b6dc52beb7c6df776f4cfc25deb8f68f"
+  },
+  "cartesian/inputs/initial_C2/source_summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/C2/source_summary.json",
+    "sha256": "e4d6117df8a71717069030dbb9a8b501672563f311f40afb0b8865a27e2e2d15"
+  },
+  "polar/inputs/initial_D1/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/D1/initial.npz",
+    "sha256": "88f8f9227f70dfde9c519bc574fc8a25b17f00b311e9929a1b46f0d35fdb8abd"
+  },
+  "polar/inputs/initial_D1/source_summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/D1/source_summary.json",
+    "sha256": "cd30a4ee6d820a4521d37e34e98bd019bb0ebac8bf412f1945f90aab3bf31567"
+  },
+  "polar/inputs/initial_D2/control.npz": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/D2/initial.npz",
+    "sha256": "21e1e98f095b445ecc9929c30ff47cf1656c32ebe052e47edb1aa358d63c2bc6"
+  },
+  "polar/inputs/initial_D2/source_summary.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/inputs/D2/source_summary.json",
+    "sha256": "9daf27234f3e42725135a323c4700098c31ec7fa04662a24229bdbbf6ad985bc"
+  },
+  "polar/TRANSFORM_MANIFEST.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848984/files/TRANSFORM_MANIFEST.json",
+    "sha256": "091d591d8df6f4db29068d28be29131a402b0d405ab744cb5e5bc31118e25363"
+  },
+  "INITIAL_CONTROL_BINDINGS_1848962.json": {
+    "source": "zuazua_numerical_closure_20261024/returns/1848962/files/bindings.json",
+    "sha256": "920c8b6d738e34c8b41c853ba9a2dc97c587d9480fe27b9c70f5f4bed38f94fb"
+  }
+}

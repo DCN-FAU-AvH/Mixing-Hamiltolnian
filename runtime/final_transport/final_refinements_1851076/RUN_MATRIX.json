@@ -1,0 +1,383 @@
+{
+  "schema": "final_transport_minimal_v1",
+  "new_trajectory_count": 16,
+  "cases": [
+    {
+      "id": "polar_interface_D1_dt_half",
+      "family": "polar",
+      "case": "interface_D1",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/interface_D1.npy",
+      "baseline": "reuse/polar_interface_D1"
+    },
+    {
+      "id": "polar_interface_D1_grid1000",
+      "family": "polar",
+      "case": "interface_D1",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/interface_D1.npy",
+      "baseline": "reuse/polar_interface_D1"
+    },
+    {
+      "id": "polar_interface_D2_dt_half",
+      "family": "polar",
+      "case": "interface_D2",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/interface_D2.npy",
+      "baseline": "reuse/polar_interface_D2"
+    },
+    {
+      "id": "polar_interface_D2_grid1000",
+      "family": "polar",
+      "case": "interface_D2",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/interface_D2.npy",
+      "baseline": "reuse/polar_interface_D2"
+    },
+    {
+      "id": "polar_sobolev_D1_dt_half",
+      "family": "polar",
+      "case": "sobolev_D1",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/sobolev_D1.npy",
+      "baseline": "reuse/polar_sobolev_D1"
+    },
+    {
+      "id": "polar_sobolev_D1_grid1000",
+      "family": "polar",
+      "case": "sobolev_D1",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/sobolev_D1.npy",
+      "baseline": "reuse/polar_sobolev_D1"
+    },
+    {
+      "id": "polar_sobolev_D2_dt_half",
+      "family": "polar",
+      "case": "sobolev_D2",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/sobolev_D2.npy",
+      "baseline": "reuse/polar_sobolev_D2"
+    },
+    {
+      "id": "polar_sobolev_D2_grid1000",
+      "family": "polar",
+      "case": "sobolev_D2",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "control": "polar/inputs/sobolev_D2.npy",
+      "baseline": "reuse/polar_sobolev_D2"
+    },
+    {
+      "id": "cartesian_C1_dt_half",
+      "family": "cartesian",
+      "case": "C1",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "baseline": "reuse/cartesian_C1"
+    },
+    {
+      "id": "cartesian_C1_grid1000",
+      "family": "cartesian",
+      "case": "C1",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "baseline": "reuse/cartesian_C1"
+    },
+    {
+      "id": "cartesian_C2_dt_half",
+      "family": "cartesian",
+      "case": "C2",
+      "grid": 500,
+      "time_factor": 2,
+      "role": "returned_control_refinement",
+      "baseline": "reuse/cartesian_C2"
+    },
+    {
+      "id": "cartesian_C2_grid1000",
+      "family": "cartesian",
+      "case": "C2",
+      "grid": 1000,
+      "time_factor": 1,
+      "role": "returned_control_refinement",
+      "baseline": "reuse/cartesian_C2"
+    },
+    {
+      "id": "cartesian_initial_C1_base500",
+      "family": "cartesian",
+      "case": "initial_C1",
+      "grid": 500,
+      "time_factor": 1,
+      "role": "initial_control_baseline",
+      "control": "cartesian/inputs/initial_C1/control.npz",
+      "baseline": null
+    },
+    {
+      "id": "cartesian_initial_C2_base500",
+      "family": "cartesian",
+      "case": "initial_C2",
+      "grid": 500,
+      "time_factor": 1,
+      "role": "initial_control_baseline",
+      "control": "cartesian/inputs/initial_C2/control.npz",
+      "baseline": null
+    },
+    {
+      "id": "polar_initial_D1_base500",
+      "family": "polar",
+      "case": "initial_D1",
+      "grid": 500,
+      "time_factor": 1,
+      "role": "initial_control_baseline",
+      "control": "polar/inputs/initial_D1/control.npz",
+      "baseline": null
+    },
+    {
+      "id": "polar_initial_D2_base500",
+      "family": "polar",
+      "case": "initial_D2",
+      "grid": 500,
+      "time_factor": 1,
+      "role": "initial_control_baseline",
+      "control": "polar/inputs/initial_D2/control.npz",
+      "baseline": null
+    }
+  ],
+  "reused": [
+    {
+      "id": "polar_interface_D1",
+      "source_job": "1848984",
+      "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D1",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "8d32987d722e9d9b866444d0e426a66eb8bd2fa5442475fad80e1ea09006536e",
+          "bytes": 5097
+        },
+        "complete_history.npz": {
+          "sha256": "0ded45baac2f94c6eda4544b42f33f433773934d90e5212f47e016095b805521",
+          "bytes": 287143
+        }
+      }
+    },
+    {
+      "id": "polar_interface_D2",
+      "source_job": "1848984",
+      "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/interface_D2",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "163f3129848a7a5a407532b4cb3957da81ee1edcd5af3e4fc2cfb35a9d1983c4",
+          "bytes": 5095
+        },
+        "complete_history.npz": {
+          "sha256": "f19b87806e6135d162eb6c233d0d4ab038a13f15931e817620f7cda6a308f7f1",
+          "bytes": 287143
+        }
+      }
+    },
+    {
+      "id": "polar_sobolev_D1",
+      "source_job": "1848984",
+      "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D1",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "93aaa35554a5fb1f0355e0681c9be106b90a2e9a34454e54aeeb32d0df6041bf",
+          "bytes": 5094
+        },
+        "complete_history.npz": {
+          "sha256": "cf0310d18ffb70c4f358cde5ef23c32b20a5cc74c9a17a7182aad7f8b80085a1",
+          "bytes": 287143
+        }
+      }
+    },
+    {
+      "id": "polar_sobolev_D2",
+      "source_job": "1848984",
+      "source": "zuazua_numerical_closure_20261024/returns/1848984/files/results/polar/sobolev_D2",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "ae9687cd80b128de2e5275551778a96510e941c7804368dac61ac54b61cc6a70",
+          "bytes": 5094
+        },
+        "complete_history.npz": {
+          "sha256": "c9218bb7f7faa46525f9e632e1bfcd34bbbac710a827e53c9a4a28720ca8294a",
+          "bytes": 287143
+        }
+      }
+    },
+    {
+      "id": "cartesian_C1",
+      "source_job": "1849000",
+      "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "7302078a229d64fbf25c017cb2b8de2c1c9a7de7650e544d0d7e12a0a167aa0a",
+          "bytes": 15048
+        },
+        "curve.npz": {
+          "sha256": "a634cd3501adeadec1da131b8f375b6d0a2ad84c5e8e61c1030c4e0839e2bca6",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_C2",
+      "source_job": "1849000",
+      "source": "zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "coarse500",
+      "control_time_map": "u[n] interval",
+      "files": {
+        "summary.json": {
+          "sha256": "5346e2d7a65bfa4ca946284097d74a24647614eda3ab3c10a1922a015cd7f791",
+          "bytes": 15049
+        },
+        "curve.npz": {
+          "sha256": "d9d62bddb4e71b0443b7fbd5196c2682755fdad3626791e46d90a0de04d7b99a",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC1_base500",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/base500",
+      "status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "kind": "coarse500",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "9b1795430f14c9a1ca1c591de00b3f03baf1846033a434776b873c05d53403d0",
+          "bytes": 12938
+        },
+        "curve.npz": {
+          "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC1_dt_half",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/dt_half",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "refinement",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "badb0742ce2ffee218a44783bc6b27abf689da14e58bfd7924761609d6ed1ed4",
+          "bytes": 15263
+        },
+        "curve.npz": {
+          "sha256": "91bbe169448fcb0611a507371577c178bb760dcb17e897622a2a3e575a05ea3d",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC1_grid1000",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/grid1000",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "refinement",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "978f2836c074019f930ecd29f1b31f092cd31b5e874ac6f56431184fde729429",
+          "bytes": 15265
+        },
+        "curve.npz": {
+          "sha256": "9d5452f6dd77d10f2c9b63006e0ab5321379400025d7eeeacec85d157b863f44",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC2_base500",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/base500",
+      "status": "BASELINE_REUSED_SOURCE_QUALIFIED",
+      "kind": "coarse500",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "cc1d64545384df8a04acc1df9b2aeb24383388aa53c6730da8122828ca405bff",
+          "bytes": 12942
+        },
+        "curve.npz": {
+          "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC2_dt_half",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/dt_half",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "refinement",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "f27fcba28902b50da9d367dc2223bee96f72009c43170c4dcf2ac93ca9665d2c",
+          "bytes": 15272
+        },
+        "curve.npz": {
+          "sha256": "d3d944527c291cc0fe8e842fd957b0abee4bef37895a3ed5e655df67c7fc62e6",
+          "bytes": 49536
+        }
+      }
+    },
+    {
+      "id": "cartesian_SobC2_grid1000",
+      "source_job": "1848681",
+      "source": "zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/grid1000",
+      "status": "COMPLETE_VERIFIED",
+      "kind": "refinement",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "files": {
+        "summary.json": {
+          "sha256": "7980d8557049186d97bcd2b65525d163c706abb22272f15ff78ec7d08ecfc502",
+          "bytes": 15268
+        },
+        "curve.npz": {
+          "sha256": "9a4413725ed05d6c88549ee2df43e468ab14c39d712c5f9bbe219de176b42294",
+          "bytes": 49536
+        }
+      }
+    }
+  ],
+  "extra_known_solution_steps": 200,
+  "scope": "12 missing final-operator refinements plus four exact IF initial-control coarse trajectories; no optimizer, new controls, or cap/tolerance changes",
+  "no_extra_750_or_high_modes": true
+}

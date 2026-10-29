@@ -1,0 +1,210 @@
+{
+  "schema": "strict_cartesian_fullcurve_v1",
+  "status": "COMPLETE_VERIFIED",
+  "case": "C1",
+  "fixed_parameters": {
+    "N": 500,
+    "h": 0.002,
+    "T": 1.0,
+    "steps": 1000,
+    "samples": 1001,
+    "norm_eps": null,
+    "initial_scalar": "tanh((Yc-0.5)/0.01)",
+    "fit_window": [
+      0,
+      1.0
+    ],
+    "projection_true_tolerance": 1e-12,
+    "CN_true_tolerance": 1e-12,
+    "norm_true_tolerance": 1e-08,
+    "original_norm_tolerance": 1e-06
+  },
+  "projection_solver_change": "uniform DCT same discrete Neumann operator, mean removal and gauge; original CG failures retained",
+  "norm_solver_change": "DCT same Neumann potential and original central/one-sided gradient norm",
+  "old_snapshot_equivalence_claimed": false,
+  "numerical_stationarity_claimed": false,
+  "A100_required": true,
+  "slurm_job_id": "1848613",
+  "failures": [],
+  "rate_full_window": 2.5509242068209597,
+  "source_closure": {
+    "REFERENCE_INPUTS.json": "27dcecde9556a514b83ea8863d5eef75f47fe11cefbe7b59f0f35f27d6e73fb4",
+    "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+    "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+    "original_runtime/SOURCE_MANIFEST.json": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c",
+    "original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "reference_metadata/C1_extraction_receipt.json": "0ea476359fe64719b97f7e678b1e99f3c9651c67126353f2498d9bb022973bb5",
+    "reference_metadata/C1_source_freeze.json": "e40afe25fab63815349a9bdd3ef8683c3abf0263c6e7af27b3cddea89a188a06",
+    "reference_metadata/C1_summary.json": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891",
+    "reference_metadata/C2_extraction_receipt.json": "7345b31fbad5dcea5ddf3a9037ababf3a6f6a619566d0bedf91e1cf74d3d4cbb",
+    "reference_metadata/C2_source_freeze.json": "46f2592e2b5ea82628d57d1b919f1169ebafbd84bae470d57108cf8d87f1d25f",
+    "reference_metadata/C2_summary.json": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152",
+    "run_cartesian_rate.py": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e"
+  },
+  "control": {
+    "kind": "fixed_archived_sobolev_control",
+    "case": "C1",
+    "archive": "ARCHIVED_MACHINE_PATH",
+    "archive_sha256": "d142336f1346c73fc57561969ad71c6702bf0cb1771cc9a46b9c29146532bc1e",
+    "archive_bytes": 1709484830,
+    "archive_mtime_ns": 1791626198308368453,
+    "archive_inode": 1926293280821,
+    "members": {
+      "u1.npy": {
+        "crc32": 1418241576,
+        "bytes": 8128,
+        "compressed_bytes": 7539,
+        "payload_sha256": "6655c04a2888d06d5ee8e4f33d2ec55b4d0f968691df518283098a07eecb406b",
+        "original_dtype": "float64",
+        "cast_to_original_State_float64": true
+      },
+      "u2.npy": {
+        "crc32": 1549167007,
+        "bytes": 8128,
+        "compressed_bytes": 7630,
+        "payload_sha256": "4c85e631ff52e6e50894dacad35c85606da5d2e37f72f6756fa54e2e5749f790",
+        "original_dtype": "float64",
+        "cast_to_original_State_float64": true
+      }
+    },
+    "old_provenance": {
+      "job_id": "1836358",
+      "archive_path": "ARCHIVED_MACHINE_PATH",
+      "old_archive_bytes": 1709484830,
+      "local_control_status": "NOT_PREVIOUSLY_RETRIEVED",
+      "provenance": {
+        "summary.json": {
+          "file": "reference_metadata/C1_summary.json",
+          "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/summary.json",
+          "sha256": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891"
+        },
+        "extraction_receipt.json": {
+          "file": "reference_metadata/C1_extraction_receipt.json",
+          "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/saved_curve_arrays/extraction_receipt.json",
+          "sha256": "0ea476359fe64719b97f7e678b1e99f3c9651c67126353f2498d9bb022973bb5"
+        },
+        "source_freeze.json": {
+          "file": "reference_metadata/C1_source_freeze.json",
+          "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/c1_source_freeze.json",
+          "sha256": "e40afe25fab63815349a9bdd3ef8683c3abf0263c6e7af27b3cddea89a188a06"
+        }
+      },
+      "selected_control_budget": "TO_BE_MEASURED_FROM_EXTRACTED_CONTROL",
+      "old_rates_not_new_certified_targets": true
+    },
+    "extraction_and_hash_seconds": 6.346293171023717,
+    "theta_or_adjoint_members_read": false,
+    "old_optimizer_rerun": false,
+    "array_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb",
+    "bound_control_file_sha256": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+    "l2": 1.43319391736065,
+    "max_abs": 1.7904667886504309,
+    "interface_radius": 10.0,
+    "same_control_budget_as_sobolev_claimed": false
+  },
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1"
+  },
+  "full_fit": {
+    "samples": 1001,
+    "window": [
+      0,
+      1.0
+    ],
+    "slope": -2.5509242068209597,
+    "intercept": -1.330079885194659,
+    "r_squared": 0.9526415417853642,
+    "discarded_samples": 0
+  },
+  "final_forward_seconds": 150.76926448947052,
+  "norm_and_output_seconds": 14.936463091056794,
+  "mass_max_absolute_drift": 3.205968823749572e-17,
+  "energy_max_relative_drift": 3.3135455830415825e-10,
+  "theta_snapshots": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "theta_snapshot_definition": "Original Eulerian finite-volume theta; not the separate backward-characteristic display scalar",
+  "full_theta_requested": false,
+  "completed_macrosteps": 1000,
+  "verified_norm_samples": 1001,
+  "full_theta_verified_frame_count": null,
+  "diagnostic_counts": {
+    "projection": 1000,
+    "transport": 4811,
+    "norm": 1001
+  },
+  "diagnostic_failure_counts": {
+    "projection": 0,
+    "transport": 0,
+    "norm": 0
+  },
+  "maximum_relative_true_residual": {
+    "projection": 1.1132675053992116e-13,
+    "transport": 9.988716109576362e-13,
+    "norm": 2.2145255249807957e-11
+  },
+  "total_wall_seconds": 172.72833296499448,
+  "outputs": {
+    "bound_control.npz": {
+      "sha256": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+      "bytes": 16268
+    },
+    "curve.npz": {
+      "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33",
+      "bytes": 49536
+    },
+    "frame_00000.npz": {
+      "sha256": "962cd6544202c5db47db0fea757e71d9138a80c2939cf15b2704305b25f0ece7",
+      "bytes": 4001506
+    },
+    "frame_00200.npz": {
+      "sha256": "ea985d2cab528e886ca060ea6a921e32ac685df62b18b9dd6021eefe2ec6800a",
+      "bytes": 4001506
+    },
+    "frame_00400.npz": {
+      "sha256": "e1d02152e86f0bcc4b38e6ea11c0012ecd12adc6fc6c30b4240d22634025e02e",
+      "bytes": 4001506
+    },
+    "frame_00600.npz": {
+      "sha256": "65af8d89e90dd427c26d5886763110f702495ed13b2c5fd80e46fcd1c12f94da",
+      "bytes": 4001506
+    },
+    "frame_00800.npz": {
+      "sha256": "2a96c53d4f84bf51796d191d5a9b5e6ecb6cfa36ac6b63e60be7bc5c924abb2b",
+      "bytes": 4001506
+    },
+    "frame_01000.npz": {
+      "sha256": "26af7c672884ccac369eb047e1f1d36497b446836f0f89f7e797971a9f4e0db0",
+      "bytes": 4001506
+    },
+    "norm_diagnostics.jsonl": {
+      "sha256": "d59189ed8bf62c2296ad768085a1a250e54238259549dafe6326b6b683bcde90",
+      "bytes": 787741
+    },
+    "progress.json": {
+      "sha256": "76ed09036453d4ecdd499619d7dc31876c75c0fb763f801b81d2a5315731c286",
+      "bytes": 186
+    },
+    "projection_diagnostics.jsonl": {
+      "sha256": "7456e2108f9289c29b01afd24a16b64e08022a7ebe05f005993c3aa42d821615",
+      "bytes": 857092
+    },
+    "transport_diagnostics.jsonl": {
+      "sha256": "49cfb3be7a05e5275479f82694e9f716af60c9643acea1f9ae3d1d9dd1e03ccc",
+      "bytes": 1977501
+    }
+  }
+}

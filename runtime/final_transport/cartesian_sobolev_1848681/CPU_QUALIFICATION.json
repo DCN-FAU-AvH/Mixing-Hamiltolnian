@@ -1,0 +1,169 @@
+{
+  "status": "PASS",
+  "scope": "Small CPU algebra/adapter tests only; no grid500 production solve, GPU submission, optimization or spatial-convergence proof.",
+  "max_cpu_grid": 32,
+  "checks": [
+    {
+      "check": "inverse whitelist recovers original advance",
+      "pass": true
+    },
+    {
+      "check": "independent sparse norm 2 constant",
+      "pass": true,
+      "sparse_relative_residual": 0.0
+    },
+    {
+      "check": "independent sparse norm 2 random",
+      "pass": true,
+      "sparse_relative_residual": 1.7432138892066393e-16
+    },
+    {
+      "check": "independent sparse norm 2 analytic_tanh",
+      "pass": true,
+      "sparse_relative_residual": 2.9373740229761033e-16
+    },
+    {
+      "check": "independent sparse norm 8 constant",
+      "pass": true,
+      "sparse_relative_residual": 0.0
+    },
+    {
+      "check": "independent sparse norm 8 random",
+      "pass": true,
+      "sparse_relative_residual": 6.740342084991391e-16
+    },
+    {
+      "check": "independent sparse norm 8 analytic_tanh",
+      "pass": true,
+      "sparse_relative_residual": 1.9679111677564337e-15
+    },
+    {
+      "check": "independent sparse norm 16 constant",
+      "pass": true,
+      "sparse_relative_residual": 0.0
+    },
+    {
+      "check": "independent sparse norm 16 random",
+      "pass": true,
+      "sparse_relative_residual": 1.9639583637837027e-15
+    },
+    {
+      "check": "independent sparse norm 16 analytic_tanh",
+      "pass": true,
+      "sparse_relative_residual": 1.438907551140444e-14
+    },
+    {
+      "check": "independent sparse norm 32 constant",
+      "pass": true,
+      "sparse_relative_residual": 0.0
+    },
+    {
+      "check": "independent sparse norm 32 random",
+      "pass": true,
+      "sparse_relative_residual": 3.1892314549748244e-15
+    },
+    {
+      "check": "independent sparse norm 32 analytic_tanh",
+      "pass": true,
+      "sparse_relative_residual": 4.396062126932739e-14
+    },
+    {
+      "check": "two-mode factor1 bitwise paired original checked loop",
+      "pass": true
+    },
+    {
+      "check": "solver counts complete",
+      "pass": true
+    },
+    {
+      "check": "dense independent CN modes2 factor1",
+      "pass": true,
+      "max_absolute_difference": 2.0254908861261356e-12
+    },
+    {
+      "check": "dense independent CN modes2 factor2",
+      "pass": true,
+      "max_absolute_difference": 5.924150059399835e-12
+    },
+    {
+      "check": "same projected macro velocity modes2",
+      "pass": true
+    },
+    {
+      "check": "each original substep split exactly modes2",
+      "pass": true
+    },
+    {
+      "check": "true StateN4 instantiated factor1",
+      "pass": true
+    },
+    {
+      "check": "dense independent CN modes4 factor1",
+      "pass": true,
+      "max_absolute_difference": 1.6611156894441592e-12
+    },
+    {
+      "check": "true StateN4 instantiated factor2",
+      "pass": true
+    },
+    {
+      "check": "dense independent CN modes4 factor2",
+      "pass": true,
+      "max_absolute_difference": 5.154099369519827e-12
+    },
+    {
+      "check": "same projected macro velocity modes4",
+      "pass": true
+    },
+    {
+      "check": "each original substep split exactly modes4",
+      "pass": true
+    },
+    {
+      "check": "forbidden repeat-control path detected",
+      "pass": true
+    },
+    {
+      "check": "all1000 original nodal index pairs including terminal clipping",
+      "pass": true
+    },
+    {
+      "check": "reject incomplete nonfinite or zero norm 27",
+      "pass": true
+    },
+    {
+      "check": "reject incomplete nonfinite or zero norm 28",
+      "pass": true
+    },
+    {
+      "check": "reject incomplete nonfinite or zero norm 29",
+      "pass": true
+    },
+    {
+      "check": "baseline mismatch fails predeclared bounds",
+      "pass": true
+    },
+    {
+      "check": "raw CN NaN is retained and rejected",
+      "pass": true
+    }
+  ],
+  "failed_checks": [],
+  "source_hashes": {
+    "check_refinement.py": "fa46b1774b954c392f95b3c55cb815cce8e7c04a371ea4a1b4cb306c8701d17c",
+    "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca",
+    "run_refinement.py": "ff07ea7d2b806d3bc5f2fb8f293380ed9efa550248587a821328ec702dbd2a11",
+    "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+    "test_cartesian_evaluation.py": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+    "original_run_cartesian_rate.py": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e",
+    "refinement_common.py": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27",
+    "test_refinement.py": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977",
+    "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+    "n4_scalar.py": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a",
+    "original_runtime/scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "original_runtime/shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "original_runtime/shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "original_runtime/shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "case": "C1",
+  "stage": "ARCHIVED_MACHINE_PATH",
+  "candidate": "ARCHIVED_MACHINE_PATH",
+  "entrypoint": "run_optimized_interface.py",
+  "args": [
+    "--case",
+    "C1",
+    "--out",
+    "results/c1_interface_revised"
+  ],
+  "result_relative": "results/c1_interface_revised",
+  "runtime_sources": {
+    "cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+    "fused_marker.py": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+    "graph_cached_marker.py": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+    "graph_marker.py": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+    "model_core.py": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+    "optimized_loop.py": "049185e2d099d1bebe2a99e0063b4a2a0122dda6c8ab56965d47664666a35a67",
+    "polar_backend.py": "49e1d4e2169a85a81bd4868222d2266710cc07eaef3111ae1a5843a8ba3a33b9",
+    "reporting.py": "b2723afb5a5860b5ca48eb8ccc71caa767ab5482566e3bc72e4b74f130e68e64",
+    "run_optimized_interface.py": "d9a842c950a951a93931aa713d5579128f151a8bd5b4e55200e00957379b5b59",
+    "scalar_report.py": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+    "shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+    "shared_cartesian/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "shared_cartesian/mix_norm.py": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+    "shared_cartesian/tools.py": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+    "shared_polar/FVM_solver_polar.py": "0f17fa64c2cf0e0464998cfdb9b6bada8165259aae914d90ad855aa9c4226ba3",
+    "shared_polar/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "shared_polar/shared_operators_polar.py": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+    "shared_polar/shared_polar_fields.py": "6a7f718404c5418a9ed30c8863708774907a07fc18cf7a689edeb64ebcdb2d10",
+    "shared_polar/shared_raw_solvers.py": "288ecd5656a412782c7bd755c24d8635096155f2aced42488d5817d0ff919629",
+    "triton_pointwise.py": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+    "utils/ODE_solver.py": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+    "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "utils/tools.py": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+    "utils/tools_polar.py": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+    "utils/validated_midpoint.py": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+    "shared_control_cost.json": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+  },
+  "independent_review": "ARCHIVED_MACHINE_PATH",
+  "independent_review_sha256": "3dc1cc287832c266bac9e75db9d0dcc88ddaa1380236a888d7fd631b46e71823",
+  "shared_control_cost_receipt": "ARCHIVED_MACHINE_PATH",
+  "shared_control_cost_receipt_sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+  "common_lambda": 4e-05,
+  "shared_Q": [
+    [
+      1e-05,
+      0.0
+    ],
+    [
+      0.0,
+      1e-05
+    ]
+  ],
+  "implementation_classification": "REVISED_OPTIMIZED_INTERFACE",
+  "scientific_executions": 0,
+  "hard_limit_seconds": 86400,
+  "created_at_utc": "2026-10-10T15:19:10.106151+00:00"
+}

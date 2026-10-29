@@ -1,0 +1,140 @@
+{
+  "status": "PASS_SOURCE_AND_STATIC_ONLY",
+  "checks": [
+    {
+      "name": "parent source pin",
+      "passed": true
+    },
+    {
+      "name": "candidate source pin",
+      "passed": true
+    },
+    {
+      "name": "fresh next state reset inside each CN attempt",
+      "passed": true
+    },
+    {
+      "name": "postsolve observer failure preserves actual equation",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged advance",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged observe_original",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged full_fit",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged load_runtime",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged load_control",
+      "passed": true
+    },
+    {
+      "name": "original core unchanged measure_cuda",
+      "passed": true
+    },
+    {
+      "name": "Python syntax compiles",
+      "passed": true
+    },
+    {
+      "name": "frozen input/curve interface_D1",
+      "passed": true
+    },
+    {
+      "name": "frozen input/curve interface_D2",
+      "passed": true
+    },
+    {
+      "name": "frozen input/curve sobolev_D1",
+      "passed": true
+    },
+    {
+      "name": "frozen input/curve sobolev_D2",
+      "passed": true
+    },
+    {
+      "name": "independent observer accepts literal positive data",
+      "passed": true
+    },
+    {
+      "name": "independent observer rejects corrupted matrix",
+      "passed": true
+    }
+  ],
+  "good_flux_report": {
+    "passed": true,
+    "bases": [
+      {
+        "basis": 1,
+        "vertex_quad_max_difference": 7.632783294297951e-17,
+        "matrix_roundoff_units": 0.753849838329823,
+        "A_one_max": 0.0,
+        "mass_column_max": 0.0,
+        "weighted_skew_max": 0.0,
+        "A_one_roundoff_units": 0.0,
+        "radial_flux_identity_error": 0.0,
+        "angular_flux_identity_error": 0.0,
+        "integrated_divergence": 0.0,
+        "passed": true
+      },
+      {
+        "basis": 2,
+        "vertex_quad_max_difference": 8.326672684688674e-17,
+        "matrix_roundoff_units": 0.5,
+        "A_one_max": 1.5785983631388945e-16,
+        "mass_column_max": 2.168404344971009e-18,
+        "weighted_skew_max": 1.734723475976807e-18,
+        "A_one_roundoff_units": 0.5192874141911974,
+        "radial_flux_identity_error": 0.0,
+        "angular_flux_identity_error": 0.0,
+        "integrated_divergence": 1.5178830414797062e-18,
+        "passed": true
+      }
+    ],
+    "scope": "Shared vertex/face identities, independent smooth potential quadrature, conservative-incidence matrix and algebra; no transport"
+  },
+  "negative_flux_report": {
+    "passed": false,
+    "bases": [
+      {
+        "basis": 1,
+        "vertex_quad_max_difference": 7.632783294297951e-17,
+        "matrix_roundoff_units": 0.753849838329823,
+        "A_one_max": 0.0,
+        "mass_column_max": 0.0,
+        "weighted_skew_max": 0.0,
+        "A_one_roundoff_units": 0.0,
+        "radial_flux_identity_error": 0.0,
+        "angular_flux_identity_error": 0.0,
+        "integrated_divergence": 0.0,
+        "passed": true
+      },
+      {
+        "basis": 2,
+        "vertex_quad_max_difference": 8.326672684688674e-17,
+        "matrix_roundoff_units": 450359962737049.6,
+        "A_one_max": 0.10000000000000002,
+        "mass_column_max": 0.0002831964531481183,
+        "weighted_skew_max": 0.00028319645314811836,
+        "A_one_roundoff_units": 450359962737049.7,
+        "radial_flux_identity_error": 0.0,
+        "angular_flux_identity_error": 0.0,
+        "integrated_divergence": 1.5178830414797062e-18,
+        "passed": false
+      }
+    ],
+    "scope": "Shared vertex/face identities, independent smooth potential quadrature, conservative-incidence matrix and algebra; no transport"
+  },
+  "scientific_solves": 0,
+  "candidate_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+  "driver_sha256": "b53cb83829d1a55bdd750de029dc08d6970c1d1abbc93c385f47c604251903de"
+}

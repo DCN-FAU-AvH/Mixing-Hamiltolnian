@@ -1,0 +1,1038 @@
+{
+  "status": "FAIL_STATIC_CHECK",
+  "elapsed_seconds": 1.3478364998009056,
+  "python": "3.14.5 (main, May 10 2026, 10:21:34) [Clang 21.0.0 (clang-2100.0.123.102)]",
+  "numpy": "2.4.6",
+  "no_evolution_or_solve": true,
+  "arithmetic_gate": "64 machine-epsilon row/column/weighted-entry scales; unchanged solver tolerances",
+  "checks": [
+    {
+      "name": "frozen source copy original/tools_polar.py",
+      "passed": true
+    },
+    {
+      "name": "frozen source copy original/operators_polar.py",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 8/13 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 8/13 basis 1",
+      "passed": true
+    },
+    {
+      "name": "quadrature vertex stability 8 basis1",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/1/radial/4/2",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/1/radial/7/3",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/1/angular/4/0",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/1/angular/2/1",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 8/13 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 8/13 basis 2",
+      "passed": true
+    },
+    {
+      "name": "quadrature vertex stability 8 basis2",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/2/radial/4/2",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/2/radial/7/3",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/2/angular/4/0",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 8/2/angular/2/1",
+      "passed": true
+    },
+    {
+      "name": "analytic solid rotation sign/index 8/13",
+      "passed": true,
+      "absolute_error": 5.10702591327572e-15
+    },
+    {
+      "name": "compatible algebra grid 17/32 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 17/32 basis 1",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 17/32 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 17/32 basis 2",
+      "passed": true
+    },
+    {
+      "name": "analytic solid rotation sign/index 17/32",
+      "passed": true,
+      "absolute_error": 9.992007221626409e-14
+    },
+    {
+      "name": "compatible algebra grid 32/64 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 32/64 basis 1",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 32/64 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 32/64 basis 2",
+      "passed": true
+    },
+    {
+      "name": "analytic solid rotation sign/index 32/64",
+      "passed": true,
+      "absolute_error": 9.281464485866309e-14
+    },
+    {
+      "name": "compatible algebra grid 125/125 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 125/125 basis 1",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 125/125 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 125/125 basis 2",
+      "passed": true
+    },
+    {
+      "name": "analytic solid rotation sign/index 125/125",
+      "passed": false,
+      "absolute_error": 1.5694112676101213e-12
+    },
+    {
+      "name": "compatible algebra grid 250/250 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 250/250 basis 1",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 250/250 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 250/250 basis 2",
+      "passed": true
+    },
+    {
+      "name": "analytic solid rotation sign/index 250/250",
+      "passed": false,
+      "absolute_error": 8.522960115442402e-12
+    },
+    {
+      "name": "compatible algebra grid 500/500 basis 1",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 500/500 basis 1",
+      "passed": true
+    },
+    {
+      "name": "quadrature vertex stability 500 basis1",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/1/radial/250/100",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/1/radial/499/125",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/1/angular/250/0",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/1/angular/166/71",
+      "passed": true
+    },
+    {
+      "name": "compatible algebra grid 500/500 basis 2",
+      "passed": true
+    },
+    {
+      "name": "exact boundary flux grid 500/500 basis 2",
+      "passed": true
+    },
+    {
+      "name": "quadrature vertex stability 500 basis2",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/2/radial/250/100",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/2/radial/499/125",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/2/angular/250/0",
+      "passed": true
+    },
+    {
+      "name": "independent face integral 500/2/angular/166/71",
+      "passed": true
+    },
+    {
+      "name": "current original basis2 defect reproduced",
+      "passed": true,
+      "observed": 0.026366208362802013
+    },
+    {
+      "name": "analytic solid rotation sign/index 500/500",
+      "passed": false,
+      "absolute_error": 3.6275427106602365e-11
+    },
+    {
+      "name": "static consistency refinement basis1 250",
+      "passed": true,
+      "observed_order": 1.9998519724787196
+    },
+    {
+      "name": "static consistency refinement basis1 500",
+      "passed": true,
+      "observed_order": 1.999962993247975
+    },
+    {
+      "name": "static consistency refinement basis2 250",
+      "passed": true,
+      "observed_order": 1.9955844534006333
+    },
+    {
+      "name": "static consistency refinement basis2 500",
+      "passed": true,
+      "observed_order": 1.9988644007415255
+    }
+  ],
+  "operators": [
+    {
+      "max_abs_A_one": 4.440892098500626e-16,
+      "max_abs_AT_W_one": 3.469446951953614e-18,
+      "max_abs_WA_plus_ATW": 1.232595164407831e-32,
+      "A_one_roundoff_units": 0.4611628319309842,
+      "AT_W_one_roundoff_units": 0.015625,
+      "skew_roundoff_units": 5.551115123125783e-17,
+      "random_mass_derivative": 0.0,
+      "random_energy_derivative": 0.0,
+      "random_skew_pairing": 0.0,
+      "entries": 390,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 8,
+        "angular_cells": 13,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "quadrature32_64_vertex_difference": 0.0,
+      "quadrature32_64_face_velocity_difference": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 1.5785983631388945e-16,
+      "max_abs_AT_W_one": 2.168404344971009e-18,
+      "max_abs_WA_plus_ATW": 1.734723475976807e-18,
+      "A_one_roundoff_units": 0.5192874141911974,
+      "AT_W_one_roundoff_units": 0.009765625,
+      "skew_roundoff_units": 0.0078125,
+      "random_mass_derivative": 5.204170427930421e-18,
+      "random_energy_derivative": 1.734723475976807e-18,
+      "random_skew_pairing": 3.469446951953614e-18,
+      "entries": 390,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 8,
+        "angular_cells": 13,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 1.5178830414797062e-18,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "quadrature32_64_vertex_difference": 2.0816681711721685e-17,
+      "quadrature32_64_face_velocity_difference": 4.0245584642661925e-16,
+      "original_max_abs_A_one": 0.7752855580096985
+    },
+    {
+      "max_abs_A_one": 8.881784197001252e-16,
+      "max_abs_AT_W_one": 1.734723475976807e-18,
+      "max_abs_WA_plus_ATW": 6.162975822039155e-33,
+      "A_one_roundoff_units": 0.40866129110142446,
+      "AT_W_one_roundoff_units": 0.0078125,
+      "skew_roundoff_units": 2.7755575615628914e-17,
+      "random_mass_derivative": 1.3877787807814457e-17,
+      "random_energy_derivative": 5.551115123125783e-17,
+      "random_skew_pairing": 1.249000902703301e-16,
+      "entries": 2112,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        17,
+        32
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 17,
+        "angular_cells": 32,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 8.881784197001252e-16,
+      "max_abs_AT_W_one": 1.6263032587282567e-18,
+      "max_abs_WA_plus_ATW": 4.336808689942018e-19,
+      "A_one_roundoff_units": 0.8466226187738146,
+      "AT_W_one_roundoff_units": 0.00732421875,
+      "skew_roundoff_units": 0.001953125,
+      "random_mass_derivative": 4.9873299934333204e-18,
+      "random_energy_derivative": 1.734723475976807e-18,
+      "random_skew_pairing": 1.3877787807814457e-17,
+      "entries": 2112,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        17,
+        32
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 17,
+        "angular_cells": 32,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 8.673617379884035e-19,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.3823827075124314
+    },
+    {
+      "max_abs_A_one": 1.7763568394002505e-15,
+      "max_abs_AT_W_one": 1.734723475976807e-18,
+      "max_abs_WA_plus_ATW": 1.232595164407831e-32,
+      "A_one_roundoff_units": 0.41199413444724203,
+      "AT_W_one_roundoff_units": 0.0078125,
+      "skew_roundoff_units": 5.551115123125783e-17,
+      "random_mass_derivative": 2.7755575615628914e-17,
+      "random_energy_derivative": 2.7755575615628914e-17,
+      "random_skew_pairing": 1.1102230246251565e-16,
+      "entries": 8064,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        32,
+        64
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 32,
+        "angular_cells": 64,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 1.7763568394002505e-15,
+      "max_abs_AT_W_one": 8.673617379884035e-19,
+      "max_abs_WA_plus_ATW": 4.336808689942018e-19,
+      "A_one_roundoff_units": 0.9353341782197155,
+      "AT_W_one_roundoff_units": 0.00390625,
+      "skew_roundoff_units": 0.001953125,
+      "random_mass_derivative": 3.469446951953614e-18,
+      "random_energy_derivative": 2.6020852139652106e-18,
+      "random_skew_pairing": 1.3877787807814457e-17,
+      "entries": 8064,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        32,
+        64
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 32,
+        "angular_cells": 64,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 3.2526065174565133e-19,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.20280391946846565
+    },
+    {
+      "max_abs_A_one": 7.105427357601002e-15,
+      "max_abs_AT_W_one": 4.336808689942018e-19,
+      "max_abs_WA_plus_ATW": 1.232595164407831e-32,
+      "A_one_roundoff_units": 0.6563018720922932,
+      "AT_W_one_roundoff_units": 0.001953125,
+      "skew_roundoff_units": 5.551115123125783e-17,
+      "random_mass_derivative": 4.163336342344337e-17,
+      "random_energy_derivative": 5.551115123125783e-17,
+      "random_skew_pairing": 2.7755575615628914e-17,
+      "entries": 62250,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        125,
+        125
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 125,
+        "angular_cells": 125,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 4.884981308350689e-15,
+      "max_abs_AT_W_one": 4.472333961502706e-19,
+      "max_abs_WA_plus_ATW": 3.2526065174565133e-19,
+      "A_one_roundoff_units": 1.0697207464491751,
+      "AT_W_one_roundoff_units": 0.00201416015625,
+      "skew_roundoff_units": 0.00146484375,
+      "random_mass_derivative": 6.071532165918825e-18,
+      "random_energy_derivative": 2.0816681711721685e-17,
+      "random_skew_pairing": 3.469446951953614e-18,
+      "entries": 62250,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        125,
+        125
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 125,
+        "angular_cells": 125,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 1.0842021724855044e-19,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.10517029299107428
+    },
+    {
+      "max_abs_A_one": 7.105427357601002e-15,
+      "max_abs_AT_W_one": 2.168404344971009e-19,
+      "max_abs_WA_plus_ATW": 1.232595164407831e-32,
+      "A_one_roundoff_units": 0.424325160804158,
+      "AT_W_one_roundoff_units": 0.0009765625,
+      "skew_roundoff_units": 5.551115123125783e-17,
+      "random_mass_derivative": 5.551115123125783e-17,
+      "random_energy_derivative": 1.249000902703301e-16,
+      "random_skew_pairing": 0.0,
+      "entries": 249500,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        250,
+        250
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 250,
+        "angular_cells": 250,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 1.1546319456101628e-14,
+      "max_abs_AT_W_one": 3.2526065174565133e-19,
+      "max_abs_WA_plus_ATW": 1.6263032587282567e-19,
+      "A_one_roundoff_units": 1.1073747009739467,
+      "AT_W_one_roundoff_units": 0.00146484375,
+      "skew_roundoff_units": 0.000732421875,
+      "random_mass_derivative": 6.938893903907228e-18,
+      "random_energy_derivative": 1.0408340855860843e-17,
+      "random_skew_pairing": 3.469446951953614e-17,
+      "entries": 249500,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        250,
+        250
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 250,
+        "angular_cells": 250,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 1.3552527156068805e-20,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "original_max_abs_A_one": 0.052693639119235414
+    },
+    {
+      "max_abs_A_one": 1.4210854715202004e-14,
+      "max_abs_AT_W_one": 1.6263032587282567e-19,
+      "max_abs_WA_plus_ATW": 1.8488927466117464e-32,
+      "A_one_roundoff_units": 0.4256197822982601,
+      "AT_W_one_roundoff_units": 0.000732421875,
+      "skew_roundoff_units": 8.326672684688674e-17,
+      "random_mass_derivative": 1.1102230246251565e-16,
+      "random_energy_derivative": 1.1102230246251565e-16,
+      "random_skew_pairing": 1.6653345369377348e-16,
+      "entries": 999000,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 7.211092833969701e-17,
+        "radial_cells": 500,
+        "angular_cells": 500,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 0.0,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "quadrature32_64_vertex_difference": 0.0,
+      "quadrature32_64_face_velocity_difference": 0.0,
+      "original_max_abs_A_one": 0.0
+    },
+    {
+      "max_abs_A_one": 2.6367796834847468e-14,
+      "max_abs_AT_W_one": 1.1519648082658485e-19,
+      "max_abs_WA_plus_ATW": 8.131516293641283e-20,
+      "A_one_roundoff_units": 1.1958139451508554,
+      "AT_W_one_roundoff_units": 0.000518798828125,
+      "skew_roundoff_units": 0.0003662109375,
+      "random_mass_derivative": 3.122502256758253e-17,
+      "random_energy_derivative": 1.5612511283791264e-17,
+      "random_skew_pairing": 4.163336342344337e-17,
+      "entries": 999000,
+      "arithmetic_gate_passed": true,
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "trace": {
+        "origin_trace_spread_before_assignment": 0.0,
+        "outer_trace_max_before_assignment": 0.0,
+        "radial_cells": 500,
+        "angular_cells": 500,
+        "quadrature_order": 32,
+        "continuum_basis": "smooth zero-trace Doswell streamfunction"
+      },
+      "max_integrated_flux_divergence": 1.6940658945086007e-21,
+      "origin_radial_flux": 0.0,
+      "outer_radial_flux": 0.0,
+      "quadrature32_64_vertex_difference": 3.8163916471489756e-17,
+      "quadrature32_64_face_velocity_difference": 2.42861286636753e-14,
+      "original_max_abs_A_one": 0.026366208362802013
+    }
+  ],
+  "independent_face_integrals": [
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "kind": "radial",
+      "index": [
+        4,
+        2
+      ],
+      "integrated_flux": 0.0,
+      "direct_velocity_integral": -5.722970038639399e-20,
+      "absolute_difference": 5.722970038639399e-20
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "kind": "radial",
+      "index": [
+        7,
+        3
+      ],
+      "integrated_flux": 7.632783294297951e-17,
+      "direct_velocity_integral": -2.775884606381862e-19,
+      "absolute_difference": 7.66054214036177e-17
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "kind": "angular",
+      "index": [
+        4,
+        0
+      ],
+      "integrated_flux": 0.04111189740228288,
+      "direct_velocity_integral": 0.04111189740228289,
+      "absolute_difference": 6.938893903907228e-18
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "kind": "angular",
+      "index": [
+        2,
+        1
+      ],
+      "integrated_flux": 0.024531919959628168,
+      "direct_velocity_integral": 0.024531919959628196,
+      "absolute_difference": 2.7755575615628914e-17
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "kind": "radial",
+      "index": [
+        4,
+        2
+      ],
+      "integrated_flux": 0.010161800302391801,
+      "direct_velocity_integral": 0.010161800302391751,
+      "absolute_difference": 5.0306980803327406e-17
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "kind": "radial",
+      "index": [
+        7,
+        3
+      ],
+      "integrated_flux": -0.0006468406860742394,
+      "direct_velocity_integral": -0.0006468406860742224,
+      "absolute_difference": 1.702197410802242e-17
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "kind": "angular",
+      "index": [
+        4,
+        0
+      ],
+      "integrated_flux": -0.001745310302937647,
+      "direct_velocity_integral": -0.001745310302937665,
+      "absolute_difference": 1.7997756063259374e-17
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "kind": "angular",
+      "index": [
+        2,
+        1
+      ],
+      "integrated_flux": -0.0005334677561941709,
+      "direct_velocity_integral": -0.0005334677561941694,
+      "absolute_difference": 1.5178830414797062e-18
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "kind": "radial",
+      "index": [
+        250,
+        100
+      ],
+      "integrated_flux": 0.0,
+      "direct_velocity_integral": -5.904779870928168e-21,
+      "absolute_difference": 5.904779870928168e-21
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "kind": "radial",
+      "index": [
+        499,
+        125
+      ],
+      "integrated_flux": 0.0,
+      "direct_velocity_integral": -4.620200991847341e-22,
+      "absolute_difference": 4.620200991847341e-22
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "kind": "angular",
+      "index": [
+        250,
+        0
+      ],
+      "integrated_flux": 0.0005991469681612405,
+      "direct_velocity_integral": 0.0005991469681612273,
+      "absolute_difference": 1.3118846287074604e-17
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "kind": "angular",
+      "index": [
+        166,
+        71
+      ],
+      "integrated_flux": 0.00041695875648595226,
+      "direct_velocity_integral": 0.0004169587564859433,
+      "absolute_difference": 8.944667923005412e-18
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "kind": "radial",
+      "index": [
+        250,
+        100
+      ],
+      "integrated_flux": 0.00036186632190288084,
+      "direct_velocity_integral": 0.00036186632190288046,
+      "absolute_difference": 3.7947076036992655e-19
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "kind": "radial",
+      "index": [
+        499,
+        125
+      ],
+      "integrated_flux": -2.3293912771545156e-11,
+      "direct_velocity_integral": -2.3293912771547673e-11,
+      "absolute_difference": 2.517084754604721e-24
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "kind": "angular",
+      "index": [
+        250,
+        0
+      ],
+      "integrated_flux": -9.663470833723084e-05,
+      "direct_velocity_integral": -9.663470833723568e-05,
+      "absolute_difference": 4.8382521947165635e-18
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "kind": "angular",
+      "index": [
+        166,
+        71
+      ],
+      "integrated_flux": -2.8855467746015266e-07,
+      "direct_velocity_integral": -2.885546774601381e-07,
+      "absolute_difference": 1.4558378780933287e-20
+    }
+  ],
+  "coordinate_consistency": [
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 0.026015640281577934,
+      "coordinate_field_Linf_error": 0.0361745332355734
+    },
+    {
+      "grid": [
+        8,
+        13
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 0.020900112840926195,
+      "coordinate_field_Linf_error": 0.05390629911029915
+    },
+    {
+      "grid": [
+        17,
+        32
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 0.004382494044512363,
+      "coordinate_field_Linf_error": 0.0061387896309136325
+    },
+    {
+      "grid": [
+        17,
+        32
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 0.0044927420513535985,
+      "coordinate_field_Linf_error": 0.00970382738483365
+    },
+    {
+      "grid": [
+        32,
+        64
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 0.0011024898942960256,
+      "coordinate_field_Linf_error": 0.001557167882727195
+    },
+    {
+      "grid": [
+        32,
+        64
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 0.001193349860644426,
+      "coordinate_field_Linf_error": 0.002929361542578196
+    },
+    {
+      "grid": [
+        125,
+        125
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 0.0002808147275460131,
+      "coordinate_field_Linf_error": 0.00040036764653883505
+    },
+    {
+      "grid": [
+        125,
+        125
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 0.0002852763860367523,
+      "coordinate_field_Linf_error": 0.0007445134014139737
+    },
+    {
+      "grid": [
+        250,
+        250
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 7.021088549494228e-05,
+      "coordinate_field_Linf_error": 0.00010017899602343672
+    },
+    {
+      "grid": [
+        250,
+        250
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 7.153771180343147e-05,
+      "coordinate_field_Linf_error": 0.00018649239392987127
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 1,
+      "coordinate_field_weighted_L2_error": 1.755317162657487e-05,
+      "coordinate_field_Linf_error": 2.505448454803716e-05
+    },
+    {
+      "grid": [
+        500,
+        500
+      ],
+      "basis": 2,
+      "coordinate_field_weighted_L2_error": 1.789851099532796e-05,
+      "coordinate_field_Linf_error": 4.6603449350340886e-05
+    }
+  ],
+  "observed_static_orders": [
+    {
+      "basis": 1,
+      "grids": [
+        [
+          125,
+          125
+        ],
+        [
+          250,
+          250
+        ]
+      ],
+      "observed_coordinate_test_order": 1.9998519724787196
+    },
+    {
+      "basis": 1,
+      "grids": [
+        [
+          250,
+          250
+        ],
+        [
+          500,
+          500
+        ]
+      ],
+      "observed_coordinate_test_order": 1.999962993247975
+    },
+    {
+      "basis": 2,
+      "grids": [
+        [
+          125,
+          125
+        ],
+        [
+          250,
+          250
+        ]
+      ],
+      "observed_coordinate_test_order": 1.9955844534006333
+    },
+    {
+      "basis": 2,
+      "grids": [
+        [
+          250,
+          250
+        ],
+        [
+          500,
+          500
+        ]
+      ],
+      "observed_coordinate_test_order": 1.9988644007415255
+    }
+  ],
+  "source_conventions": {
+    "old_scalar_flat_core_radius": 1e-06,
+    "flat_core_vs_smooth_g_difference_at_tau": 3.4643399260403385e-12,
+    "corresponding_velocity_magnitude_difference_at_tau": 3.4643399260403384e-18,
+    "marker_radius_squared_offset": 1e-24,
+    "scope": "Continuum smooth basis retained; no bitwise equivalence claim for tiny source regularizations"
+  },
+  "candidate_sha256": "27c696e7de30cc99c3bb7622540027062529b73ae785ef3b35a0f0c705190b93",
+  "checker_sha256": "173c86e36d4cf6a9253b335333ef050f0d650b8fa9b39271b86faea3ea2b08b7"
+}

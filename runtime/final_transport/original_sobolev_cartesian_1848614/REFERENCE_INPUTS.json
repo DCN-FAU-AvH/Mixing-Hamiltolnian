@@ -1,0 +1,52 @@
+{
+  "C1": {
+    "job_id": "1836358",
+    "archive_path": "ARCHIVED_MACHINE_PATH",
+    "old_archive_bytes": 1709484830,
+    "local_control_status": "NOT_PREVIOUSLY_RETRIEVED",
+    "provenance": {
+      "summary.json": {
+        "file": "reference_metadata/C1_summary.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/summary.json",
+        "sha256": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891"
+      },
+      "extraction_receipt.json": {
+        "file": "reference_metadata/C1_extraction_receipt.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836358/saved_curve_arrays/extraction_receipt.json",
+        "sha256": "0ea476359fe64719b97f7e678b1e99f3c9651c67126353f2498d9bb022973bb5"
+      },
+      "source_freeze.json": {
+        "file": "reference_metadata/C1_source_freeze.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/c1_source_freeze.json",
+        "sha256": "e40afe25fab63815349a9bdd3ef8683c3abf0263c6e7af27b3cddea89a188a06"
+      }
+    },
+    "selected_control_budget": "TO_BE_MEASURED_FROM_EXTRACTED_CONTROL",
+    "old_rates_not_new_certified_targets": true
+  },
+  "C2": {
+    "job_id": "1836359",
+    "archive_path": "ARCHIVED_MACHINE_PATH",
+    "old_archive_bytes": 1625264887,
+    "local_control_status": "NOT_PREVIOUSLY_RETRIEVED",
+    "provenance": {
+      "summary.json": {
+        "file": "reference_metadata/C2_summary.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/summary.json",
+        "sha256": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152"
+      },
+      "extraction_receipt.json": {
+        "file": "reference_metadata/C2_extraction_receipt.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/returns/1836359/saved_curve_arrays/extraction_receipt.json",
+        "sha256": "7345b31fbad5dcea5ddf3a9037ababf3a6f6a619566d0bedf91e1cf74d3d4cbb"
+      },
+      "source_freeze.json": {
+        "file": "reference_metadata/C2_source_freeze.json",
+        "source": "tex/SISC-revision/audit/round3_20261002/matched_control_only_rerun_20261010/c2_source_freeze.json",
+        "sha256": "46f2592e2b5ea82628d57d1b919f1169ebafbd84bae470d57108cf8d87f1d25f"
+      }
+    },
+    "selected_control_budget": "TO_BE_MEASURED_FROM_EXTRACTED_CONTROL",
+    "old_rates_not_new_certified_targets": true
+  }
+}

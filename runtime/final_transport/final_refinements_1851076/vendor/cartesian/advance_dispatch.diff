@@ -1,0 +1,11 @@
+--- frozen_reference.advance
++++ interval_transport.advance
+@@ -4,7 +4,7 @@
+         started=time.perf_counter()
+         orig=self.original
+         dt=float((self.times[n+1]-self.times[n]).item())
+-        vmid=0.5*(self.state._v_center_cell(n)+self.state._v_center_cell(n+1))
++        vmid=self.state._v_center_cell(n)
+         if not bool(torch.isfinite(vmid).all()):
+             raise RuntimeError('Nonfinite velocity before original masking')
+         vmid=orig._nz(vmid.to(torch.float64)); orig._finite(vmid,'v_mid(fwd)')

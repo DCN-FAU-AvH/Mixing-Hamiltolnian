@@ -1,0 +1,46 @@
+[
+  {
+    "case": "C1",
+    "interface_seconds": 144.66080793901347,
+    "sobolev_seconds": 7294.297588231973,
+    "measured_time_ratio": 50.42345395517994,
+    "interface_rate": 2.421572421035558,
+    "sobolev_rate": 2.5509242068209597,
+    "interface_stop": "UPDATE_LIMIT_UNCONVERGED",
+    "interface_projected_residual": 7.086586386035424,
+    "sobolev_stop": "ORIGINAL_OBJECTIVE_CHANGE_STOP"
+  },
+  {
+    "case": "C2",
+    "interface_seconds": 144.7803616799938,
+    "sobolev_seconds": 14202.632825850043,
+    "measured_time_ratio": 98.09778523168731,
+    "interface_rate": 1.8405394653854004,
+    "sobolev_rate": 1.8079762631996301,
+    "interface_stop": "UPDATE_LIMIT_UNCONVERGED",
+    "interface_projected_residual": 10.045960518073008,
+    "sobolev_stop": "ORIGINAL_OBJECTIVE_CHANGE_STOP"
+  },
+  {
+    "case": "D1",
+    "interface_seconds": 945.435736304993,
+    "sobolev_seconds": 23875.324503589887,
+    "measured_time_ratio": 25.253249466643624,
+    "interface_rate": 0.4284097423212055,
+    "sobolev_rate": 0.4278066575377597,
+    "interface_stop": "UPDATE_LIMIT_UNCONVERGED",
+    "interface_projected_residual": 1.2233796553931955,
+    "sobolev_stop": "LINE_SEARCH_FAILED"
+  },
+  {
+    "case": "D2",
+    "interface_seconds": 541.9715338649985,
+    "sobolev_seconds": 34318.630711531965,
+    "measured_time_ratio": 63.32183254495523,
+    "interface_rate": 0.33070739365148694,
+    "sobolev_rate": 0.4840584735887146,
+    "interface_stop": "UPDATE_LIMIT_UNCONVERGED",
+    "interface_projected_residual": 0.1927566215241747,
+    "sobolev_stop": "LINE_SEARCH_FAILED"
+  }
+]

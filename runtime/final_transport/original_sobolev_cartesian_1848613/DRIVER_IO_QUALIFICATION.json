@@ -1,0 +1,42 @@
+{
+  "status": "PASS",
+  "tests": [
+    "explicit float64 control exact",
+    "wrong requested SHA rejected",
+    "two archived ZIP members extracted exactly",
+    "CRC/payload/fullarchive hashes captured"
+  ],
+  "archive_fixture_provenance": {
+    "kind": "fixed_archived_sobolev_control",
+    "case": "C1",
+    "archive": "ARCHIVED_MACHINE_PATH",
+    "archive_sha256": "9ddef505d5ae04143b63768f97aba25309bcd79aaf204935f92f4e76eb114c08",
+    "archive_bytes": 10996,
+    "archive_mtime_ns": 1792839824701493116,
+    "archive_inode": 82292329,
+    "members": {
+      "u1.npy": {
+        "crc32": 364341887,
+        "bytes": 8128,
+        "compressed_bytes": 5132,
+        "payload_sha256": "fe896300b91444752d72e2f9c3bab690ee3ef9e34a1342de9f32a1a57a296e65",
+        "original_dtype": "float64",
+        "cast_to_original_State_float64": true
+      },
+      "u2.npy": {
+        "crc32": 2539789091,
+        "bytes": 8128,
+        "compressed_bytes": 5424,
+        "payload_sha256": "945200b7fa699fd4e4cf9ccb3adafb720b0fcaa70b53820963323d7de144e9f0",
+        "original_dtype": "float64",
+        "cast_to_original_State_float64": true
+      }
+    },
+    "old_provenance": {
+      "archive_path": "ARCHIVED_MACHINE_PATH"
+    },
+    "extraction_and_hash_seconds": 0.0011346670798957348,
+    "theta_or_adjoint_members_read": false,
+    "old_optimizer_rerun": false
+  }
+}

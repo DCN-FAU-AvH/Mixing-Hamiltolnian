@@ -1,0 +1,88 @@
+{
+  "actual_initial_sha256": "ef84ba8db5d7c0d730775acb7d846becd9c15554756968c6c09017716cc58f33",
+  "original_initial_artifact": {
+    "file": "actual_initial_state.npz",
+    "sha256": "ef84ba8db5d7c0d730775acb7d846becd9c15554756968c6c09017716cc58f33",
+    "arrays": {
+      "actual_x0": {
+        "shape": [
+          2,
+          100000
+        ],
+        "dtype": "float64",
+        "sha256": "0600345b5efbef116fae0210154811b4098b3ffdace8cffc78388a0179d1a762"
+      },
+      "selected_marker_indices": {
+        "shape": [
+          48
+        ],
+        "dtype": "int64",
+        "sha256": "d4ee365d9009bd0d334c5e3ae56adad196ae07904600def4e205df7a4dc0584e"
+      }
+    }
+  },
+  "selected_marker_indices": [
+    7561,
+    7562,
+    15463,
+    15464,
+    15465,
+    35429,
+    35430,
+    35431,
+    35432,
+    35909,
+    35910,
+    35911,
+    35912,
+    38987,
+    38988,
+    38989,
+    49741,
+    49945,
+    49991,
+    49992,
+    49994,
+    49995,
+    49996,
+    49997,
+    49998,
+    49999,
+    50000,
+    50001,
+    50002,
+    50003,
+    50004,
+    50005,
+    50007,
+    50008,
+    50054,
+    61010,
+    61011,
+    61012,
+    64087,
+    64088,
+    64089,
+    64090,
+    64567,
+    64568,
+    64569,
+    64570,
+    84534,
+    84535,
+    84536,
+    92437,
+    92438
+  ],
+  "selection": "Original48 plus already diagnosed49945,49741,50054; fixed before repair output",
+  "original_stage_sha256": "130b0d6527ff9aeb48f07982a23b89c322e166907c76da9436bfa765aa84c133",
+  "old_gradient_summary_sha256": "091e245bd0be089a22e5681df101d7b9fe92105c0ce27b264d46bc25f9711104",
+  "full_discretization": {
+    "markers": 100000,
+    "steps": 1000,
+    "dt": 0.001,
+    "epsilon": 1e-08,
+    "midpoint_tol": 2e-16,
+    "max_newton_checks": 30
+  }
+}

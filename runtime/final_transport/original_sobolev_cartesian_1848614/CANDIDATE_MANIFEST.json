@@ -1,0 +1,93 @@
+{
+  "schema": "cartesian_evaluation_candidate_v1",
+  "files": {
+    "CPU_QUALIFICATION.json": {
+      "sha256": "37e729e8700db80e8593191f4c7d1ee741a0a250b7cc78a1be011042d5dd993f",
+      "bytes": 44726
+    },
+    "CPU_QUALIFICATION_ORIGINAL_CG_FAILURE.json": {
+      "sha256": "7cd65cc25e43711a2440ef2a93e34c29ad5d973e1be5331bef373172398a9c65",
+      "bytes": 29527
+    },
+    "DRIVER_IO_QUALIFICATION.json": {
+      "sha256": "ce3c012010e7d2efc527be81471e557c415963821999c9eccbb2dac6d1b1ade1",
+      "bytes": 1732
+    },
+    "EVALUATION_DESIGN.md": {
+      "sha256": "c562c779e150af2f38f93afc1d16da0e9a4aba12fe118eec0e7959375e9e3907",
+      "bytes": 8531
+    },
+    "EVALUATION_READINESS.json": {
+      "sha256": "2a3b0cef4666f34655b974ad2a90675a92d51e411c06659f0fc943a49854790e",
+      "bytes": 3152
+    },
+    "REFERENCE_INPUTS.json": {
+      "sha256": "27dcecde9556a514b83ea8863d5eef75f47fe11cefbe7b59f0f35f27d6e73fb4",
+      "bytes": 2749
+    },
+    "checked_cartesian_transport.py": {
+      "sha256": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+      "bytes": 10135
+    },
+    "fast_cartesian_norm.py": {
+      "sha256": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+      "bytes": 4505
+    },
+    "original_runtime/SOURCE_MANIFEST.json": {
+      "sha256": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c",
+      "bytes": 1531
+    },
+    "original_runtime/scalar_report.py": {
+      "sha256": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+      "bytes": 3124
+    },
+    "original_runtime/shared_cartesian/FONC_mixnorm.py": {
+      "sha256": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+      "bytes": 31996
+    },
+    "original_runtime/shared_cartesian/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "original_runtime/shared_cartesian/mix_norm.py": {
+      "sha256": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+      "bytes": 2579
+    },
+    "original_runtime/shared_cartesian/tools.py": {
+      "sha256": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+      "bytes": 6530
+    },
+    "reference_metadata/C1_extraction_receipt.json": {
+      "sha256": "0ea476359fe64719b97f7e678b1e99f3c9651c67126353f2498d9bb022973bb5",
+      "bytes": 682
+    },
+    "reference_metadata/C1_source_freeze.json": {
+      "sha256": "e40afe25fab63815349a9bdd3ef8683c3abf0263c6e7af27b3cddea89a188a06",
+      "bytes": 2358
+    },
+    "reference_metadata/C1_summary.json": {
+      "sha256": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891",
+      "bytes": 1851
+    },
+    "reference_metadata/C2_extraction_receipt.json": {
+      "sha256": "7345b31fbad5dcea5ddf3a9037ababf3a6f6a619566d0bedf91e1cf74d3d4cbb",
+      "bytes": 682
+    },
+    "reference_metadata/C2_source_freeze.json": {
+      "sha256": "46f2592e2b5ea82628d57d1b919f1169ebafbd84bae470d57108cf8d87f1d25f",
+      "bytes": 2358
+    },
+    "reference_metadata/C2_summary.json": {
+      "sha256": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152",
+      "bytes": 1836
+    },
+    "run_cartesian_rate.py": {
+      "sha256": "59478c9a74cb64afe1474aa9860665fd910a09775d357bad4aee49084370132e",
+      "bytes": 16433
+    },
+    "test_cartesian_evaluation.py": {
+      "sha256": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+      "bytes": 7434
+    }
+  }
+}

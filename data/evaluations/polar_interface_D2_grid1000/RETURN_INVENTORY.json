@@ -1,0 +1,29 @@
+{
+  "slurm_job_id": "1851076",
+  "wrapper_sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+  "files": {
+    "actual_A1.npz": "465492629ed5a12629dce94046a3c55ab8004ef5d5e2d974332829f72f45e4ac",
+    "actual_A2.npz": "05a947423d7b8afde2d77e6f4a7fd275debb3734356084a432d39a34e6e07261",
+    "actual_norm_operator.npz": "76dc2c6ba193fafa411c6baed4edb844d122b6f6024a39e74f83f6c707c96adc",
+    "cn_equation_01000_00.npz": "9f9577daefaf4bd66c2c8bbd9d8235906722d0f0ba226a3458fd10b90c0c4ead",
+    "cn_equation_02000_00.npz": "f0a39b3a3e1e1f309f1708e13b8177d4628293fb1175bdae679e242fbfc1ebc2",
+    "cn_equation_03000_00.npz": "e69f6e36b81bbc7a632d4385d35c8bd742c94fe4237e0c7de8af1f0481d4bd90",
+    "cn_equation_04000_00.npz": "7d935103edc8a62dac8c2d1abb36a87fc35fc8cdb9fb01560c417a80f28b37a2",
+    "cn_equation_05000_00.npz": "17580c4d7393cadb9850cc84119160d605d1c350df89eee92d693552fd09846f",
+    "complete_history.npz": "e96d77b2af59cd15289673169fa8379ef0bb98681a30a3a4f3143bf433ef4778",
+    "curve_partial.npz": "e96d77b2af59cd15289673169fa8379ef0bb98681a30a3a4f3143bf433ef4778",
+    "evaluation_source_manifest.json": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "grid_and_controls.npz": "5929a926542c9780ad4233cb7e0834f3fab616e88868ac64e328eaed94fa7fc9",
+    "norm_solves.jsonl": "47284a98a7bac78f0771b9b7e0c87a9be13fc01058ca3096662a4a2212405e6e",
+    "snapshot_00000.npz": "5a909e3035e4a21a8c6e797723aaf5560fc1495486ff3d10049826aa8e9d4cc4",
+    "snapshot_01000.npz": "93e7fe4b61aab2ff06c89bc813430c4f44911dd46859ef1761729680698b2133",
+    "snapshot_02000.npz": "a5478f94b94f2f3a089c2b226e808aa51c24c961997c59adc5b80ac65c3680db",
+    "snapshot_03000.npz": "74269c4116bed17db9d86a78b5eb638fed5d200a0986444fc5b6cb629501ceb1",
+    "snapshot_04000.npz": "a9d1d2aa756a19227653f17029b741da9052d4fb015f32ec6a08c6fd3571ebca",
+    "snapshot_05000.npz": "1a3597da0d1c18fe05f150e0d6ebf6b531b05951f3be4a3a953537e54aeb735d",
+    "summary.json": "e7bb0f6858599ba08e49cfc7cadfe1ec755697da2d66d5a5b125500fe73da46a",
+    "transport_solves.jsonl": "a6e6a18a86935ddfa85b03917e4c3875a0ec600de7b08c64796c5490d1ea498f",
+    "vertex_flux_basis1.npz": "446f2f9796f399cc90a9aca7d5a5cb301f492d0e6d685e847e30314093a32d1c",
+    "vertex_flux_basis2.npz": "149d6ea4dcd04c633a11f888d482d4e70db719e2e9aaf305790dccf8932fe743"
+  }
+}

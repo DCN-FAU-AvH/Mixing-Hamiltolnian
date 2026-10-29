@@ -1,0 +1,96 @@
+{
+  "case": "D1",
+  "algorithm": "ORIGINAL_CG_800_MATCHED_STREAMFUNCTION_CONTROL",
+  "initialization": "init1",
+  "gpu_model": "NVIDIA A100-SXM4-40GB",
+  "computation_seconds": 23875.324503589887,
+  "computation_hours": 6.632034584330524,
+  "time_scope": "Initial forward through original optimizer stop, including original history norms, adjoint and gradient; excludes initialization, matrix assembly, final save, fits and plots.",
+  "accepted_iterations": 12,
+  "original_stop_reason": "LINE_SEARCH_FAILED",
+  "final_objective": 5.191068963811076e-05,
+  "final_objective_nonfinite": false,
+  "parameters": {
+    "Nr": 500,
+    "Nphi": 500,
+    "T": 5.0,
+    "Mt": 5000,
+    "Mv": 5000,
+    "lambda_value": 4e-05,
+    "control_penalty_matrix": [
+      [
+        7.428673923202195e-07,
+        9.832389155279354e-09
+      ],
+      [
+        9.832389155279354e-09,
+        4.5087355746874435e-10
+      ]
+    ],
+    "norm_solver": "CG",
+    "norm_maxiter": 800,
+    "norm_tol": 1e-10,
+    "CN_solver": "BiCGSTAB",
+    "CN_maxiter": 300,
+    "CN_tol": 1e-10,
+    "max_outer_iterations": 100
+  },
+  "fits": {
+    "primary_half_window": {
+      "sample_count": 2501,
+      "first_index": 2500,
+      "last_index": 5000,
+      "interval": [
+        2.5,
+        5.0
+      ],
+      "status": "COMPUTED",
+      "decay_rate": 0.19852151167536813,
+      "slope": -0.19852151167536813,
+      "intercept": -4.383955366423645,
+      "R2": 0.9842492607564257
+    },
+    "additional_full_window": {
+      "sample_count": 5001,
+      "first_index": 0,
+      "last_index": 5000,
+      "interval": [
+        0.0,
+        5.0
+      ],
+      "status": "COMPUTED",
+      "decay_rate": 0.3659628790334056,
+      "slope": -0.3659628790334056,
+      "intercept": -3.7705429418099228,
+      "R2": 0.9074953150126045
+    },
+    "doswell_twenty_percent_window": {
+      "sample_count": 4001,
+      "first_index": 1000,
+      "last_index": 5000,
+      "interval": [
+        1.0,
+        5.0
+      ],
+      "status": "COMPUTED",
+      "decay_rate": 0.27390503501932056,
+      "slope": -0.27390503501932056,
+      "intercept": -4.0914288524352065,
+      "R2": 0.9504959213901485
+    },
+    "original_plot_twenty_percent": {
+      "sample_count": 4001,
+      "first_index": 1000,
+      "last_index": 5000,
+      "interval": [
+        1.0,
+        5.0
+      ],
+      "status": "COMPUTED",
+      "decay_rate": 0.27390503501932056,
+      "slope": -0.27390503501932056,
+      "intercept": -4.0914288524352065,
+      "R2": 0.9504959213901485
+    }
+  }
+}

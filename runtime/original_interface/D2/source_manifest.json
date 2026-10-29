@@ -1,0 +1,66 @@
+{
+  "model_core.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+  },
+  "cached_marker.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+  },
+  "graph_cached_marker.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+  },
+  "graph_marker.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+  },
+  "fused_polar_marker.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa"
+  },
+  "polar_triton_pointwise.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52"
+  },
+  "optimized_loop.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676"
+  },
+  "shared_control_cost.json": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+  },
+  "utils/__init__.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "utils/tools.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+  },
+  "utils/tools_polar.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+  },
+  "utils/ODE_solver.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+  },
+  "utils/validated_midpoint.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+  },
+  "inputs/D1_archived.npz": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "dd12752ee19b5ef0161a9870d447ed3e8006729bcb9b4603db5308cb3086414b"
+  },
+  "inputs/D2_archived.npz": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "f1f7e26d6b7fc6a369294198f5eb149476650036416982d3c16b863329ef9256"
+  },
+  "triton_pointwise.py": {
+    "source": "ARCHIVED_MACHINE_PATH",
+    "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+  }
+}

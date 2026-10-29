@@ -1,0 +1,473 @@
+[
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/c1_precision/material_joint/returns/1851090/files/candidate/inputs/dd_100k_r1_baseline.npz",
+    "bytes": 7343304,
+    "reason": "large payload"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/c1_precision/returns/1851085/files/results/c1_dd_full/initial_base.npz",
+    "bytes": 7408098,
+    "reason": "large endpoint/trajectory evidence; controls separately extracted"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/c1_precision/returns/1851085/files/results/c1_dd_full/final_base.npz",
+    "bytes": 7408098,
+    "reason": "large endpoint/trajectory evidence; controls separately extracted"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C1_dt_half/norm_diagnostics.jsonl",
+    "bytes": 788041,
+    "sha256": "6c7302b9e3fae9f15f0c16c826d4f871b93e5b64a3aeae4038b0862722e7bec1",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C1_dt_half/projection_diagnostics.jsonl",
+    "bytes": 857077,
+    "sha256": "3c7f8a322780c6357433dc67de4f1feb34d5f0ae18ffba4c8f6ed23f2bbfff18",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/grid1000/norm_diagnostics.jsonl",
+    "bytes": 795183,
+    "sha256": "705f09d38a9e45f84ad1e68c56d9bc3326ed5deeb4607e4361d1425ac9670680",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/grid1000/projection_diagnostics.jsonl",
+    "bytes": 858834,
+    "sha256": "76471b9f529cc64e08c22b3aceda9a6b4ce9a27938a727c02c4dbba519c1ab85",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C2_grid1000/norm_diagnostics.jsonl",
+    "bytes": 795855,
+    "sha256": "749e3381b8516db0dcb2e668f6a5a870db660f3a27d2f4d78b3983c075957773",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C2_grid1000/projection_diagnostics.jsonl",
+    "bytes": 858962,
+    "sha256": "c2f1a6db835dd18a2002fc01a3e460e72b1c1e4db1e9b7451fb4152e5b08a4ab",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C2_dt_half/norm_diagnostics.jsonl",
+    "bytes": 785827,
+    "sha256": "e2899b0ca4096b5f68c2551936f89035dce088995176a38afe8931d40f3aa53b",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C2_dt_half/projection_diagnostics.jsonl",
+    "bytes": 856441,
+    "sha256": "afeba35f53c4939b2687f5fc6aaf28cf84e2e07be7f23084f287a9be856432be",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1/norm_diagnostics.jsonl",
+    "bytes": 787157,
+    "sha256": "24c18d0f2490dacb6aa4643b1f4bd918dfe2901358b34785f7e82c5d062cd3e0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1/projection_diagnostics.jsonl",
+    "bytes": 857021,
+    "sha256": "228df60b6ba88d4270d2010750cecfc9f442e103e943131926f404b048d3c59c",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N2/norm_diagnostics.jsonl",
+    "bytes": 786179,
+    "sha256": "4e73d558b8b192298cc0a43176d8c64bffeaebae3d74f76fe4b6d3442cc20943",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N2/projection_diagnostics.jsonl",
+    "bytes": 857677,
+    "sha256": "853ace76d1b49fddc7f4aec47e24bcd569c350a81040ffa70a2ffba4c92919ec",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N4/norm_diagnostics.jsonl",
+    "bytes": 788537,
+    "sha256": "761e136f93db96a49e364f699060fad740ad5c9a741d930126c6a37210dcf582",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N4/projection_diagnostics.jsonl",
+    "bytes": 858083,
+    "sha256": "89b4003749f7265972b7084fdfa45e9713fb8c4d15e2bb7bb86b5d44192b2c22",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/grid1000/norm_diagnostics.jsonl",
+    "bytes": 797190,
+    "sha256": "ed15b659f3c368349a49fd0b23a72c0db2bf913ad158bc441c7ae6406902979d",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/grid1000/projection_diagnostics.jsonl",
+    "bytes": 859544,
+    "sha256": "0b7824006b530455ddb24695cf86789b6224b2cb3e0f18871b197dea4a2f0128",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C1_grid1000/norm_diagnostics.jsonl",
+    "bytes": 798184,
+    "sha256": "a109ec1e5fee9e7c2c1963f751e6de816911f95d4b315d662433f5163ecf1707",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/necessary_numerics_20261026/final_transport/returns/1851076/files/results/final_transport/cartesian_C1_grid1000/projection_diagnostics.jsonl",
+    "bytes": 858725,
+    "sha256": "f506341a5b6dacdd54a66ff83acb2ddd640828a2604f7985134f6e298b6016f3",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/dt_half/norm_diagnostics.jsonl",
+    "bytes": 786955,
+    "sha256": "9ad3e1d545770364244e5b138a626191bf49498dd2194a493a263561956153b9",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/dt_half/projection_diagnostics.jsonl",
+    "bytes": 857093,
+    "sha256": "8ecb64bae890d9f2a77d158cbbc604aa06b537afe19e1bbe634a459bfca8d5ed",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/dt_half/norm_diagnostics.jsonl",
+    "bytes": 785248,
+    "sha256": "931c42f89d2d143ad87e7ee4178b9d990967a9087d34aa9f3b943a284cea043e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/dt_half/projection_diagnostics.jsonl",
+    "bytes": 856503,
+    "sha256": "e778044b825b878e2b3b6dc0e4cd6ad03cb2705f135942f608d6635b198fdf3e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2/norm_diagnostics.jsonl",
+    "bytes": 785907,
+    "sha256": "df4ad5fd6b8b899e88ea0e313ebb0035d031f571b32e566a402687bbdc08bfd5",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2/projection_diagnostics.jsonl",
+    "bytes": 856320,
+    "sha256": "5b3b1d48f9fa522bfd952bbf1daa340be30dd4ac391aa3124dea19c07c73560e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/__grp__update_kernel.json",
+    "bytes": 1367,
+    "sha256": "c046f3dc5ca8387b405d20e3354d535cbe5167017498d0fa548f3f0dea715901",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/update_kernel.json",
+    "bytes": 1001,
+    "sha256": "222fdd445e2a38d32163651b97a153bff456cf6d5d6ba8118a675d8fb8c0a75e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/JHPSJFGB5BZD3WCKMXU3BDXUJFNIBOS7H6YC7Q37QVGD2S6JG72A/forward_matrix_kernel.json",
+    "bytes": 1009,
+    "sha256": "9689b232aa8ca70818831dc2898b6e124819293f847ab21b62b5eaa1910ede6d",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/JHPSJFGB5BZD3WCKMXU3BDXUJFNIBOS7H6YC7Q37QVGD2S6JG72A/__grp__forward_matrix_kernel.json",
+    "bytes": 1479,
+    "sha256": "9b13690b05ec057f4d5d10b7abd6ffde5fa0550a5f3756252015e71e11645f4e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/Y3UPXS3SHZ72JSUWTF475IHMDKY4VP2MCLCY3BOZNHU2CTZOCLUQ/__grp__residual_kernel.json",
+    "bytes": 1395,
+    "sha256": "23d4076325fb0032ed781afe93eb35faf498ac3a6009b5b57483a5aabb7519e8",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/Y3UPXS3SHZ72JSUWTF475IHMDKY4VP2MCLCY3BOZNHU2CTZOCLUQ/residual_kernel.json",
+    "bytes": 1003,
+    "sha256": "62bd3e1be2af84b6f5332cebd538dd11acd92c07fb862fd22066e9a164070f5c",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/SWH5WRCTMXBSZFVMKSG3E3LHTZAL3KIDQFV6HJN5OX66JBM3TU2Q/__grp__reverse_update_kernel.json",
+    "bytes": 1479,
+    "sha256": "eb07f491d7b00d134613baf33002fcade562eb919bc943a5e02d6f456f4b8c53",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/SWH5WRCTMXBSZFVMKSG3E3LHTZAL3KIDQFV6HJN5OX66JBM3TU2Q/reverse_update_kernel.json",
+    "bytes": 1009,
+    "sha256": "64746f8dc0725569bcc679de7873d703bceb30400677250df8bc8157ceab77d0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/AHBBLFBGZHUPQDGXFHK4UEF6U2WR2DQKOSGTPY3PNE4CR42VJCHQ/__grp__reverse_matrix_kernel.json",
+    "bytes": 1479,
+    "sha256": "d0c3cb91aaad33e5634fda05fcdda2ebf0a4d2f5de78e1d8fcc360910eda7980",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C2/triton_cache/AHBBLFBGZHUPQDGXFHK4UEF6U2WR2DQKOSGTPY3PNE4CR42VJCHQ/reverse_matrix_kernel.json",
+    "bytes": 1009,
+    "sha256": "45706400459767c1837cdfb8e4139ccbfac57041d9ae283ebe0a21480cda0be1",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/__grp__update_kernel.json",
+    "bytes": 1367,
+    "sha256": "93da72a09ba7de4cc0e564c9688675f0751a577de0c07bd29177f037afe2304a",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/update_kernel.json",
+    "bytes": 1001,
+    "sha256": "222fdd445e2a38d32163651b97a153bff456cf6d5d6ba8118a675d8fb8c0a75e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/4GIULT5RR55T7XONFFICUITMLKWBMP4N7ZZ3CQPZ5D4BJJJAUXNA/__grp__pruned_profile_basis_kernel.json",
+    "bytes": 1563,
+    "sha256": "81340b18d5eb37ae70ab6e056f3d7b3cd9e71799df5cd134d22424bbb6925f3b",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/4GIULT5RR55T7XONFFICUITMLKWBMP4N7ZZ3CQPZ5D4BJJJAUXNA/pruned_profile_basis_kernel.json",
+    "bytes": 1016,
+    "sha256": "c649b930b05963e18368578288bd43bccf6e27712d725979785c8f15ed86ea63",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/VYHJFJSYQTSETLKMICUZPTFULDLCMYVAJLAXA56DCBMUCT4XQLWA/__grp__residual_kernel.json",
+    "bytes": 1395,
+    "sha256": "8606c47862b8e702c44c4c6828e09f38ec4f339baeedd69b44f81caf1fc4f6cd",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/VYHJFJSYQTSETLKMICUZPTFULDLCMYVAJLAXA56DCBMUCT4XQLWA/residual_kernel.json",
+    "bytes": 1003,
+    "sha256": "100b017e013021a886d21faa3cc193e57f2e2c0b6442f872b1a037c42891a029",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/AUORK7EZD7S3YA2PS25XXHB4BXSDMUXTLPSRBTQZBXAB4OM4FONA/__grp__matrix_kernel.json",
+    "bytes": 1367,
+    "sha256": "d35c6be684e84d9fd981934b9e82aae624fb90a9c578636d2ddce1054dbbb0ab",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/AUORK7EZD7S3YA2PS25XXHB4BXSDMUXTLPSRBTQZBXAB4OM4FONA/matrix_kernel.json",
+    "bytes": 1001,
+    "sha256": "eeeb41cc7a21de7fbc335365c42157ff0b4db33ce22057a1f64d8e00a7677571",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/VV7VLGZ5FCQYJ4SMYQECR6TAPRBAY6OWBNEZVSKG2FGSZHUWRBIQ/__grp__pruned_profile_basis_kernel.json",
+    "bytes": 1563,
+    "sha256": "513af9829daeaad37d86df2982b2b42816894212f80b8b2fbbea13f9ca0d0327",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/VV7VLGZ5FCQYJ4SMYQECR6TAPRBAY6OWBNEZVSKG2FGSZHUWRBIQ/pruned_profile_basis_kernel.json",
+    "bytes": 1016,
+    "sha256": "df00702e4247a183c66bd31a95c0e42cfa4e35ef13913519902b4df20c002793",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/UY6L7BMHCPKDI3AJKHU3X6BJR2LLL6LDOCAATSYPJV5Z3SZMSTEQ/__grp__matrix_kernel.json",
+    "bytes": 1367,
+    "sha256": "af8f940cc08a96387f5512014806dab0b9ac2becb73dd20ed875dabf51e40226",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/UY6L7BMHCPKDI3AJKHU3X6BJR2LLL6LDOCAATSYPJV5Z3SZMSTEQ/matrix_kernel.json",
+    "bytes": 1001,
+    "sha256": "ff94f91830128ab3d5c5e6578fca6cf150a72db42fc28fb080f82b3e614abac0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/XCWY7ZAT22ZDBGOS36BAJTFWJCN5Q2S6FTKO5OCLT5SOO6PMHLAQ/__grp__reverse_update_kernel.json",
+    "bytes": 1479,
+    "sha256": "b1ca00cacb142559b17fc2c47ec83ab79f242e5dde06e0bb6e0b0a537bd5fedb",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/XCWY7ZAT22ZDBGOS36BAJTFWJCN5Q2S6FTKO5OCLT5SOO6PMHLAQ/reverse_update_kernel.json",
+    "bytes": 1009,
+    "sha256": "7e9a7f513603b35528d3292f306a0bc34dcd9e8563d5aecfc93e5ca2b0e85989",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/M54MMHV3CEROQTE5LYYMOQKFMUTJNC4ETOJ7RZEUJGWQRZ6XVPRA/__grp__pruned_forward_jacobian_kernel.json",
+    "bytes": 1605,
+    "sha256": "6b7c993238567db7887bb93676b949676409bdbd15b559d8c8f973ae0887a039",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D2/triton_cache/M54MMHV3CEROQTE5LYYMOQKFMUTJNC4ETOJ7RZEUJGWQRZ6XVPRA/pruned_forward_jacobian_kernel.json",
+    "bytes": 1019,
+    "sha256": "9fb7370934c069ce988bd0d19e3f3ef9f32060463222d6888492f07ad2a52aa0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/__grp__update_kernel.json",
+    "bytes": 1367,
+    "sha256": "efd2f1c4a8deb15da50f29f5c9b9843d0cb39ace94371e8431045c425598d2eb",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/update_kernel.json",
+    "bytes": 1001,
+    "sha256": "222fdd445e2a38d32163651b97a153bff456cf6d5d6ba8118a675d8fb8c0a75e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/JHPSJFGB5BZD3WCKMXU3BDXUJFNIBOS7H6YC7Q37QVGD2S6JG72A/forward_matrix_kernel.json",
+    "bytes": 1009,
+    "sha256": "9689b232aa8ca70818831dc2898b6e124819293f847ab21b62b5eaa1910ede6d",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/JHPSJFGB5BZD3WCKMXU3BDXUJFNIBOS7H6YC7Q37QVGD2S6JG72A/__grp__forward_matrix_kernel.json",
+    "bytes": 1479,
+    "sha256": "a8daa15dbefee159b663e36262f483d1b409a68765d5077f0e2b551f1a614021",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/Y3UPXS3SHZ72JSUWTF475IHMDKY4VP2MCLCY3BOZNHU2CTZOCLUQ/__grp__residual_kernel.json",
+    "bytes": 1395,
+    "sha256": "fdae3bf708ca4a838f78a80bfc5bd05679a75a6997fd60f31a4c67055cd4e23e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/Y3UPXS3SHZ72JSUWTF475IHMDKY4VP2MCLCY3BOZNHU2CTZOCLUQ/residual_kernel.json",
+    "bytes": 1003,
+    "sha256": "62bd3e1be2af84b6f5332cebd538dd11acd92c07fb862fd22066e9a164070f5c",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/SWH5WRCTMXBSZFVMKSG3E3LHTZAL3KIDQFV6HJN5OX66JBM3TU2Q/__grp__reverse_update_kernel.json",
+    "bytes": 1479,
+    "sha256": "1f30d43ad7b98ec358300be7c9ac4f6428ded63e9ee94c0836574fb579eb6084",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/SWH5WRCTMXBSZFVMKSG3E3LHTZAL3KIDQFV6HJN5OX66JBM3TU2Q/reverse_update_kernel.json",
+    "bytes": 1009,
+    "sha256": "64746f8dc0725569bcc679de7873d703bceb30400677250df8bc8157ceab77d0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/AHBBLFBGZHUPQDGXFHK4UEF6U2WR2DQKOSGTPY3PNE4CR42VJCHQ/__grp__reverse_matrix_kernel.json",
+    "bytes": 1479,
+    "sha256": "64740c3e0604fa45d44449ab335317a4972aac299a57a118affc9bae18d01651",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/C1/triton_cache/AHBBLFBGZHUPQDGXFHK4UEF6U2WR2DQKOSGTPY3PNE4CR42VJCHQ/reverse_matrix_kernel.json",
+    "bytes": 1009,
+    "sha256": "45706400459767c1837cdfb8e4139ccbfac57041d9ae283ebe0a21480cda0be1",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/__grp__update_kernel.json",
+    "bytes": 1367,
+    "sha256": "24c531b3e8837d2a740409c41609cbffe63e25dbb68b1950c86d254f8dcbf821",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/X5KASIV5FBZWEXO5HV4Q43XYSCOLD2A6TP5FWE7HOT5JUD6KQNOQ/update_kernel.json",
+    "bytes": 1001,
+    "sha256": "222fdd445e2a38d32163651b97a153bff456cf6d5d6ba8118a675d8fb8c0a75e",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/4GIULT5RR55T7XONFFICUITMLKWBMP4N7ZZ3CQPZ5D4BJJJAUXNA/__grp__pruned_profile_basis_kernel.json",
+    "bytes": 1563,
+    "sha256": "54f9642a7a78edde2a5bd8c8848b663ea7ffce4b0e77c87ff8c0bc79a5d569ef",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/4GIULT5RR55T7XONFFICUITMLKWBMP4N7ZZ3CQPZ5D4BJJJAUXNA/pruned_profile_basis_kernel.json",
+    "bytes": 1016,
+    "sha256": "c649b930b05963e18368578288bd43bccf6e27712d725979785c8f15ed86ea63",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/VYHJFJSYQTSETLKMICUZPTFULDLCMYVAJLAXA56DCBMUCT4XQLWA/__grp__residual_kernel.json",
+    "bytes": 1395,
+    "sha256": "96d084c1450eb65ad49a9fb3d2772eb197b5c7bebcf933bdcbfee33066feb905",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/VYHJFJSYQTSETLKMICUZPTFULDLCMYVAJLAXA56DCBMUCT4XQLWA/residual_kernel.json",
+    "bytes": 1003,
+    "sha256": "100b017e013021a886d21faa3cc193e57f2e2c0b6442f872b1a037c42891a029",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/AUORK7EZD7S3YA2PS25XXHB4BXSDMUXTLPSRBTQZBXAB4OM4FONA/__grp__matrix_kernel.json",
+    "bytes": 1367,
+    "sha256": "3b289186288f2815f327776813fd03a0ff688dff7925c1c8e71aaf58eba90463",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/AUORK7EZD7S3YA2PS25XXHB4BXSDMUXTLPSRBTQZBXAB4OM4FONA/matrix_kernel.json",
+    "bytes": 1001,
+    "sha256": "eeeb41cc7a21de7fbc335365c42157ff0b4db33ce22057a1f64d8e00a7677571",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/VV7VLGZ5FCQYJ4SMYQECR6TAPRBAY6OWBNEZVSKG2FGSZHUWRBIQ/__grp__pruned_profile_basis_kernel.json",
+    "bytes": 1563,
+    "sha256": "f68186fe15728d665a66f15c938f54ae8e1e1976722288e43c8f29a268a6fc19",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/VV7VLGZ5FCQYJ4SMYQECR6TAPRBAY6OWBNEZVSKG2FGSZHUWRBIQ/pruned_profile_basis_kernel.json",
+    "bytes": 1016,
+    "sha256": "df00702e4247a183c66bd31a95c0e42cfa4e35ef13913519902b4df20c002793",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/UY6L7BMHCPKDI3AJKHU3X6BJR2LLL6LDOCAATSYPJV5Z3SZMSTEQ/__grp__matrix_kernel.json",
+    "bytes": 1367,
+    "sha256": "b2275744c9595e6f08c39828afed59dbb686f337907751d4f9bf5c76081bba07",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/UY6L7BMHCPKDI3AJKHU3X6BJR2LLL6LDOCAATSYPJV5Z3SZMSTEQ/matrix_kernel.json",
+    "bytes": 1001,
+    "sha256": "ff94f91830128ab3d5c5e6578fca6cf150a72db42fc28fb080f82b3e614abac0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/XCWY7ZAT22ZDBGOS36BAJTFWJCN5Q2S6FTKO5OCLT5SOO6PMHLAQ/__grp__reverse_update_kernel.json",
+    "bytes": 1479,
+    "sha256": "089c6a7bf1c6451f9947a2cb187079151aea718cbfd89558c2ca8d36e3b6e920",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/XCWY7ZAT22ZDBGOS36BAJTFWJCN5Q2S6FTKO5OCLT5SOO6PMHLAQ/reverse_update_kernel.json",
+    "bytes": 1009,
+    "sha256": "7e9a7f513603b35528d3292f306a0bc34dcd9e8563d5aecfc93e5ca2b0e85989",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/M54MMHV3CEROQTE5LYYMOQKFMUTJNC4ETOJ7RZEUJGWQRZ6XVPRA/__grp__pruned_forward_jacobian_kernel.json",
+    "bytes": 1605,
+    "sha256": "ca4bfdeb777dece490654a42e632ec21a7ec72089af941644e672272b645fc55",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  },
+  {
+    "origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1848962/files/results/gradient/D1/triton_cache/M54MMHV3CEROQTE5LYYMOQKFMUTJNC4ETOJ7RZEUJGWQRZ6XVPRA/pruned_forward_jacobian_kernel.json",
+    "bytes": 1019,
+    "sha256": "9fb7370934c069ce988bd0d19e3f3ef9f32060463222d6888492f07ad2a52aa0",
+    "reason": "per-step solver log or compiler cache omitted; summary failure/residual records and complete scalar curves retained"
+  }
+]

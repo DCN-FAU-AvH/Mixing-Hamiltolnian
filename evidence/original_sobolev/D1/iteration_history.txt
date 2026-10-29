@@ -1,0 +1,76 @@
+### Starting TaskPrologue of job 1836362 on tg095 at Sat Oct 10 10:20:26 AM CEST 2026
+Running on cores 32-63 with governor ondemand
+Sat Oct 10 10:20:26 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:41:00.0 Off |                    0 |
+| N/A   35C    P0             55W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+ARCHIVED_MACHINE_PATH UserWarning: Creating a tensor from a list of numpy.ndarrays is extremely slow. Please consider converting the list to a single numpy.ndarray with numpy.array() before converting to a tensor. (Triggered internally at /pytorch/torch/csrc/utils/tensor_new.cpp:253.)
+  indices = torch.tensor(
+Initializing...
+Computing Basis...
+Assembling Matrices (SciPy CPU -> torch sparse GPU)...
+Initial Forward...
+Initial Cost J = 3.489662e-04
+Optimization Loop...
+Iter 01: Accepted eta=1.0000e+03, J=8.084018e-05
+  [Iter 2] Slope >= 0. Resetting.
+Iter 02: Accepted eta=5.0000e+00, J=7.914814e-05
+Iter 03: Accepted eta=7.5000e+00, J=7.708687e-05
+Iter 04: Accepted eta=1.1250e+01, J=7.653657e-05
+Iter 05: Accepted eta=1.6875e+01, J=7.387449e-05
+Iter 06: Accepted eta=2.5312e+01, J=6.804990e-05
+Iter 07: Accepted eta=3.7969e+01, J=6.558067e-05
+Iter 08: Accepted eta=5.6953e+01, J=5.606054e-05
+Iter 09: Accepted eta=8.5430e+01, J=5.254741e-05
+Iter 10: Accepted eta=1.6018e+01, J=5.227484e-05
+Iter 11: Accepted eta=3.0034e+00, J=5.197260e-05
+Iter 12: Accepted eta=5.4994e-04, J=5.191069e-05
+Line search failed.
+Final time and decay rates: {"case": "D1", "algorithm": "ORIGINAL_CG_800_MATCHED_STREAMFUNCTION_CONTROL", "initialization": "init1", "gpu_model": "NVIDIA A100-SXM4-40GB", "computation_seconds": 23875.324503589887, "computation_hours": 6.632034584330524, "time_scope": "Initial forward through original optimizer stop, including original history norms, adjoint and gradient; excludes initialization, matrix assembly, final save, fits and plots.", "accepted_iterations": 12, "original_stop_reason": "LINE_SEARCH_FAILED", "final_objective": 5.191068963811076e-05, "final_objective_nonfinite": false, "parameters": {"Nr": 500, "Nphi": 500, "T": 5.0, "Mt": 5000, "Mv": 5000, "lambda_value": 4e-05, "control_penalty_matrix": [[7.428673923202195e-07, 9.832389155279354e-09], [9.832389155279354e-09, 4.5087355746874435e-10]], "norm_solver": "CG", "norm_maxiter": 800, "norm_tol": 1e-10, "CN_solver": "BiCGSTAB", "CN_maxiter": 300, "CN_tol": 1e-10, "max_outer_iterations": 100}, "fits": {"primary_half_window": {"sample_count": 2501, "first_index": 2500, "last_index": 5000, "interval": [2.5, 5.0], "status": "COMPUTED", "decay_rate": 0.19852151167536813, "slope": -0.19852151167536813, "intercept": -4.383955366423645, "R2": 0.9842492607564257}, "additional_full_window": {"sample_count": 5001, "first_index": 0, "last_index": 5000, "interval": [0.0, 5.0], "status": "COMPUTED", "decay_rate": 0.3659628790334056, "slope": -0.3659628790334056, "intercept": -3.7705429418099228, "R2": 0.9074953150126045}, "doswell_twenty_percent_window": {"sample_count": 4001, "first_index": 1000, "last_index": 5000, "interval": [1.0, 5.0], "status": "COMPUTED", "decay_rate": 0.27390503501932056, "slope": -0.27390503501932056, "intercept": -4.0914288524352065, "R2": 0.9504959213901485}, "original_plot_twenty_percent": {"sample_count": 4001, "first_index": 1000, "last_index": 5000, "interval": [1.0, 5.0], "status": "COMPUTED", "decay_rate": 0.27390503501932056, "slope": -0.27390503501932056, "intercept": -4.0914288524352065, "R2": 0.9504959213901485}}}
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+ARCHIVED_MACHINE_PATH UserWarning: Attempt to set non-positive ylim on a log-scaled axis will be ignored.
+  plt.ylim(0, 1e-3)
+The PostScript backend does not support transparency; partially transparent artists will be rendered opaque.
+Done.
+=== JOB_STATISTICS ===
+=== current date     : Sat Oct 10 04:59:15 PM CEST 2026
+= Job-ID             : 1836362 on tinygpu
+= Job-Name           : a100d1cost1010a_main_gpu
+= Job-Command        : ARCHIVED_MACHINE_PATH
+= Initial workdir    : ARCHIVED_MACHINE_PATH
+= Queue/Partition    : a100
+= Slurm account      : dsaa with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 06:38:52
+= Total RAM usage    : 20.0 GiB of requested  GiB (%)   
+= Node list          : tg095
+= Subm/Elig/Start/End: 2026-10-10T09:53:05 / 2026-10-10T09:53:05 / 2026-10-10T10:20:23 / 2026-10-10T16:59:15
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    ARCHIVED_MACHINE_PATH           113.5G  1000.0G  1500.0G        N/A     184K   5,000K   7,500K        N/A    
+    ARCHIVED_MACHINE_PATH              66.2G   104.9G   209.7G        N/A      78K     300K     400K        N/A    
+    ARCHIVED_MACHINE_PATH             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA A100-SXM4-40GB, 00000000:41:00.0, 3324625, 52 %, 14 %, 38922 MiB, 23922270 ms

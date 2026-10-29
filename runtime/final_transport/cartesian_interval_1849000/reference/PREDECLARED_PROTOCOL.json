@@ -1,0 +1,53 @@
+{
+  "status": "PREDECLARED_NOT_PRODUCTION_RUN",
+  "cases": [
+    "C1",
+    "C2",
+    "SobC1",
+    "SobC2",
+    "N2",
+    "N4"
+  ],
+  "baseline_mode": {
+    "C1": "reuse-baseline",
+    "C2": "reuse-baseline",
+    "SobC1": "reuse-baseline",
+    "SobC2": "reuse-baseline",
+    "N2": "new_strict500",
+    "N4": "new_strict500"
+  },
+  "new_variants_per_case": [
+    {
+      "grid": 750,
+      "time_factor": 1
+    },
+    {
+      "grid": 1000,
+      "time_factor": 1
+    },
+    {
+      "grid": 500,
+      "time_factor": 2
+    }
+  ],
+  "new_production_sweep_count": 20,
+  "claim_status": [
+    {
+      "claim": "Source/control/adapter identity",
+      "status": "COMPUTATIONAL",
+      "evidence": "SOURCE_PINS.json; INPUTS.json; CPU_QUALIFICATION.json",
+      "limit": "Small CPU numerical checks are not production refinement results."
+    },
+    {
+      "claim": "Current control spatial/time sensitivity and refined pairwise ranking",
+      "status": "UNRESOLVED",
+      "dependency": "All required strict full curves and complete result checker PASS; report full curves/differences and any ranking changes without filtering."
+    },
+    {
+      "claim": "Continuum convergence or infinite-dimensional optimality",
+      "status": "NOT_CLAIMED",
+      "dependency": null
+    }
+  ],
+  "ranking_report": "Report C1/SobC1, C2/SobC2 and historicalN4/N2 endpoints, full-window rate and matched-time curves at every variant; preserve existing500 empirical ratios and every observed change; no post hoc threshold."
+}

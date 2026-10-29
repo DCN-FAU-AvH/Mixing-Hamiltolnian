@@ -1,0 +1,209 @@
+### Starting TaskPrologue of job 1836359 on tg095 at Sat Oct 10 09:51:07 AM CEST 2026
+Running on cores 0-31 with governor ondemand
+Sat Oct 10 09:51:07 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 610.57.04              KMD Version: 610.57.04     CUDA UMD Version: 13.3     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA A100-SXM4-40GB          On  |   00000000:01:00.0 Off |                    0 |
+| N/A   41C    P0             53W /  400W |       0MiB /  40960MiB |      0%      Default |
+|                                         |                        |             Disabled |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+### Finished TaskPrologue
+
+Initial Diagnostics:
+[check] mass(theta) max:  2.547e-17, min: -4.263e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -2.012e-03,  min: -2.012e-03
+J: 1.0107e-03
+DJ_d_old_norm: 6.2428e+00
+[check] mass(theta) max:  9.678e-18, min: -1.560e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -2.131e-03,  min: -2.131e-03
+J_try: 1.0702e-03, J_base: 1.0107e-03, Armijo RHS: 9.4828e-04, eta: 1.0000e+00
+[check] mass(theta) max:  9.081e-18, min: -1.182e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.976e-03,  min: -1.976e-03
+J_try: 9.9260e-04, J_base: 1.0107e-03, Armijo RHS: 9.7950e-04, eta: 5.0000e-01
+[check] mass(theta) max:  1.410e-17, min: -6.366e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 1.0107e-03, Armijo RHS: 9.9510e-04, eta: 2.5000e-01
+eta: 2.5000e-01
+Iter: 1 | J: 9.875e-04 | Convergence: 9.990e+09
+[check] mass(theta) max:  2.001e-17, min: -5.457e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -2.374e-03,  min: -2.374e-03
+J_try: 1.1913e-03, J_base: 9.8745e-04, Armijo RHS: 9.3721e-04, eta: 1.0000e+00
+[check] mass(theta) max:  9.294e-18, min: -8.981e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -2.098e-03,  min: -2.098e-03
+J_try: 1.0533e-03, J_base: 9.8745e-04, Armijo RHS: 9.6233e-04, eta: 5.0000e-01
+[check] mass(theta) max:  1.192e-17, min: -1.648e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -2.018e-03,  min: -2.018e-03
+J_try: 1.0137e-03, J_base: 9.8745e-04, Armijo RHS: 9.7489e-04, eta: 2.5000e-01
+[check] mass(theta) max:  1.523e-17, min: -3.539e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.989e-03,  min: -1.989e-03
+J_try: 9.9882e-04, J_base: 9.8745e-04, Armijo RHS: 9.8117e-04, eta: 1.2500e-01
+[check] mass(theta) max:  1.774e-17, min: -4.235e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.976e-03,  min: -1.976e-03
+J_try: 9.9266e-04, J_base: 9.8745e-04, Armijo RHS: 9.8431e-04, eta: 6.2500e-02
+[check] mass(theta) max:  8.470e-18, min: -2.274e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.971e-03,  min: -1.971e-03
+J_try: 9.8993e-04, J_base: 9.8745e-04, Armijo RHS: 9.8588e-04, eta: 3.1250e-02
+[check] mass(theta) max:  9.116e-18, min: -1.455e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.968e-03,  min: -1.968e-03
+J_try: 9.8866e-04, J_base: 9.8745e-04, Armijo RHS: 9.8667e-04, eta: 1.5625e-02
+[check] mass(theta) max:  9.607e-18, min: -1.842e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.967e-03,  min: -1.967e-03
+J_try: 9.8805e-04, J_base: 9.8745e-04, Armijo RHS: 9.8706e-04, eta: 7.8125e-03
+[check] mass(theta) max:  1.057e-17, min: -1.637e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8775e-04, J_base: 9.8745e-04, Armijo RHS: 9.8726e-04, eta: 3.9062e-03
+[check] mass(theta) max:  1.011e-17, min: -1.182e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8760e-04, J_base: 9.8745e-04, Armijo RHS: 9.8735e-04, eta: 1.9531e-03
+[check] mass(theta) max:  2.251e-17, min: -3.496e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8753e-04, J_base: 9.8745e-04, Armijo RHS: 9.8740e-04, eta: 9.7656e-04
+[check] mass(theta) max:  1.108e-17, min: -1.080e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8749e-04, J_base: 9.8745e-04, Armijo RHS: 9.8743e-04, eta: 4.8828e-04
+[check] mass(theta) max:  9.038e-18, min: -1.069e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8747e-04, J_base: 9.8745e-04, Armijo RHS: 9.8744e-04, eta: 2.4414e-04
+[check] mass(theta) max:  1.110e-17, min: -1.160e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8746e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 1.2207e-04
+[check] mass(theta) max:  2.376e-17, min: -4.295e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8746e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 6.1035e-05
+[check] mass(theta) max:  2.115e-17, min: -3.993e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 3.0518e-05
+[check] mass(theta) max:  2.183e-17, min: -4.093e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 1.5259e-05
+[check] mass(theta) max:  2.046e-17, min: -4.576e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 7.6294e-06
+[check] mass(theta) max:  1.251e-17, min: -1.000e-17
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 3.8147e-06
+[check] mass(theta) max:  3.183e-17, min: -3.723e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 1.9073e-06
+[check] mass(theta) max:  8.185e-18, min: -9.777e-18
+[check] E(theta)    max:  4.900e-01, min:  4.900e-01
+[check] <theta,rho> max: -1.966e-03,  min: -1.966e-03
+J_try: 9.8745e-04, J_base: 9.8745e-04, Armijo RHS: 9.8745e-04, eta: 9.5367e-07
+eta too small (fallback)
+Iter: 2 | J: 9.875e-04 | Convergence: 0.000e+00
+Converged!
+{"case": "C2", "algorithm": "ORIGINAL_FONCs_CONTROL_COST_ONLY", "status": "ORIGINAL_OBJECTIVE_CHANGE_STOP", "completed": false, "optimizer_wall_seconds": 14202.632825850043, "optimizer_time_scope": "Original loop only; setup and final report excluded", "final_iteration": 2, "final_objective": 0.0009874516415385674, "original_change": 0.0, "example": "example1", "initial": "init2", "active_basis": null, "gamma1": 1e-05, "gamma2": 1e-05, "L": 1.0, "N": 500, "T": 1.0, "M_t": 1000, "M_v": 1000, "projection_cg": {"tolerance": 1e-12, "max_iterations": 500}, "norm_cg": {"tolerance": 1e-06, "max_iterations": 1000}, "gmres": {"tolerance": 1e-12, "max_iterations": 2000, "restart": 40}, "gpu": "NVIDIA A100-SXM4-40GB", "slurm_job_id": "1836359", "added_runtime_residual_guards": false, "recovery_checkpoints": false, "numerical_stationarity_claimed": false, "decay_rates": null}
+{"case": "C2", "algorithm": "ORIGINAL_FONCs_CONTROL_COST_ONLY", "status": "ORIGINAL_OBJECTIVE_CHANGE_STOP", "completed": false, "optimizer_wall_seconds": 14202.632825850043, "optimizer_time_scope": "Original loop only; setup and final report excluded", "final_iteration": 2, "final_objective": 0.0009874516415385674, "original_change": 0.0, "example": "example1", "initial": "init2", "active_basis": null, "gamma1": 1e-05, "gamma2": 1e-05, "L": 1.0, "N": 500, "T": 1.0, "M_t": 1000, "M_v": 1000, "projection_cg": {"tolerance": 1e-12, "max_iterations": 500}, "norm_cg": {"tolerance": 1e-06, "max_iterations": 1000}, "gmres": {"tolerance": 1e-12, "max_iterations": 2000, "restart": 40}, "gpu": "NVIDIA A100-SXM4-40GB", "slurm_job_id": "1836359", "added_runtime_residual_guards": false, "recovery_checkpoints": false, "numerical_stationarity_claimed": false, "decay_rates": {"half_primary": {"window": [0.5, 1.0], "first_index": 500, "samples": 501, "saved_norm_dtype": "float32", "method": "scipy.stats.linregress(time, log(norm))", "decay_rate": 1.3737662176675554, "r_squared": 0.4862069076795285, "status": "DEFINED", "slope": -1.3737662176675554, "intercept": -1.538965974719304}, "full_auxiliary": {"window": [0.0, 1.0], "first_index": 0, "samples": 1001, "saved_norm_dtype": "float32", "method": "scipy.stats.linregress(time, log(norm))", "decay_rate": 1.807976281642843, "r_squared": 0.9084293053082595, "status": "DEFINED", "slope": -1.807976281642843, "intercept": -1.1903919994831438}}, "history_norm_wall_seconds": 275.36592570738867}
+Traceback (most recent call last):
+  File "ARCHIVED_MACHINE_PATH", line 202, in <module>
+    main(case=args.case, out=args.out)
+  File "ARCHIVED_MACHINE_PATH", line 163, in main
+    plot_u1u2_step(t_np, u1_np, u2_np, save_folder, basis=basis)                     # control time coefficients
+  File "ARCHIVED_MACHINE_PATH", line 69, in plot_u1u2_step
+    plt.savefig(f"{save_folder}/{filename}", bbox_inches='tight', format='eps')
+  File "ARCHIVED_MACHINE_PATH", line 1228, in savefig
+    res = fig.savefig(*args, **kwargs)  # type: ignore[func-returns-value]
+  File "ARCHIVED_MACHINE_PATH", line 3395, in savefig
+    self.canvas.print_figure(fname, **kwargs)
+  File "ARCHIVED_MACHINE_PATH", line 2175, in print_figure
+    self.figure.draw(renderer)
+  File "ARCHIVED_MACHINE_PATH", line 95, in draw_wrapper
+    result = draw(artist, renderer, *args, **kwargs)
+  File "ARCHIVED_MACHINE_PATH", line 72, in draw_wrapper
+    return draw(artist, renderer)
+  File "ARCHIVED_MACHINE_PATH", line 3162, in draw
+    mimage._draw_list_compositing_images(
+  File "ARCHIVED_MACHINE_PATH", line 132, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "ARCHIVED_MACHINE_PATH", line 72, in draw_wrapper
+    return draw(artist, renderer)
+  File "ARCHIVED_MACHINE_PATH", line 3137, in draw
+    mimage._draw_list_compositing_images(
+  File "ARCHIVED_MACHINE_PATH", line 132, in _draw_list_compositing_images
+    a.draw(renderer)
+  File "ARCHIVED_MACHINE_PATH", line 72, in draw_wrapper
+    return draw(artist, renderer)
+  File "ARCHIVED_MACHINE_PATH", line 1431, in draw
+    self.label.draw(renderer)
+  File "ARCHIVED_MACHINE_PATH", line 72, in draw_wrapper
+    return draw(artist, renderer)
+  File "ARCHIVED_MACHINE_PATH", line 751, in draw
+    bbox, info, descent = self._get_layout(renderer)
+  File "ARCHIVED_MACHINE_PATH", line 381, in _get_layout
+    w, h, d = _get_text_metrics_with_cache(
+  File "ARCHIVED_MACHINE_PATH", line 69, in _get_text_metrics_with_cache
+    return _get_text_metrics_with_cache_impl(
+  File "ARCHIVED_MACHINE_PATH", line 77, in _get_text_metrics_with_cache_impl
+    return renderer_ref().get_text_width_height_descent(text, fontprop, ismath)
+  File "ARCHIVED_MACHINE_PATH", line 114, in get_text_width_height_descent
+    parse = self._text2path.mathtext_parser.parse(s, 72, prop)
+  File "ARCHIVED_MACHINE_PATH", line 79, in parse
+    return self._parse_cached(s, dpi, prop, antialiased)
+  File "ARCHIVED_MACHINE_PATH", line 100, in _parse_cached
+    box = self._parser.parse(s, fontset, fontsize, dpi)
+  File "ARCHIVED_MACHINE_PATH", line 2173, in parse
+    raise ValueError("\n" + ParseException.explain(err, 0)) from None
+ValueError: 
+$v_1 \ \& \ v_2$
+^
+ParseException: Expected end of text, found '$'  (at char 0), (line:1, col:1)
+=== JOB_STATISTICS ===
+=== current date     : Sat Oct 10 01:54:07 PM CEST 2026
+= Job-ID             : 1836359 on tinygpu
+= Job-Name           : a100c2cost1010a_run_original_sobolev_gpu
+= Job-Command        : ARCHIVED_MACHINE_PATH
+= Initial workdir    : ARCHIVED_MACHINE_PATH
+= Queue/Partition    : a100
+= Slurm account      : dsaa with QOS=normal
+= Requested resources:  for 1-00:00:00
+= Elapsed runtime    : 04:03:04
+= Total RAM usage    : 4.4 GiB of requested  GiB (%)   
+= Node list          : tg095
+= Subm/Elig/Start/End: 2026-10-10T09:51:00 / 2026-10-10T09:51:00 / 2026-10-10T09:51:03 / 2026-10-10T13:54:07
+======================
+=== Quota infos ======
+    Path                 Used     SoftQ    HardQ    Gracetime  Filec    FileQ    FiHaQ    FileGrace    
+    ARCHIVED_MACHINE_PATH           101.5G  1000.0G  1500.0G        N/A     184K   5,000K   7,500K        N/A    
+    ARCHIVED_MACHINE_PATH              66.2G   104.9G   209.7G        N/A      78K     300K     400K        N/A    
+    ARCHIVED_MACHINE_PATH             0.0K  1048.6G  2097.2G        N/A       1      200K     400K        N/A    
+======================
+=== GPU utilization ==
+gpu_name, gpu_bus_id, pid, gpu_utilization [%], mem_utilization [%], max_memory_usage [MiB], time [ms]
+NVIDIA A100-SXM4-40GB, 00000000:01:00.0, 3322981, 38 %, 2 %, 25464 MiB, 14572400 ms

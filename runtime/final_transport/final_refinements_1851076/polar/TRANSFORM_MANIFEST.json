@@ -1,0 +1,37 @@
+{
+  "parent_driver": "ARCHIVED_MACHINE_PATH",
+  "parent_sha256": "9f13170810c6db98ff6b46e398877113ffc25f974bb755c459d743dffd5aa381",
+  "candidate_driver_sha256": "b53cb83829d1a55bdd750de029dc08d6970c1d1abbc93c385f47c604251903de",
+  "unchanged_functions": {
+    "advance": true,
+    "observe_original": true,
+    "full_fit": true,
+    "load_runtime": true,
+    "load_control": true,
+    "measure_cuda": true
+  },
+  "changes": [
+    "grid locked500/timefactor1",
+    "shared-vertex face adapter, original assembler",
+    "input/source pins",
+    "saved vertex fluxes and algebra checks",
+    "per-step mass and algebraic constant diagnostics",
+    "five saved CN equation pairs"
+  ],
+  "no_optimization": true,
+  "solver_tolerances_changed": false,
+  "return_checker_parent": {
+    "path": "ARCHIVED_MACHINE_PATH",
+    "sha256": "bc6254fb4b30d2177d36fe2d6d4d06f810e28d7bd8a857b7400d16414b56e479"
+  },
+  "prefreeze_changes": [
+    "independent case continuation after individual failure, no retry/resume",
+    "bounded global80000/case20000 software allocations with saving reserve",
+    "independent knownsolution checker gate and retained certificate",
+    "initial/failed known fields and actual postsolve observer-failure CN fields",
+    "exact returned inventories",
+    "output path/overwrite guards",
+    "independent known grid/potential and finite residual/envelope checks"
+  ],
+  "nested_output_gate_fix": "Run known-solution checker in a fresh external /tmp TemporaryDirectory; copy exact successful/failed certificate bytes into nested suite results, retaining command/source and both SHA256 values. Strict output guard unchanged. Real nested-output guard fixture passes."
+}

@@ -1,0 +1,17 @@
+{
+  "method": "unweighted OLS log ordinary display length on every physical time",
+  "window": [
+    0.0,
+    1.0
+  ],
+  "samples": 1001,
+  "first_index": 0,
+  "last_index": 1000,
+  "slope": 4.51749878438744,
+  "intercept": -0.13039853089018516,
+  "prefactor": 0.8777455524901211,
+  "r_squared": 0.9933488130440538,
+  "R2_degenerate_constant_curve": false,
+  "initial_length": 1.0,
+  "terminal_length": 60.65035000942987
+}

@@ -1,0 +1,199 @@
+{
+  "schema": "COMPATIBLE_POLAR_CANDIDATE_V3",
+  "status": "FROZEN_LOCAL_NOT_SUBMITTED",
+  "files": {
+    "CANDIDATE_SOURCE_CHECKS.json": {
+      "sha256": "99794567ddffa0f3000869ce66d81c81c9c9f1e1a609768498aaea61bd7778eb",
+      "bytes": 4034
+    },
+    "INPUTS.json": {
+      "sha256": "cf893c0a72ebb8657f2475a1d8658f971cdc722043be51ee4592c27aee9917fd",
+      "bytes": 5493
+    },
+    "MATHEMATICAL_NOTE.md": {
+      "sha256": "585d75662f8e837e4fc28b8f8e20d0d3c124ed22fb57f66faf4e3bff77bac18b",
+      "bytes": 7960
+    },
+    "README.md": {
+      "sha256": "c2baaa34a6eb60dbd3f7bb674dbc48ec0075554ec4277dc41e44b69798e85d1c",
+      "bytes": 6466
+    },
+    "SOURCE_BINDINGS.json": {
+      "sha256": "3af841e5918a72150e23bfb89ab6ab6e539faa0615a0226295e3cae591a1d996",
+      "bytes": 2167
+    },
+    "STATIC_RESULTS.json": {
+      "sha256": "13154970b8eb0b613d01762e2d7c5ca6b255665dc1e2bc07e0376f24af40ff2b",
+      "bytes": 33043
+    },
+    "STATIC_RESULTS_before_radial_symmetry.json": {
+      "sha256": "f25068b1549c148be93ca3419bc405436c8f968579a476a81043ebb0432ec636",
+      "bytes": 33662
+    },
+    "STATIC_RESULTS_v1_failed.json": {
+      "sha256": "464c1c842dcb51f3e3105b43fafbacbfef8c39107355d7b6d55694c6c45dbc64",
+      "bytes": 28161
+    },
+    "SUITE_SOFTWARE_CHECKS.json": {
+      "sha256": "93e6a44cddefeae585ce2b3cfe0b98f97b3ef271e09aac62604eb11fd39b2286",
+      "bytes": 4301
+    },
+    "SUITE_SOFTWARE_CHECKS_v1_path_assertion.json": {
+      "sha256": "53e0bbad8acdb822df9ce1a27f48479f2c98bc9e78cd848bcfe03ca9879a19ee",
+      "bytes": 3086
+    },
+    "TRANSFORM_MANIFEST.json": {
+      "sha256": "091d591d8df6f4db29068d28be29131a402b0d405ab744cb5e5bc31118e25363",
+      "bytes": 1981
+    },
+    "baselines/interface_D1/complete_history.npz": {
+      "sha256": "0469fa164802d454ba398f5ba65a3a709b1c572ef60d870f0b26adff998484fe",
+      "bytes": 287143
+    },
+    "baselines/interface_D1/summary.json": {
+      "sha256": "8f5d72538e69196a74a89c1f218d8156f1a257c5fcb2157bdd35cf83f4022c21",
+      "bytes": 3432
+    },
+    "baselines/interface_D2/complete_history.npz": {
+      "sha256": "61ae2212b4a4f2f88f5cf4b1dab75dab5d34e80b2d3ef5e403be868daeda4ee4",
+      "bytes": 287143
+    },
+    "baselines/interface_D2/summary.json": {
+      "sha256": "a6c2cfd28554c5ec0a792062ee2da125a2d1db3581e04c646a449e6b93ab0b56",
+      "bytes": 3432
+    },
+    "baselines/sobolev_D1/complete_history.npz": {
+      "sha256": "38f9c5ffe4e7b015e3382975b2b909e7beaa057b1dc8345f19f308132b4b92c7",
+      "bytes": 287143
+    },
+    "baselines/sobolev_D1/summary.json": {
+      "sha256": "9ec48b70fc4db3d794174dded3995f76934dc4cfe0ae99c3cac10b015e69fdbf",
+      "bytes": 3424
+    },
+    "baselines/sobolev_D2/complete_history.npz": {
+      "sha256": "7da1c04217deda972b457cc3c380f5ea59a8994a53af04809e172799563115ba",
+      "bytes": 287143
+    },
+    "baselines/sobolev_D2/summary.json": {
+      "sha256": "a802c9999fabedd641b2b4c7c5a5757b9c73dafff51e0171c2db1bee52b0642c",
+      "bytes": 3425
+    },
+    "check_candidate_source.py": {
+      "sha256": "3e7e3c81bd217c7f03ba5e79230596b4be67636312ea693e8c23c433671fc141",
+      "bytes": 3986
+    },
+    "check_static.py": {
+      "sha256": "f0e8ec8b1bb76f15423ccadaa0d5da8cb6f197f72126f77c7b73f1e392e98271",
+      "bytes": 17059
+    },
+    "check_static_v1_failed.py": {
+      "sha256": "173c86e36d4cf6a9253b335333ef050f0d650b8fa9b39271b86faea3ea2b08b7",
+      "bytes": 14034
+    },
+    "check_suite_software.py": {
+      "sha256": "cef2d19659fb1fd7e87582855ed23e7df0d0df1fc5e6e63fd35ca85b6d22ebb5",
+      "bytes": 8272
+    },
+    "compatible_polar_flux.py": {
+      "sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+      "bytes": 7521
+    },
+    "compatible_polar_flux_before_radial_symmetry.py": {
+      "sha256": "27c696e7de30cc99c3bb7622540027062529b73ae785ef3b35a0f0c705190b93",
+      "bytes": 7118
+    },
+    "eval_runtime/SOURCE_MANIFEST.json": {
+      "sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+      "bytes": 1713
+    },
+    "eval_runtime/checked_polar_bicgstab.py": {
+      "sha256": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa",
+      "bytes": 18622
+    },
+    "eval_runtime/ima_mix_norm_polar.py": {
+      "sha256": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93",
+      "bytes": 4412
+    },
+    "eval_runtime/original_source_manifest.json": {
+      "sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+      "bytes": 8254
+    },
+    "eval_runtime/reference_entry.py": {
+      "sha256": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070",
+      "bytes": 42124
+    },
+    "eval_runtime/utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "eval_runtime/utils/operators_polar.py": {
+      "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+      "bytes": 3755
+    },
+    "eval_runtime/utils/tools_polar.py": {
+      "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+      "bytes": 5566
+    },
+    "eval_runtime/utils/util.py": {
+      "sha256": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f",
+      "bytes": 5783
+    },
+    "fast_polar_norm.py": {
+      "sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+      "bytes": 9314
+    },
+    "inputs/interface_D1.npy": {
+      "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+      "bytes": 80128
+    },
+    "inputs/interface_D2.npy": {
+      "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e",
+      "bytes": 80128
+    },
+    "inputs/sobolev_D1.npy": {
+      "sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+      "bytes": 80128
+    },
+    "inputs/sobolev_D2.npy": {
+      "sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef",
+      "bytes": 80128
+    },
+    "original/operators_polar.py": {
+      "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+      "bytes": 3755
+    },
+    "original/tools_polar.py": {
+      "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+      "bytes": 5566
+    },
+    "return_inventory.py": {
+      "sha256": "0396f4e0e5b9935d6f24b9d23661060b306e158930991b9f69d15d9c2903e1c4",
+      "bytes": 1361
+    },
+    "run_compatible_rate.py": {
+      "sha256": "b53cb83829d1a55bdd750de029dc08d6970c1d1abbc93c385f47c604251903de",
+      "bytes": 30147
+    },
+    "run_known_solution.py": {
+      "sha256": "f1b1db257e31520fdb2542441196cb54ef996d46dc1a9c4efdde42835eda4609",
+      "bytes": 8290
+    },
+    "run_suite.py": {
+      "sha256": "56e42bd3bf28f5ce5decc0dde8cb96f2e30a09833353328e774ec078129d6d90",
+      "bytes": 10229
+    },
+    "verify_flux.py": {
+      "sha256": "49dee3e23062e2311065abeda1f5d66c08bb00a01e1f697306ccdd7f79c780f1",
+      "bytes": 4444
+    },
+    "verify_known_solution.py": {
+      "sha256": "2f27ef5c505060312560035611ce771cc5d9245d5a97c20df9d2b59bbc3c55d7",
+      "bytes": 5598
+    },
+    "verify_return.py": {
+      "sha256": "8bfc37ec8be57c11e0d31c17e33d5593b06998b5d37e37b3ddaf4d008981b2c6",
+      "bytes": 21160
+    }
+  },
+  "scope": "four independent fixed controls; external independent known gate with exact collected certificate; compatible face adapter only; no optimization or grid variants"
+}

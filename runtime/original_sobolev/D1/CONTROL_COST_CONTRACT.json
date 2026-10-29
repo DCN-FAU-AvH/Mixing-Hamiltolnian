@@ -1,0 +1,69 @@
+{
+  "version": "MATCHED_CONTROL_COST_ONLY_20261010",
+  "lambda": 4e-05,
+  "functional": "C(u)=0.5*dt*sum_n(u_n^T Q u_n); Q=lambda*M; M_ij=integral_Omega(h_i*h_j)",
+  "coordinate_gradient": "dt*Q*u_n",
+  "time_L2_gradient": "Q*u_n",
+  "C1_C2": {
+    "M": [
+      [
+        0.25,
+        0.0
+      ],
+      [
+        0.0,
+        0.25
+      ]
+    ],
+    "Q": [
+      [
+        1e-05,
+        0.0
+      ],
+      [
+        0.0,
+        1e-05
+      ]
+    ],
+    "dt": 0.001,
+    "T": 1.0,
+    "control_intervals": 1000,
+    "source": "Prior authorized analytical cellular Gram M=I/4; c1_sobolev_cost_only_20261004/independent_scope_audit.md"
+  },
+  "D1_D2": {
+    "M": [
+      [
+        0.018571684808005487,
+        0.00024580972888198384
+      ],
+      [
+        0.00024580972888198384,
+        1.1271838936718608e-05
+      ]
+    ],
+    "Q": [
+      [
+        7.428673923202195e-07,
+        9.832389155279354e-09
+      ],
+      [
+        9.832389155279354e-09,
+        4.5087355746874435e-10
+      ]
+    ],
+    "dt": 0.001,
+    "T": 5.0,
+    "control_intervals": 5000,
+    "radius": 0.5,
+    "vbar": 2.59807,
+    "radius_scale": 1.0,
+    "source": "ARCHIVED_MACHINE_PATH",
+    "source_sha256": "ce47bd966fbc750d3637a3902db34ab95ceaaac4a3ce51d5914616a3c1cf0d77",
+    "reuse": "COPY stored default96 M and Q exactly; no quadrature, refinement, recomputation or numerical checking in this rerun"
+  },
+  "terminal_functionals": "Preserve each original terminal functional: Sobolev 0.5*original mixnorm^2; interface -original length. Match CONTROL regularization and corresponding derivative only.",
+  "preserve": "All original solvers/caps/tolerances/state/adjoint/optimization/stops/history/report remain; no extra numerical computation or runtime auditing.",
+  "authorization": "human_authority.json",
+  "main_thread_id": "01a0dc72-ff46-7ca1-8c61-b0c287effc58",
+  "interface_thread_id": "01a124aa-d569-71b3-9feb-b6fc3de03c5f"
+}

@@ -1,0 +1,296 @@
+{
+  "status": "PASS",
+  "command_plans": [
+    {
+      "case": "C1",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_interface/C1/run_optimize.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_interval_1849000/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/cartesian/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/cartesian/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "sobolev",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_sobolev/C1/run_original_sobolev.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_interface/C2/run_optimize.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_interval_1849000/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/cartesian/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/cartesian/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "sobolev",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_sobolev/C2/run_original_sobolev.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "C2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/cartesian_sobolev_1848681/run_refinement.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_interface/D1/run_optimize.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/polar_compatible_flux_1848984/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "sobolev",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_sobolev/D1/main.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/polar_compatible_flux_1848984/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D1",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_interface/D2/run_optimize.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/polar_compatible_flux_1848984/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "sobolev",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/original_sobolev/D2/main.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/polar_compatible_flux_1848984/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "dt_half",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "D2",
+      "method": "sobolev",
+      "task": "evaluate",
+      "variant": "grid1000",
+      "entrypoint": "runtime/final_transport/final_refinements_1851076/polar/run_compatible_rate.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "N2",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/historical_N2/run_optimized_interface.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "N2",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_interval_1849000/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "N4",
+      "method": "interface",
+      "task": "optimize",
+      "variant": "base",
+      "entrypoint": "runtime/historical_N4/run_n4.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    },
+    {
+      "case": "N4",
+      "method": "interface",
+      "task": "evaluate",
+      "variant": "base",
+      "entrypoint": "runtime/final_transport/cartesian_interval_1849000/run_interval_control.py",
+      "status": "PASS_LOCAL_SOURCE_AND_INPUT_PLAN"
+    }
+  ],
+  "direct_cli_dry_runs": 9,
+  "working_directory": "independent of repository location",
+  "GPU_or_PDE_runs": 0
+}

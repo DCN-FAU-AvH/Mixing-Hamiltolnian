@@ -1,0 +1,169 @@
+{
+  "status": "PASS_SAVED_DATA_AND_PACKAGE_IDENTITY",
+  "files_verified": 1195,
+  "array_members_verified": 668,
+  "python_files_parsed": 507,
+  "complete_final_curves": 26,
+  "fit_checks": [
+    {
+      "id": "polar_interface_D1",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_interface_D2",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 5.551115123125783e-17,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D1",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D2",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 5.551115123125783e-17,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C1",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C2",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC1_base500",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC1_dt_half",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC1_grid1000",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC2_base500",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC2_dt_half",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 2.220446049250313e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_SobC2_grid1000",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 2.220446049250313e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_interface_D1_dt_half",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 5.551115123125783e-17,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_interface_D1_grid1000",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_interface_D2_dt_half",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_interface_D2_grid1000",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D1_dt_half",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D1_grid1000",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 5.551115123125783e-17,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D2_dt_half",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 5.551115123125783e-17,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "polar_sobolev_D2_grid1000",
+      "samples": 5001,
+      "rate_difference_from_archived_fit": 1.1102230246251565e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C1_dt_half",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C1_grid1000",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C2_dt_half",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 2.220446049250313e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "cartesian_C2_grid1000",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 0.0,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "historical_N2",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 4.440892098500626e-16,
+      "terminal_difference": 0.0
+    },
+    {
+      "id": "historical_N4",
+      "samples": 1001,
+      "rate_difference_from_archived_fit": 8.881784197001252e-16,
+      "terminal_difference": 0.0
+    }
+  ],
+  "gradient_protocol_failures_retained": true,
+  "numerical_execution": false,
+  "GPU_execution_tested": false,
+  "scope": "File/array identities, syntax, complete saved time axes and fit reconstruction; not independent PDE solves or GPU runtime certification."
+}

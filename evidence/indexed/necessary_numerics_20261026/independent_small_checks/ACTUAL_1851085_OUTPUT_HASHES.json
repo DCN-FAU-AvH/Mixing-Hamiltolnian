@@ -1,0 +1,17 @@
+{
+  "job": "1851085",
+  "scientific_verdict_unchanged": "initial1of3_final3of3_overall_not_passed",
+  "files": {
+    "actual_1851085_all_pairs.tsv": "569ec6e6fc8e428b31f756dc4ad869d1a0f62ba6674dc088831385378c72f210",
+    "actual_1851085_independent.json": "41dc4f4a70bdc416ac513b8e39073e2cd2429a394e38fbe6a9bfd2b28dbb146c",
+    "actual_1851085_independent_review.md": "58e4e6fa282d06fcf9861bed7a05a145a8e249bf5d2c015bc0cd0f91d0d6d566",
+    "actual_1851085_input_quantization.json": "f047d988d0ad07a16d2346a6932fd4dcf384c8374bcdca052a86a80f94db4333",
+    "actual_1851085_input_quantization_all_pairs.tsv": "0ffd5d5d7fabe1d1e108066897fa72b9b811cd0c0e276a61766e0b83a6ea989a",
+    "actual_1851085_input_quantization_review.md": "4b836eefa83d9cd71f586f78664c19e8ea568bc982fed10f9ab08878aa41e60d",
+    "c1_actual_perturbation_diagnosis.py": "3157c80fea598b923da38596b1772ca4842414212faad545922847ef30e21c1a",
+    "check_c1_full_actual.py": "d881a5e3b17ea1f542db758717b1e4339bb43d079ba3ba572aca9c9ed7039cdd",
+    "check_full_base_extended.py": "12aa9fd942ae39d9a8f07559a85bba7edf103806b6f822fff2439674f492b36f",
+    "summarize_c1_full_actual.py": "313b8baefd65313f590f83112491f23c80c85236e7f6822bf6cc9a7e3cf12e3d",
+    "summarize_c1_input_quantization.py": "4d9456067e1ba56f65a64b73906f99b1d07d5155c9b7aff0f273c3ee41bb70a7"
+  }
+}

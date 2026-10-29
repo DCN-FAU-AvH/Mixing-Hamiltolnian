@@ -1,0 +1,72 @@
+{
+  "case": "C2",
+  "algorithm": "ORIGINAL_FONCs_CONTROL_COST_ONLY",
+  "status": "ORIGINAL_OBJECTIVE_CHANGE_STOP",
+  "completed": false,
+  "optimizer_wall_seconds": 14202.632825850043,
+  "optimizer_time_scope": "Original loop only; setup and final report excluded",
+  "final_iteration": 2,
+  "final_objective": 0.0009874516415385674,
+  "original_change": 0.0,
+  "example": "example1",
+  "initial": "init2",
+  "active_basis": null,
+  "gamma1": 1e-05,
+  "gamma2": 1e-05,
+  "L": 1.0,
+  "N": 500,
+  "T": 1.0,
+  "M_t": 1000,
+  "M_v": 1000,
+  "projection_cg": {
+    "tolerance": 1e-12,
+    "max_iterations": 500
+  },
+  "norm_cg": {
+    "tolerance": 1e-06,
+    "max_iterations": 1000
+  },
+  "gmres": {
+    "tolerance": 1e-12,
+    "max_iterations": 2000,
+    "restart": 40
+  },
+  "gpu": "NVIDIA A100-SXM4-40GB",
+  "slurm_job_id": "1836359",
+  "added_runtime_residual_guards": false,
+  "recovery_checkpoints": false,
+  "numerical_stationarity_claimed": false,
+  "decay_rates": {
+    "half_primary": {
+      "window": [
+        0.5,
+        1.0
+      ],
+      "first_index": 500,
+      "samples": 501,
+      "saved_norm_dtype": "float32",
+      "method": "scipy.stats.linregress(time, log(norm))",
+      "decay_rate": 1.3737662176675554,
+      "r_squared": 0.4862069076795285,
+      "status": "DEFINED",
+      "slope": -1.3737662176675554,
+      "intercept": -1.538965974719304
+    },
+    "full_auxiliary": {
+      "window": [
+        0.0,
+        1.0
+      ],
+      "first_index": 0,
+      "samples": 1001,
+      "saved_norm_dtype": "float32",
+      "method": "scipy.stats.linregress(time, log(norm))",
+      "decay_rate": 1.807976281642843,
+      "r_squared": 0.9084293053082595,
+      "status": "DEFINED",
+      "slope": -1.807976281642843,
+      "intercept": -1.1903919994831438
+    }
+  },
+  "history_norm_wall_seconds": 275.36592570738867
+}

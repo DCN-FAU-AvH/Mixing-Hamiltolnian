@@ -1,0 +1,31 @@
+{
+  "slurm_job_id": "1851076",
+  "wrapper_sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+  "files": {
+    "actual_A1.npz": "465492629ed5a12629dce94046a3c55ab8004ef5d5e2d974332829f72f45e4ac",
+    "actual_A2.npz": "05a947423d7b8afde2d77e6f4a7fd275debb3734356084a432d39a34e6e07261",
+    "actual_norm_operator.npz": "76dc2c6ba193fafa411c6baed4edb844d122b6f6024a39e74f83f6c707c96adc",
+    "cn_equation_01000_00.npz": "298c2688922f0a94740ce7324e57c50102d2ade04f51b4bf68b3f4aa6739a399",
+    "cn_equation_02000_00.npz": "f760bd934a6dddd41276050cc6f3c3800f875408c662afb70d8e48cada4517d8",
+    "cn_equation_03000_00.npz": "2fbcebb99f17951daa886dc59f33680a88578bde14098c26002377c84f42bed3",
+    "cn_equation_04000_00.npz": "11e1bbd94194e7fc20547f3ac89f2751a3640ceb2b18aa3ec892385ce878b8e3",
+    "cn_equation_05000_00.npz": "682270a0d40c87a08cacbeef84439fc33e76f10da7b1ad33bc4fbcb520536777",
+    "cn_restart_03446_00_00.npz": "7e8170745e7b4bdb4332d062977071e0694996374a6e93c3ebc1dfa125672a1d",
+    "cn_restart_03446_00_01.npz": "dee3be3d639ff673b793d36f0fc9dcfb913817fe76adc9c75cdaa28c5061c284",
+    "complete_history.npz": "3a7acfdcd4a552986339b9bf185ad78e1454ebdd7b502bba85c88f4236dec49f",
+    "curve_partial.npz": "3a7acfdcd4a552986339b9bf185ad78e1454ebdd7b502bba85c88f4236dec49f",
+    "evaluation_source_manifest.json": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+    "grid_and_controls.npz": "bc324e57b1e2249839ecd584ca5d90902ae690fc545eae3bdeb37ab4471666d8",
+    "norm_solves.jsonl": "0d73d1d28044fd14805aa9dfe94f3551a4305489c7a2ed5afadc18a6c2165aee",
+    "snapshot_00000.npz": "5a909e3035e4a21a8c6e797723aaf5560fc1495486ff3d10049826aa8e9d4cc4",
+    "snapshot_01000.npz": "be217ffc34d32c8af7936dcb64b7836fb5fb66497e0953fd41b952d7eaed0504",
+    "snapshot_02000.npz": "7db97b777ebff7d14ee5f17ebd18cac1c6f94697e605ba6e0f3f7a381c84d6fa",
+    "snapshot_03000.npz": "ed10ab38f7263de22c8d3c8b0efe7354ec34ded89b530430ebddc11f3c222ef1",
+    "snapshot_04000.npz": "551c6c5996ed2a099c7bd9b84da045477ba2d46829fc9c8711b1c0eef25be126",
+    "snapshot_05000.npz": "7f6a04686a19353405bd4cfb8b85a66f383625578c91719bd06a066bef016bbd",
+    "summary.json": "0a84f1d78f28bb1507d08c272b21206cbff7fd9921215419ac757f19152b3e69",
+    "transport_solves.jsonl": "f17e1797b5795bb45f4f47a82c8806aa8a5ae1fca4a439a2ea1136188f4ea47e",
+    "vertex_flux_basis1.npz": "446f2f9796f399cc90a9aca7d5a5cb301f492d0e6d685e847e30314093a32d1c",
+    "vertex_flux_basis2.npz": "149d6ea4dcd04c633a11f888d482d4e70db719e2e9aaf305790dccf8932fe743"
+  }
+}

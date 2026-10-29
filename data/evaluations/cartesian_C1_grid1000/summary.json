@@ -1,0 +1,785 @@
+{
+  "schema": "cartesian_interval_control_v1",
+  "status": "COMPLETE_VERIFIED",
+  "case": "C1",
+  "grid": 1000,
+  "time_factor": 1,
+  "mode": "run",
+  "steps": 1000,
+  "T": 1.0,
+  "snapshot_indices": [
+    0,
+    200,
+    400,
+    600,
+    800,
+    1000
+  ],
+  "failures": [],
+  "rate_full_window": 2.4134430296145304,
+  "slurm_job_id": "1851076",
+  "control_time_map": "Exact pinned IF raw row u[n] throughout original macro interval n and all CFL/CN substeps; no adjacent averaging",
+  "initial_scalar": "analytic tanh((Yc-.5)/.01), original 4-node cell-center arithmetic",
+  "solver_tolerances": {
+    "projection": 1e-12,
+    "transport": 1e-12,
+    "norm": 1e-08
+  },
+  "science_status": "FINAL_OPERATOR_FIXED_CONTROL_SENSITIVITY_ONLY",
+  "no_optimizer_or_adjoint": true,
+  "source_closure": {
+    "manifest_sha256": "d9b91f1d2f840fcb0956514ee7e473b392f96e6ebf0cddf23ca5877cbedb84d1",
+    "files": {
+      "INITIAL_CONTROL_BINDINGS_1848962.json": {
+        "sha256": "d53ee63207c02ca3dd73a5ea723c748793beabc543b1567122c0e554443dabb6",
+        "bytes": 48723
+      },
+      "README.md": {
+        "sha256": "7060d8a0772e740634f6141f49a7de22895cda11cce4a3832c117478e0be3e2f",
+        "bytes": 3985
+      },
+      "REUSE_QUALIFICATION.json": {
+        "sha256": "b9fc5ea6bfb4fa986c68ea8101ca29afd33de6582cba41c316d759619b6339e9",
+        "bytes": 5370
+      },
+      "RUN_MATRIX.json": {
+        "sha256": "29fdca01648a04b94b6ec73031a21fbca04a36b5c4008eb04045ae6499f503cf",
+        "bytes": 12312
+      },
+      "SOFTWARE_QUALIFICATION.json": {
+        "sha256": "9a964fba2758db8d3481606aaf2bab9bba9d235eea9d6772fe4abec4a14849e6",
+        "bytes": 28838
+      },
+      "SOURCE_ORIGINS.json": {
+        "sha256": "b019419a1078623a722b5e1a82aceb2fcb7764447225c1e0b629140d799b6c1f",
+        "bytes": 32325
+      },
+      "TRANSFORMS.json": {
+        "sha256": "8e99bf92bdf931f729c0946e00ded31caef64c180fdd91773d18403ef1e3fe2c",
+        "bytes": 5161
+      },
+      "cartesian/INPUTS.json": {
+        "sha256": "69dafe4d745424340c28eb3038de94dc72eac59a1e71210c5dfe6e8d797ad20d",
+        "bytes": 5550
+      },
+      "cartesian/final_common.py": {
+        "sha256": "eef56f5017a354e1c7ca1f9acc13a279ede19b0da88ccf2d42cd1d299f3a1f33",
+        "bytes": 2272
+      },
+      "cartesian/inputs/C1/control.npz": {
+        "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+        "bytes": 16268
+      },
+      "cartesian/inputs/C2/control.npz": {
+        "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+        "bytes": 16268
+      },
+      "cartesian/inputs/initial_C1/control.npz": {
+        "sha256": "b37c5f1fd5f216332b41aedfd69f7d6d34be06edb3f3941d60c03e67e21cde84",
+        "bytes": 49060
+      },
+      "cartesian/inputs/initial_C1/source_summary.json": {
+        "sha256": "26cd8a6117ee8ed2942438aad5c00938c9c10941b6e4c413bbc21635d10db625",
+        "bytes": 164879
+      },
+      "cartesian/inputs/initial_C2/control.npz": {
+        "sha256": "e45fc727f7854ac661ed12a3a42decb8b6dc52beb7c6df776f4cfc25deb8f68f",
+        "bytes": 49060
+      },
+      "cartesian/inputs/initial_C2/source_summary.json": {
+        "sha256": "8a5642eb2ca64b94a2d6d14320903b7166e14bc5bc707609371b2e19eb57640d",
+        "bytes": 168624
+      },
+      "cartesian/run_interval_control.py": {
+        "sha256": "0ed355b2ac6a54f364a0544964107f064645bdc7ff9e500639af33413b85ab8c",
+        "bytes": 10136
+      },
+      "cartesian/supplement_guard.py": {
+        "sha256": "6b255eee9323ac3505fefdcbb491f081cb1f07ba463ec4c20492aa53a15126ba",
+        "bytes": 137
+      },
+      "polar/INPUTS.json": {
+        "sha256": "df0bb2b85149eca3172e4e24989ff367fe549c02e6ea44e36d9079b52ab53fd3",
+        "bytes": 7105
+      },
+      "polar/SOURCE_MANIFEST.json": {
+        "sha256": "997c6714ad77d718740e2e3af0e46669213c8b83864951e5ae8e1d4af44616c4",
+        "bytes": 3990
+      },
+      "polar/TRANSFORM_MANIFEST.json": {
+        "sha256": "d9d713bd93882ed787ba40382c03c11f61ef0094f15453a32d4c13ce5f0b92cd",
+        "bytes": 1981
+      },
+      "polar/compatible_polar_flux.py": {
+        "sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+        "bytes": 7521
+      },
+      "polar/eval_runtime/SOURCE_MANIFEST.json": {
+        "sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+        "bytes": 1713
+      },
+      "polar/eval_runtime/checked_polar_bicgstab.py": {
+        "sha256": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa",
+        "bytes": 18622
+      },
+      "polar/eval_runtime/ima_mix_norm_polar.py": {
+        "sha256": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93",
+        "bytes": 4412
+      },
+      "polar/eval_runtime/original_source_manifest.json": {
+        "sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+        "bytes": 8254
+      },
+      "polar/eval_runtime/reference_entry.py": {
+        "sha256": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070",
+        "bytes": 42124
+      },
+      "polar/eval_runtime/utils/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "polar/eval_runtime/utils/operators_polar.py": {
+        "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+        "bytes": 3755
+      },
+      "polar/eval_runtime/utils/tools_polar.py": {
+        "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+        "bytes": 5566
+      },
+      "polar/eval_runtime/utils/util.py": {
+        "sha256": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f",
+        "bytes": 5783
+      },
+      "polar/fast_polar_norm.py": {
+        "sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+        "bytes": 9314
+      },
+      "polar/inputs/initial_D1/control.npz": {
+        "sha256": "88f8f9227f70dfde9c519bc574fc8a25b17f00b311e9929a1b46f0d35fdb8abd",
+        "bytes": 241060
+      },
+      "polar/inputs/initial_D1/source_summary.json": {
+        "sha256": "c7022c30bf8bcd3a5cb5a0455b436e9050371b98ec6ab6d7e64e1004dec41c2d",
+        "bytes": 157932
+      },
+      "polar/inputs/initial_D2/control.npz": {
+        "sha256": "21e1e98f095b445ecc9929c30ff47cf1656c32ebe052e47edb1aa358d63c2bc6",
+        "bytes": 241060
+      },
+      "polar/inputs/initial_D2/source_summary.json": {
+        "sha256": "83370a004da92b983451aaefed1db53c5a3bb618eacbf96e9ba04721976f9c81",
+        "bytes": 128687
+      },
+      "polar/inputs/interface_D1.npy": {
+        "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+        "bytes": 80128
+      },
+      "polar/inputs/interface_D2.npy": {
+        "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e",
+        "bytes": 80128
+      },
+      "polar/inputs/sobolev_D1.npy": {
+        "sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+        "bytes": 80128
+      },
+      "polar/inputs/sobolev_D2.npy": {
+        "sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef",
+        "bytes": 80128
+      },
+      "polar/return_inventory.py": {
+        "sha256": "0396f4e0e5b9935d6f24b9d23661060b306e158930991b9f69d15d9c2903e1c4",
+        "bytes": 1361
+      },
+      "polar/run_compatible_rate.py": {
+        "sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+        "bytes": 30553
+      },
+      "polar/run_known_solution.py": {
+        "sha256": "f1b1db257e31520fdb2542441196cb54ef996d46dc1a9c4efdde42835eda4609",
+        "bytes": 8290
+      },
+      "polar/supplement_guard.py": {
+        "sha256": "6b255eee9323ac3505fefdcbb491f081cb1f07ba463ec4c20492aa53a15126ba",
+        "bytes": 137
+      },
+      "polar/verify_known_solution.py": {
+        "sha256": "2f27ef5c505060312560035611ce771cc5d9245d5a97c20df9d2b59bbc3c55d7",
+        "bytes": 5598
+      },
+      "reuse/cartesian_C1/curve.npz": {
+        "sha256": "a634cd3501adeadec1da131b8f375b6d0a2ad84c5e8e61c1030c4e0839e2bca6",
+        "bytes": 49536
+      },
+      "reuse/cartesian_C1/summary.json": {
+        "sha256": "2801aa8033f3018364990afe71efe527c77614b5b2bf3f5a47da945c2305e9d3",
+        "bytes": 15048
+      },
+      "reuse/cartesian_C2/curve.npz": {
+        "sha256": "d9d62bddb4e71b0443b7fbd5196c2682755fdad3626791e46d90a0de04d7b99a",
+        "bytes": 49536
+      },
+      "reuse/cartesian_C2/summary.json": {
+        "sha256": "9b28d237e103745693d0ab4b47d5e3c07ddb89a62a189525215f2c756fb32e9b",
+        "bytes": 15049
+      },
+      "reuse/cartesian_SobC1_base500/curve.npz": {
+        "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC1_base500/summary.json": {
+        "sha256": "e8f9aa41e144aa41899506bacbc41489674293b66d47178553ae2ab1d49876aa",
+        "bytes": 12938
+      },
+      "reuse/cartesian_SobC1_dt_half/curve.npz": {
+        "sha256": "91bbe169448fcb0611a507371577c178bb760dcb17e897622a2a3e575a05ea3d",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC1_dt_half/summary.json": {
+        "sha256": "6f2a8549c28b9f0d407d9ae03b3a4579fb30d4714def307822505601a3862d47",
+        "bytes": 15263
+      },
+      "reuse/cartesian_SobC1_grid1000/curve.npz": {
+        "sha256": "9d5452f6dd77d10f2c9b63006e0ab5321379400025d7eeeacec85d157b863f44",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC1_grid1000/summary.json": {
+        "sha256": "43bff4f2a53ee550000e141360b7f99a0ab752c08ab38d7bc3ef973ee0cb1192",
+        "bytes": 15265
+      },
+      "reuse/cartesian_SobC2_base500/curve.npz": {
+        "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC2_base500/summary.json": {
+        "sha256": "1fabf10c1398303ca32ddcd8077a22a8ee8ed94863965446bd5f1b09ed406f3a",
+        "bytes": 12942
+      },
+      "reuse/cartesian_SobC2_dt_half/curve.npz": {
+        "sha256": "d3d944527c291cc0fe8e842fd957b0abee4bef37895a3ed5e655df67c7fc62e6",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC2_dt_half/summary.json": {
+        "sha256": "a7ca1530dad63d7b7087dc12b2ffe5d0a2a98413fc91103217a04540fbd799f9",
+        "bytes": 15272
+      },
+      "reuse/cartesian_SobC2_grid1000/curve.npz": {
+        "sha256": "9a4413725ed05d6c88549ee2df43e468ab14c39d712c5f9bbe219de176b42294",
+        "bytes": 49536
+      },
+      "reuse/cartesian_SobC2_grid1000/summary.json": {
+        "sha256": "06cfa40cd2f386cff245646957fda6a016287e03b851a07786235f3628e594ee",
+        "bytes": 15268
+      },
+      "reuse/polar_interface_D1/complete_history.npz": {
+        "sha256": "0ded45baac2f94c6eda4544b42f33f433773934d90e5212f47e016095b805521",
+        "bytes": 287143
+      },
+      "reuse/polar_interface_D1/summary.json": {
+        "sha256": "cd25d11cb0400b08619190977253979bd063b770b08dd39f155f7070277b62fe",
+        "bytes": 5097
+      },
+      "reuse/polar_interface_D2/complete_history.npz": {
+        "sha256": "f19b87806e6135d162eb6c233d0d4ab038a13f15931e817620f7cda6a308f7f1",
+        "bytes": 287143
+      },
+      "reuse/polar_interface_D2/summary.json": {
+        "sha256": "a0fb3001dc42c58d8a94f388b6904672b49c868af4a06b481bfc388901474d15",
+        "bytes": 5095
+      },
+      "reuse/polar_sobolev_D1/complete_history.npz": {
+        "sha256": "cf0310d18ffb70c4f358cde5ef23c32b20a5cc74c9a17a7182aad7f8b80085a1",
+        "bytes": 287143
+      },
+      "reuse/polar_sobolev_D1/summary.json": {
+        "sha256": "92e0aeec9a51a51558693663a864b51dda6446709b04d8f50903d3f42c5a2527",
+        "bytes": 5094
+      },
+      "reuse/polar_sobolev_D2/complete_history.npz": {
+        "sha256": "c9218bb7f7faa46525f9e632e1bfcd34bbbac710a827e53c9a4a28720ca8294a",
+        "bytes": 287143
+      },
+      "reuse/polar_sobolev_D2/summary.json": {
+        "sha256": "6ffb9ed2d796f450b32d126ce46b0f4d5057f46cb67cbea3ab2e3b206ac33c0b",
+        "bytes": 5094
+      },
+      "run_final_transport.py": {
+        "sha256": "8d514c69ce623c519757fd5d42df0966d8a963004039184196f746e375dcf212",
+        "bytes": 8511
+      },
+      "selfcheck.py": {
+        "sha256": "311d7211f1046f5008ed069b43ec88c48fc4f79b931f0fc1ef3a819fd3ce3558",
+        "bytes": 8102
+      },
+      "transport_guard.py": {
+        "sha256": "8e64b554f7e948e407dfc4c89013ce09915592aa70b33360c9de090abce1faf8",
+        "bytes": 1827
+      },
+      "vendor/cartesian/INPUTS.json": {
+        "sha256": "eefa2304676fd142d6e1bff0ef65872fb411e857bb8f82db10a7de822277624e",
+        "bytes": 6776
+      },
+      "vendor/cartesian/README.md": {
+        "sha256": "fe451e9d622b5734559dd6158ef6aa57ad8607e0fe2975d12835c7a03c3e0e0e",
+        "bytes": 4885
+      },
+      "vendor/cartesian/SOFTWARE_QUALIFICATION.json": {
+        "sha256": "17e59e6c5128a9739f2b289d86ba615994c3a6bc9a930aadd2e706e72002f508",
+        "bytes": 7489
+      },
+      "vendor/cartesian/SOURCE_ORIGINS.json": {
+        "sha256": "5a781f5db3d0be6283e469bf029434f9114d8ea4a62c53229f7f7f1fc1ba6d39",
+        "bytes": 21101
+      },
+      "vendor/cartesian/SOURCE_PINS.json": {
+        "sha256": "0d8ce25cfe2a566e9cf5cad8573fd5e1b567335dc5a88329c3ff4de3c239ba56",
+        "bytes": 8133
+      },
+      "vendor/cartesian/advance_dispatch.diff": {
+        "sha256": "e52076368019adb264b3b9479a0cd7d548bf7cc6f3b0adfb3817897d1df317ad",
+        "bytes": 530
+      },
+      "vendor/cartesian/baselines/C1/bound_control.npz": {
+        "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+        "bytes": 16268
+      },
+      "vendor/cartesian/baselines/C1/curve.npz": {
+        "sha256": "c4856a298431dfb556b1f3094468d8a056f91183dcb33a8853b699282139d09b",
+        "bytes": 49536
+      },
+      "vendor/cartesian/baselines/C1/summary.json": {
+        "sha256": "0f90efa3c5bb38468e8abe6cb0d1f47b6bfce845c85713dc705e506b8d10e5ba",
+        "bytes": 10931
+      },
+      "vendor/cartesian/baselines/C2/bound_control.npz": {
+        "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+        "bytes": 16268
+      },
+      "vendor/cartesian/baselines/C2/curve.npz": {
+        "sha256": "57b337490adaacfa25551f0de7ec3308ba63d081bac84758665fedc059ce7fbf",
+        "bytes": 49536
+      },
+      "vendor/cartesian/baselines/C2/summary.json": {
+        "sha256": "de1d40c42be00c7846d63a6f8fd5a9f3f7cc0d63be419ba382ef030afcb091db",
+        "bytes": 10934
+      },
+      "vendor/cartesian/baselines/N2/bound_control.npz": {
+        "sha256": "318845de704dead9a7ef491d94ade48922f1757bc253bb74d760c85562769073",
+        "bytes": 16268
+      },
+      "vendor/cartesian/baselines/N2/curve.npz": {
+        "sha256": "3d64e70daff16557f3a6033a84c0e052a0ac5d2adb216c344c0848073dce04c5",
+        "bytes": 49536
+      },
+      "vendor/cartesian/baselines/N2/summary.json": {
+        "sha256": "183f1826b63e501ef72f630d7ec318e8c49b6ff689c3d13934a6c3909d420dbe",
+        "bytes": 13211
+      },
+      "vendor/cartesian/baselines/N4/bound_control.npz": {
+        "sha256": "a3ed5e6a7dee1d3cbe69c2eb184418f63d3d91e60584eddc325d5e655fa3c27d",
+        "bytes": 32268
+      },
+      "vendor/cartesian/baselines/N4/curve.npz": {
+        "sha256": "f11b81fe712d78474bf8f1b4866d07ef2ded4c973a197011ff037de83c9216d9",
+        "bytes": 49536
+      },
+      "vendor/cartesian/baselines/N4/summary.json": {
+        "sha256": "6fc1fb2eec972709045c5acbdea0b642306e668ca3a421d8d05476bbd9b4146f",
+        "bytes": 12751
+      },
+      "vendor/cartesian/check_interval_control.py": {
+        "sha256": "e7f6a0d953969abb902216b1802776d5e6dbe6c917dc196e8035a81c164d4126",
+        "bytes": 8630
+      },
+      "vendor/cartesian/interval_common.py": {
+        "sha256": "0794fae5f14c3459f198e24ee63e3d36149aa164f45d3159fca9baad9b25077d",
+        "bytes": 4924
+      },
+      "vendor/cartesian/interval_transport.py": {
+        "sha256": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44",
+        "bytes": 4955
+      },
+      "vendor/cartesian/marker_reference/C1_cached_marker.py": {
+        "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+        "bytes": 5263
+      },
+      "vendor/cartesian/marker_reference/C2_cached_marker.py": {
+        "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+        "bytes": 5263
+      },
+      "vendor/cartesian/marker_reference/N2_cached_marker.py": {
+        "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+        "bytes": 5263
+      },
+      "vendor/cartesian/marker_reference/N4_cached_marker.py": {
+        "sha256": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a",
+        "bytes": 5299
+      },
+      "vendor/cartesian/marker_reference/N4_fused_n4_marker.py": {
+        "sha256": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3",
+        "bytes": 7929
+      },
+      "vendor/cartesian/marker_reference/N4_graph_cached_marker.py": {
+        "sha256": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef",
+        "bytes": 2529
+      },
+      "vendor/cartesian/old_baseline_audit.json": {
+        "sha256": "dfcaba0983ec9c0def01b563c6d917bb8ca105268235928a5b7a1035f23066d3",
+        "bytes": 35836
+      },
+      "vendor/cartesian/reference/ADAPTER_TRANSFORMS.json": {
+        "sha256": "c0100113ec6ae44080e948e93c74f690eddaab7eb962ababa3eb449c796cca46",
+        "bytes": 1556
+      },
+      "vendor/cartesian/reference/CPU_QUALIFICATION.json": {
+        "sha256": "8fb24822c9e094bdb81a910f9a5a6da1383770bef632c184fc13fea228e816f2",
+        "bytes": 5511
+      },
+      "vendor/cartesian/reference/INPUTS.json": {
+        "sha256": "26ee113ce58508d16bfa8ae431b9a1037c2fdc9de113bcf4aaab14dd836ba4d1",
+        "bytes": 13145
+      },
+      "vendor/cartesian/reference/PREDECLARED_PROTOCOL.json": {
+        "sha256": "3e61f0ba66c0ef782f06c9d35898e6f22e22cc29e4d96acd88a476f5360685c0",
+        "bytes": 1506
+      },
+      "vendor/cartesian/reference/README.md": {
+        "sha256": "9acb8cc22ae826f67a26432a7de342217f9ac19716b27b9cd4a536b793713ad5",
+        "bytes": 8199
+      },
+      "vendor/cartesian/reference/SCHEDULER_QUALIFICATION.json": {
+        "sha256": "5b271561adb2ffad214320427d4ad4281794b9db84697271bbe03511d67301d4",
+        "bytes": 2237
+      },
+      "vendor/cartesian/reference/SOURCE_PINS.json": {
+        "sha256": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "bytes": 4543
+      },
+      "vendor/cartesian/reference/check_refinement.py": {
+        "sha256": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc",
+        "bytes": 9707
+      },
+      "vendor/cartesian/reference/checked_cartesian_transport.py": {
+        "sha256": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+        "bytes": 10135
+      },
+      "vendor/cartesian/reference/fast_cartesian_norm.py": {
+        "sha256": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+        "bytes": 4505
+      },
+      "vendor/cartesian/reference/historical_provenance/N2_source_freeze.json": {
+        "sha256": "83c6e776f7a0d5691084073fae0e02d4ccbcc0a6712b0dc0e46cc22a669c14c7",
+        "bytes": 3992
+      },
+      "vendor/cartesian/reference/historical_provenance/N4_source_freeze.json": {
+        "sha256": "98b844f94da29e868c6b655f2eda6d1c91b42f20c384326c3475724137e4af9f",
+        "bytes": 3752
+      },
+      "vendor/cartesian/reference/inputs/C1/bound_control.npz": {
+        "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+        "bytes": 16268
+      },
+      "vendor/cartesian/reference/inputs/C1/curve.npz": {
+        "sha256": "c4856a298431dfb556b1f3094468d8a056f91183dcb33a8853b699282139d09b",
+        "bytes": 49536
+      },
+      "vendor/cartesian/reference/inputs/C1/summary.json": {
+        "sha256": "18311bbc7755419d20538460e6b301500e9c14ec714508b8ab1a02df145b15c1",
+        "bytes": 6339
+      },
+      "vendor/cartesian/reference/inputs/C2/bound_control.npz": {
+        "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+        "bytes": 16268
+      },
+      "vendor/cartesian/reference/inputs/C2/curve.npz": {
+        "sha256": "57b337490adaacfa25551f0de7ec3308ba63d081bac84758665fedc059ce7fbf",
+        "bytes": 49536
+      },
+      "vendor/cartesian/reference/inputs/C2/summary.json": {
+        "sha256": "ff0bb43231a0c4f3f313d5e2e497f5379e2d8ee3468dbebec25d206ce535e930",
+        "bytes": 6343
+      },
+      "vendor/cartesian/reference/inputs/N2/bound_control.npz": {
+        "sha256": "4a545d38e98ecd82c06946b41e3dea61c7aed3af16af1f2efbc710e9a5ebacdb",
+        "bytes": 16268
+      },
+      "vendor/cartesian/reference/inputs/N2/curve.npz": {
+        "sha256": "39844edc99036d791d7fd5a6d6ec1b72d8ab9e611dea9e5396541620bf66283b",
+        "bytes": 16520
+      },
+      "vendor/cartesian/reference/inputs/N2/summary.json": {
+        "sha256": "fb85a0da8bea0d8b3d2f9f975f37463979aab948652a6a45f5d6255ec9410cf5",
+        "bytes": 75739
+      },
+      "vendor/cartesian/reference/inputs/N4/bound_control.npz": {
+        "sha256": "209b723dc17a5f4865b24aa0eab91047207b165ccd84946e87e541b0e68031e2",
+        "bytes": 32268
+      },
+      "vendor/cartesian/reference/inputs/N4/curve.npz": {
+        "sha256": "49fe6dccd1ef80c24359586ba682e7148394f1f1d6729e2ebf54cc11cde86b5c",
+        "bytes": 16520
+      },
+      "vendor/cartesian/reference/inputs/N4/summary.json": {
+        "sha256": "92d484a2588b7c2e092ee90bb70b2e15dca265d42de7112ad6f187a2ea91188d",
+        "bytes": 122642
+      },
+      "vendor/cartesian/reference/inputs/SobC1/bound_control.npz": {
+        "sha256": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+        "bytes": 16268
+      },
+      "vendor/cartesian/reference/inputs/SobC1/curve.npz": {
+        "sha256": "69effc706dc13d11bb6116080e8e079536fb8d9ec16ff9fbc904b3f50d835f33",
+        "bytes": 49536
+      },
+      "vendor/cartesian/reference/inputs/SobC1/summary.json": {
+        "sha256": "054688f96fe341a5d9a583f80249616f8c9d6c8137a1c131b89277d87fff6586",
+        "bytes": 8671
+      },
+      "vendor/cartesian/reference/inputs/SobC2/bound_control.npz": {
+        "sha256": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+        "bytes": 16268
+      },
+      "vendor/cartesian/reference/inputs/SobC2/curve.npz": {
+        "sha256": "bb704618c954d7ca3f11dcd3110d0817e72d22ac322540317466fed92cbd4d4c",
+        "bytes": 49536
+      },
+      "vendor/cartesian/reference/inputs/SobC2/summary.json": {
+        "sha256": "62c4d27944fe7cbc5d9757e1b21855f4fbe45c1fa6763a0f6f4c79cbbe31149d",
+        "bytes": 8675
+      },
+      "vendor/cartesian/reference/n4_scalar.py": {
+        "sha256": "d7e8183bd504cbb6215850f2a58c4d2e64cabb36d724b2f1d24bd0574666258a",
+        "bytes": 2887
+      },
+      "vendor/cartesian/reference/original_run_cartesian_rate.py": {
+        "sha256": "c16225325a75199ae3dbf45fdce1ab1f0251473ba2565edda9abc930b2d3e98c",
+        "bytes": 16433
+      },
+      "vendor/cartesian/reference/original_runtime/SOURCE_MANIFEST.json": {
+        "sha256": "b1725e95f40dff1f52bce4132936af1e4b8ebcb62a7a00cad14cce5b50f5937c",
+        "bytes": 1531
+      },
+      "vendor/cartesian/reference/original_runtime/scalar_report.py": {
+        "sha256": "ad0410140ca9242945c3871d8d0da3595779d4a6145b6aec453b92e54d81d7bb",
+        "bytes": 3124
+      },
+      "vendor/cartesian/reference/original_runtime/shared_cartesian/FONC_mixnorm.py": {
+        "sha256": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+        "bytes": 31996
+      },
+      "vendor/cartesian/reference/original_runtime/shared_cartesian/__init__.py": {
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "bytes": 0
+      },
+      "vendor/cartesian/reference/original_runtime/shared_cartesian/mix_norm.py": {
+        "sha256": "6dbae3013c588dfd1e298b7069ee5cd426282ed083f72882fa79ea6ff987e235",
+        "bytes": 2579
+      },
+      "vendor/cartesian/reference/original_runtime/shared_cartesian/tools.py": {
+        "sha256": "55259e7a4d0903708b776a55c1699e651cce34ef910afebe9fef9266e509bed3",
+        "bytes": 6530
+      },
+      "vendor/cartesian/reference/refinement_common.py": {
+        "sha256": "bac0f46d22730b31b216cbf114ed69ce99494a68193d4482eacb9b237e477e27",
+        "bytes": 4794
+      },
+      "vendor/cartesian/reference/refinement_transport.py": {
+        "sha256": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca",
+        "bytes": 6651
+      },
+      "vendor/cartesian/reference/run_refinement.py": {
+        "sha256": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135",
+        "bytes": 15087
+      },
+      "vendor/cartesian/reference/run_suite.py": {
+        "sha256": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3",
+        "bytes": 8504
+      },
+      "vendor/cartesian/reference/test_cartesian_evaluation.py": {
+        "sha256": "fa1fb0a9514f536988fe571334d70f2fbc637bde1da8235a2f7f32ad80a55b41",
+        "bytes": 7434
+      },
+      "vendor/cartesian/reference/test_refinement.py": {
+        "sha256": "19fd8cbc8131f7ce4e73f13cd6785c8864e0f2b0c71ad90f646141d539251977",
+        "bytes": 8069
+      },
+      "vendor/cartesian/reference/test_suite.py": {
+        "sha256": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75",
+        "bytes": 7518
+      },
+      "vendor/cartesian/run_interval_control.py": {
+        "sha256": "079c15afe1bcf6530c141c292d7be5fcbffa633cd164fb95dd6fed9148a94c17",
+        "bytes": 9899
+      },
+      "vendor/cartesian/run_suite.py": {
+        "sha256": "97ffa16c9c33f7a8ba7a59e49689b069aa930e06009b3e362cd38aef5033137b",
+        "bytes": 4611
+      },
+      "vendor/cartesian/selfcheck_dispatch.py": {
+        "sha256": "547aa34082505b20b906d9e53f26ded93890933f569abc89a9288c7f58fc35ab",
+        "bytes": 13255
+      },
+      "verify_return.py": {
+        "sha256": "3eeb597bbdf0fe5c3ccca8bcbabde55a957d5a8315614bb34eae6fcc74bc755f",
+        "bytes": 9979
+      }
+    }
+  },
+  "software_qualification_sha256": "9a964fba2758db8d3481606aaf2bab9bba9d235eea9d6772fe4abec4a14849e6",
+  "expected_slurm_job_id": "1851076",
+  "adapter_reconstruction": {
+    "status": "PASS",
+    "change": "Only vmid adjacent-average expression becomes State._v_center_cell(n); logging indices [n,n]",
+    "reference_advance_ast_sha256": "0aa2cdb46f1e1de845ace0ba57b5e2a5ab215dc4fdc950e4e3cfb06687455f25"
+  },
+  "input": {
+    "case": "C1",
+    "modes": 2,
+    "control": "inputs/C1/control.npz",
+    "curve": "../reuse/cartesian_C1/curve.npz",
+    "summary": "baselines/C1/summary.json",
+    "baseline_kind": "previous_strict_adjacent_average_no_accuracy_target",
+    "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+    "source_directory": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848638/files/outputs/interface_C1",
+    "source_control_provenance": {
+      "kind": "explicit_control",
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "key": "control",
+      "bytes": 49060,
+      "array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "bound_control_file_sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+      "l2": 1.3660194811585298,
+      "max_abs": 1.5154694874342682,
+      "interface_radius": 10.0,
+      "same_control_budget_as_sobolev_claimed": false
+    },
+    "authorized_current_checkpoint": {
+      "path": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/outputs/optimization/latest.npz",
+      "file_sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "array_equal_to_bound_control": true
+    },
+    "old_convention": "0.5*(u[n]+u[min(n+1,999)])",
+    "new_convention": "u[n] throughout macro interval n",
+    "old_convention_evaluation_job": "1848681",
+    "comparison_role": "same-control corrected interval coarse baseline, sensitivity reference only"
+  },
+  "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+  "memory_guard": {
+    "estimated_gpu_bytes": 2136870912,
+    "available_gpu_bytes": 41989767168,
+    "gpu_total_bytes": 42436526080,
+    "estimated_output_bytes": 460435456,
+    "streaming_theta": true,
+    "full_trajectory_allocated": false
+  },
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.8.0+cu128",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "cuda": "12.8"
+  },
+  "baseline_role": "FINAL_OPERATOR_REFINEMENT",
+  "old_curve_comparison": {
+    "role": "CORRECTED_RETURNED_CONTROL_COARSE_REFERENCE",
+    "is_accuracy_target": false,
+    "interpretation": "Same control: grid/time sensitivity. Initial control: initial-vs-returned comparison, not discretization error.",
+    "norm_max_absolute_difference": 0.0006622927929459746,
+    "norm_max_relative_difference": 0.01636490978288537,
+    "endpoint_difference": 0.00046064051873026535,
+    "rate_difference": -0.00812939142102831,
+    "reference_rate": 2.4215724210355587,
+    "reference_final_norm": 0.053246733806950136
+  },
+  "historical_comparison_is_acceptance_truth": false,
+  "full_fit": {
+    "rate": 2.4134430296145304,
+    "slope": -2.4134430296145304,
+    "intercept": -1.4640521929549162,
+    "r_squared": 0.8637634583946603,
+    "samples": 1001,
+    "window": [
+      0.0,
+      1.0
+    ],
+    "discarded_samples": 0
+  },
+  "norm_and_output_seconds": 48.81019738217583,
+  "forward_seconds": 299.5442098713247,
+  "total_gmres_calls": 9291,
+  "mass_max_absolute_drift": 1.0459189070388676e-17,
+  "energy_max_relative_drift": 2.4055700742033713e-10,
+  "verified_norm_samples": 1001,
+  "completed_macrosteps": 1000,
+  "diagnostic_counts": {
+    "projection": 1000,
+    "transport": 9291,
+    "norm": 1001
+  },
+  "diagnostic_failure_counts": {
+    "projection": 0,
+    "transport": 0,
+    "norm": 0
+  },
+  "maximum_relative_true_residual": {
+    "projection": 2.2211457579650868e-13,
+    "transport": 9.968328869801785e-13,
+    "norm": 9.055949690298992e-11
+  },
+  "wall_seconds": 351.7765594639932,
+  "outputs": {
+    "bound_control.npz": {
+      "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+      "bytes": 16268
+    },
+    "curve.npz": {
+      "sha256": "10ecb125f85d28a38422966d6bac806441b697918ce165e51b1d6f711f7a5c13",
+      "bytes": 49536
+    },
+    "frame_00000.npz": {
+      "sha256": "4ea3602bf2b527cfe257bc662d55382819531d065312520993aee57256724099",
+      "bytes": 40002802
+    },
+    "frame_00200.npz": {
+      "sha256": "8947859a64d763ad46834d6b1762bace6238243c433b50131f4272592506eb3a",
+      "bytes": 40002802
+    },
+    "frame_00400.npz": {
+      "sha256": "6da04ba1059c46fee52dbeece99b265385c11647f057466b7e7b421c97592b93",
+      "bytes": 40002802
+    },
+    "frame_00600.npz": {
+      "sha256": "9b1475820bf7c81009b409c2140e813d1ed429c0446d714ed9e347f46442197b",
+      "bytes": 40002802
+    },
+    "frame_00800.npz": {
+      "sha256": "3a7c36c7cd4eb01b23b58d94e618ff65ce5b4a85f4f0ba849856c7d5febcdfdb",
+      "bytes": 40002802
+    },
+    "frame_01000.npz": {
+      "sha256": "9ccd285d2da6e0a4e6303050749cb9329da6d49ae1fcd5b1a1c5022adc860b88",
+      "bytes": 40002802
+    },
+    "historical_reference_curve.npz": {
+      "sha256": "6f0daceb9c7dcd1b129f0c03e60e12f0c63734cdaf236bac226c315365805346",
+      "bytes": 16520
+    },
+    "norm_diagnostics.jsonl": {
+      "sha256": "a109ec1e5fee9e7c2c1963f751e6de816911f95d4b315d662433f5163ecf1707",
+      "bytes": 798184
+    },
+    "progress.json": {
+      "sha256": "e94fcce1d42fec4a7e58c51e610d2ca50170e79721a9f1422ed05e45dec56318",
+      "bytes": 184
+    },
+    "projection_diagnostics.jsonl": {
+      "sha256": "f506341a5b6dacdd54a66ff83acb2ddd640828a2604f7985134f6e298b6016f3",
+      "bytes": 858725
+    },
+    "transport_diagnostics.jsonl": {
+      "sha256": "bd97a2e062cb14d82f8a26afb16e05b2abe1e68252888c6df76e6caae341e4db",
+      "bytes": 5895286
+    }
+  }
+}

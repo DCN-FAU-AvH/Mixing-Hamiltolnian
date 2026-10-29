@@ -1,0 +1,674 @@
+{
+  "schema": "FIXED_CONTROL_DISPLAY_v1",
+  "case": "D1",
+  "status": "COMPLETE_DISPLAY_DATA",
+  "completed": true,
+  "created_utc": "2026-10-24T11:20:12.519438+00:00",
+  "job_id": "1848626",
+  "budget_seconds": 80000.0,
+  "phase": "complete",
+  "phase_timings": {
+    "material_display_seconds": 19.34041015402181,
+    "characteristic_density_seconds": 23.494688495004084
+  },
+  "scope": "200k redistributed material display and 500-grid characteristic samples; no optimizer or FV/norm evaluation",
+  "optimizer_calls": 0,
+  "objective_calls": 0,
+  "adjoint_sweeps": 0,
+  "finite_volume_solves": 0,
+  "mix_norm_calls": 0,
+  "decay_rate_fits": 0,
+  "length_growth_fits": 1,
+  "geometric_convergence_claimed": false,
+  "settings": {
+    "steps": 5000,
+    "dt": 0.001,
+    "T": 5.0,
+    "markers": 200000,
+    "scalar_grid": [
+      500,
+      500
+    ],
+    "midpoint_tolerance": 2e-16,
+    "midpoint_maxiter": 30,
+    "snapshot_indices": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000
+    ],
+    "snapshot_times": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ]
+  },
+  "source_validation": {
+    "manifest_sha256": "78a6d645e20f7dfc4d83a7bc604d622032189c98a43da8ac99eaab915d5fe8ac",
+    "files": {
+      "ORIGINAL_SOURCE_PROVENANCE.json": "ed0ed04ff643c28bce10d1cb29ed382b006c20f155423f92a5bb5aa4c60019a8",
+      "README.md": "7803925797e555bad3495226362618a108aed9775751daedc6d6c6a51739a004",
+      "display_series.py": "6cb91bcf5b326da89862de9a79a0a1dc2fc9426c60e7758a0d9b9f5f2043f854",
+      "provenance/prior_validation.json": "59051b208416ea945ce9db9ed01ef76889e7a9a9dd31811da5ce0a7b58509611",
+      "provenance/replay_lengths.py": "3a02f206072d39842c7a252461597cc24379e43c79f82b903d530e40449b4e06",
+      "provenance/reuse_provenance.json": "8b41926a80486d0f04e7a0cf149e3d409263463bd1a6298bb3ddc397982fa8b2",
+      "provenance/source_freeze.json": "e644eb5e3acb356b99a7de0a4b1cd10c8aafc237dc81810acca3e7bb636e3592",
+      "run_display.py": "89df4fa0bcea1958e6d75afd7be85b5dda5de7278c41e1540b680deafed4d6fc",
+      "runtime/cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+      "runtime/characteristic_density.py": "770cbd7f5e4ca9ffa6a8b53ef9782734fc3515532eb77c4981605fe75ebcc810",
+      "runtime/fused_marker.py": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+      "runtime/fused_polar_marker.py": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+      "runtime/graph_cached_marker.py": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+      "runtime/graph_marker.py": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+      "runtime/material_display.py": "aa04982db52f76f424b3c0474b6c7d516ea6033bcac97884664c50157b059dc0",
+      "runtime/model_core.py": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+      "runtime/polar_backend.py": "49e1d4e2169a85a81bd4868222d2266710cc07eaef3111ae1a5843a8ba3a33b9",
+      "runtime/polar_triton_pointwise.py": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+      "runtime/reference_original_ODE_solver.py": "ccd6912a9262d09f59142dff8429f9ece6d6b48ec564136a4ccc31801344f4e7",
+      "runtime/shared_control_cost.json": "65b834f342e17f13e04ec9904122a0536b6da4297e9b34074a029ddf8376fe36",
+      "runtime/triton_pointwise.py": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+      "runtime/utils/ODE_solver.py": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+      "runtime/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runtime/utils/tools.py": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+      "runtime/utils/tools_polar.py": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+      "runtime/utils/validated_midpoint.py": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    }
+  },
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "capability": [
+      8,
+      0
+    ],
+    "total_memory": 42436526080,
+    "torch": "2.8.0+cu128",
+    "cuda": "12.8",
+    "python": "3.9.23"
+  },
+  "control": {
+    "path": "run-archive/a100d1disp1024a-92203af15d/inputs/latest.npz",
+    "file_sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+    "npz_key": "control",
+    "array_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+    "dtype": "float64",
+    "shape": [
+      5000,
+      2
+    ],
+    "convention": "u[n] constant on [n*.001,(n+1)*.001)",
+    "control_values_changed": false
+  },
+  "reused_backend_gate_job": 1837134,
+  "new_backend_gate_run": false,
+  "material": {
+    "case": "D1",
+    "status": "COMPLETED",
+    "completed": true,
+    "steps": 5000,
+    "dt": 0.001,
+    "final_time": 5.0,
+    "markers": 200000,
+    "length_count": 5001,
+    "snapshot_indices": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000
+    ],
+    "snapshot_times": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "interface_shape": [
+      6,
+      2,
+      200000
+    ],
+    "dtype": "float64",
+    "backend": "FusedPolarCudaGraphs",
+    "midpoint_tolerance": 2e-16,
+    "midpoint_max_iterations": 30,
+    "total_newton_checks": 15000,
+    "length_definition": "sum adjacent Euclidean chord lengths, open polyline after original R, no smoothing",
+    "original_r_sha256": "aa2e80e15af810fde95f2521544a3dfb680d3d0356c2a6d5e119096465c89d46",
+    "original_ode_sha256": "ccd6912a9262d09f59142dff8429f9ece6d6b48ec564136a4ccc31801344f4e7",
+    "display_remeshing": true,
+    "redistribution_after_every_completed_step": true,
+    "redistribution_epsilon": 1e-12,
+    "maximum_redistribution_endpoint_shift": 0.0,
+    "steps_with_nonzero_endpoint_shift": 0,
+    "maximum_raw_domain_excess": 5.551115123125783e-16,
+    "maximum_redistributed_domain_excess": 5.551115123125783e-16,
+    "domain_tolerance": 1e-08,
+    "physical_domain": "origin-centered radius-.5 disk",
+    "snapshot_coordinates": "unshifted Cartesian (x,y)",
+    "publication_coordinate_shift": [
+      0.5,
+      0.5
+    ],
+    "raw_and_redistributed_states_checked_every_step": true,
+    "coordinate_clipping": false,
+    "material_curve_closed": false,
+    "constructor_dummy_reverse_setup": true,
+    "adjoint_sweeps": 0,
+    "optimizer_calls": 0,
+    "objective_calls": 0,
+    "norm_calls": 0,
+    "density_calls": 0,
+    "full_optimization_trajectory_allocated": false,
+    "geometric_convergence_claimed": false,
+    "frames": [
+      {
+        "step": 0,
+        "maximum_adjacent_chord": 5.000025000149203e-06,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.5,
+          0.0
+        ],
+        "coordinate_maximum": [
+          0.5,
+          0.0
+        ],
+        "outside_physical_domain": false,
+        "maximum_domain_excess": 0.0,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.5,
+        "time": 0.0,
+        "ordinary_length": 1.0000000000000002,
+        "torch_ordinary_length": 1.0,
+        "cpu_gpu_absolute_difference": 2.220446049250313e-16,
+        "cpu_gpu_tolerance": 1.0000000000000003e-10,
+        "coordinates_sha256": "5bed5f76ddbb7ff64136ba71c0be608b2fdf622e16cfe733bed4a10cc0101099"
+      },
+      {
+        "step": 1000,
+        "maximum_adjacent_chord": 1.8544737215801833e-05,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.2792801261492647,
+          -0.4406929164350872
+        ],
+        "coordinate_maximum": [
+          0.2792801261492647,
+          0.44069291643508773
+        ],
+        "outside_physical_domain": true,
+        "maximum_domain_excess": 3.3306690738754696e-16,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.5000000000000003,
+        "time": 1.0,
+        "ordinary_length": 3.7089286448963263,
+        "torch_ordinary_length": 3.7089286448963263,
+        "cpu_gpu_absolute_difference": 0.0,
+        "cpu_gpu_tolerance": 3.7089286448963266e-10,
+        "coordinates_sha256": "46c40bfefbce5ca9c4d61f3e0d2dda3d66df8b75e12ab40d21fed5eac72c6269"
+      },
+      {
+        "step": 2000,
+        "maximum_adjacent_chord": 4.115070259997816e-05,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.4561382528943294,
+          -0.3756930348334214
+        ],
+        "coordinate_maximum": [
+          0.4561382528943295,
+          0.37569303483342137
+        ],
+        "outside_physical_domain": true,
+        "maximum_domain_excess": 1.1102230246251565e-16,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.5000000000000001,
+        "time": 2.0,
+        "ordinary_length": 8.230098321424457,
+        "torch_ordinary_length": 8.230098321424459,
+        "cpu_gpu_absolute_difference": 1.7763568394002505e-15,
+        "cpu_gpu_tolerance": 8.230098321424457e-10,
+        "coordinates_sha256": "b5f9561efad69b99ead1d8831497e20ca78d460067153e7aa2c4bc7b0968b3db"
+      },
+      {
+        "step": 3000,
+        "maximum_adjacent_chord": 8.687010225980743e-05,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.49578216321714985,
+          -0.42972460682575514
+        ],
+        "coordinate_maximum": [
+          0.49578216321714985,
+          0.4297246068257551
+        ],
+        "outside_physical_domain": true,
+        "maximum_domain_excess": 3.3306690738754696e-16,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.5000000000000003,
+        "time": 3.0,
+        "ordinary_length": 17.373892146824012,
+        "torch_ordinary_length": 17.373892146824016,
+        "cpu_gpu_absolute_difference": 3.552713678800501e-15,
+        "cpu_gpu_tolerance": 1.7373892146824014e-09,
+        "coordinates_sha256": "b4ece89ebe84a9e2afb7c8eee29a1c7b2e1ea94bfcb802c569b747a5a2cb8ce4"
+      },
+      {
+        "step": 4000,
+        "maximum_adjacent_chord": 0.0001301297050238002,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.44548445858931685,
+          -0.4993319042208635
+        ],
+        "coordinate_maximum": [
+          0.4454844585893167,
+          0.4993319042208635
+        ],
+        "outside_physical_domain": false,
+        "maximum_domain_excess": 0.0,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.4999999999999997,
+        "time": 4.0,
+        "ordinary_length": 26.025556182287676,
+        "torch_ordinary_length": 26.02555618228768,
+        "cpu_gpu_absolute_difference": 3.552713678800501e-15,
+        "cpu_gpu_tolerance": 2.6025556182287678e-09,
+        "coordinates_sha256": "600de6dd56d578cc0985e9b634fe964f154f66b9d8ae0f212389676487aabd6b"
+      },
+      {
+        "step": 5000,
+        "maximum_adjacent_chord": 0.00019502769270330126,
+        "closing_edge_included": false,
+        "coordinate_minimum": [
+          -0.4818677075344245,
+          -0.4384577618941004
+        ],
+        "coordinate_maximum": [
+          0.48186770753442454,
+          0.43845776189410024
+        ],
+        "outside_physical_domain": true,
+        "maximum_domain_excess": 3.3306690738754696e-16,
+        "outside_domain_tolerance": false,
+        "finite": true,
+        "maximum_radius": 0.5000000000000003,
+        "time": 5.0,
+        "ordinary_length": 39.004377925318316,
+        "torch_ordinary_length": 39.00437792531831,
+        "cpu_gpu_absolute_difference": 7.105427357601002e-15,
+        "cpu_gpu_tolerance": 3.900437792531832e-09,
+        "coordinates_sha256": "b81a019348b59a47e2f1c4e0de843a2c8dc1fbc3626ddd76f4fdad15b26abada"
+      }
+    ],
+    "timers": {
+      "graph_setup_seconds": 6.291839655983495,
+      "forward_remesh_and_checks_seconds": 11.960352222813526,
+      "length_reduction_seconds": 0.5365592278249096,
+      "snapshot_output_and_checkpoint_seconds": 0.3671560869552195,
+      "graph_cleanup_seconds": 0.06113836000440642,
+      "total_seconds": 19.26671063498361
+    }
+  },
+  "length_fit": {
+    "method": "unweighted OLS log ordinary display length on every physical time",
+    "window": [
+      0.0,
+      5.0
+    ],
+    "samples": 5001,
+    "first_index": 0,
+    "last_index": 5000,
+    "slope": 0.6868174321601127,
+    "intercept": 0.5939676869857229,
+    "prefactor": 1.8111602952345403,
+    "r_squared": 0.9601037069515943,
+    "R2_degenerate_constant_curve": false,
+    "initial_length": 1.0,
+    "terminal_length": 39.00437792531831
+  },
+  "density": {
+    "case": "D1",
+    "method": "direct initial-profile evaluation along backward midpoint characteristics",
+    "control_policy": "unchanged saved controls; interval n uses u[n]; backtracking uses -u[n]",
+    "dt": 0.001,
+    "midpoint_tolerance": 2e-16,
+    "midpoint_maxiter": 30,
+    "snapshot_indices": [
+      0,
+      1000,
+      2000,
+      3000,
+      4000,
+      5000
+    ],
+    "snapshot_times": [
+      0.0,
+      1.0,
+      2.0,
+      3.0,
+      4.0,
+      5.0
+    ],
+    "density_shape": [
+      6,
+      500,
+      500
+    ],
+    "scalar_cell_grid_shape": [
+      500,
+      500
+    ],
+    "plot_edge_grid_shape": [
+      501,
+      501
+    ],
+    "density_axis_order": [
+      "r",
+      "phi"
+    ],
+    "density_initial_condition": "tanh(y/0.01)",
+    "output_sampling": "polar cell centers r=(i+0.5)*0.5/N, phi=(j+0.5)*2*pi/N",
+    "publication_coordinate_shift": [
+      0.5,
+      0.5
+    ],
+    "density_values": "Unchanged direct tanh samples; no normalization, clipping or scalar interpolation.",
+    "domain_tolerance": 1e-08,
+    "departure_bounds_scope": "completed departure map for each of the six requested snapshots",
+    "boundedness_scope": "direct tanh range only; no assertion of space/time convergence",
+    "constructor_dummy_reverse_graph_warmup_capture_replay": true,
+    "adjoint_steps": 0,
+    "objective_calls": 0,
+    "finite_volume_solves": 0,
+    "mix_norm_calls": 0,
+    "rate_fit_calls": 0,
+    "remesh_calls": 0,
+    "independent_snapshot_backtracks": 5,
+    "backward_step_count": 15000,
+    "timers": {
+      "grid_and_graph_setup_seconds_including_dummy_reverse": 2.891654767008731,
+      "backtracking_seconds": 20.53193284603185,
+      "snapshots_seconds_including_checks_and_transfer": 20.548147936031455,
+      "graph_cleanup_seconds": 0.051794230996165425,
+      "density_invocation_seconds_including_setup_cleanup": 23.494527726987144
+    },
+    "backend": "FusedPolarCudaGraphs",
+    "frames": [
+      {
+        "index": 0,
+        "time": 0.0,
+        "backward_steps": 0,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.4994901402976405,
+            -0.4994901402976405
+          ],
+          "coordinate_maximum": [
+            0.4994901402976405,
+            0.4994901402976405
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.4995000000000001,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 0.00012481800513342023,
+        "snapshot_wall_seconds": 0.00824651401489973
+      },
+      {
+        "index": 1000,
+        "time": 1.0,
+        "backward_steps": 1000,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.4994916125069627,
+            -0.49949161250696306
+          ],
+          "coordinate_maximum": [
+            0.49949161250696295,
+            0.49949161250696306
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.4995000002778398,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 1.3894792810024228,
+        "snapshot_wall_seconds": 1.3916312929941341
+      },
+      {
+        "index": 2000,
+        "time": 2.0,
+        "backward_steps": 2000,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.4994959022885982,
+            -0.499495902288598
+          ],
+          "coordinate_maximum": [
+            0.4994959022885982,
+            0.4994959022885982
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.49950000028293007,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 2.734520256984979,
+        "snapshot_wall_seconds": 2.73620002498501
+      },
+      {
+        "index": 3000,
+        "time": 3.0,
+        "backward_steps": 3000,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.4994916172617337,
+            -0.49949161726173363
+          ],
+          "coordinate_maximum": [
+            0.49949161726173347,
+            0.49949161726173347
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.49950000027051883,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 4.101412320014788,
+        "snapshot_wall_seconds": 4.102861451014178
+      },
+      {
+        "index": 4000,
+        "time": 4.0,
+        "backward_steps": 4000,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.49949176166902887,
+            -0.49949176166902776
+          ],
+          "coordinate_maximum": [
+            0.49949176166902776,
+            0.4994917616690278
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.4995000002711371,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 5.470648003014503,
+        "snapshot_wall_seconds": 5.472134283016203
+      },
+      {
+        "index": 5000,
+        "time": 5.0,
+        "backward_steps": 5000,
+        "density_minimum": -1.0,
+        "density_maximum": 1.0,
+        "departure": {
+          "coordinate_minimum": [
+            -0.49949995553848303,
+            -0.4994999555384828
+          ],
+          "coordinate_maximum": [
+            0.4994999555384828,
+            0.49949995553848303
+          ],
+          "domain_tolerance": 1e-08,
+          "maximum_radius": 0.4995000002635113,
+          "outside_domain_beyond_tolerance": false
+        },
+        "backtrack_seconds": 6.835748167010024,
+        "snapshot_wall_seconds": 6.837074370007031
+      }
+    ],
+    "density_frame_minimum": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "density_frame_maximum": [
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "departure_coordinate_minimum_by_frame": [
+      [
+        -0.4994901402976405,
+        -0.4994901402976405
+      ],
+      [
+        -0.4994916125069627,
+        -0.49949161250696306
+      ],
+      [
+        -0.4994959022885982,
+        -0.499495902288598
+      ],
+      [
+        -0.4994916172617337,
+        -0.49949161726173363
+      ],
+      [
+        -0.49949176166902887,
+        -0.49949176166902776
+      ],
+      [
+        -0.49949995553848303,
+        -0.4994999555384828
+      ]
+    ],
+    "departure_coordinate_maximum_by_frame": [
+      [
+        0.4994901402976405,
+        0.4994901402976405
+      ],
+      [
+        0.49949161250696295,
+        0.49949161250696306
+      ],
+      [
+        0.4994959022885982,
+        0.4994959022885982
+      ],
+      [
+        0.49949161726173347,
+        0.49949161726173347
+      ],
+      [
+        0.49949176166902776,
+        0.4994917616690278
+      ],
+      [
+        0.4994999555384828,
+        0.49949995553848303
+      ]
+    ],
+    "departure_maximum_radius_by_frame": [
+      0.4995000000000001,
+      0.4995000002778398,
+      0.49950000028293007,
+      0.49950000027051883,
+      0.4995000002711371,
+      0.4995000002635113
+    ],
+    "status": "COMPLETED"
+  },
+  "source_validation_after": {
+    "manifest_sha256": "78a6d645e20f7dfc4d83a7bc604d622032189c98a43da8ac99eaab915d5fe8ac",
+    "files": {
+      "ORIGINAL_SOURCE_PROVENANCE.json": "ed0ed04ff643c28bce10d1cb29ed382b006c20f155423f92a5bb5aa4c60019a8",
+      "README.md": "7803925797e555bad3495226362618a108aed9775751daedc6d6c6a51739a004",
+      "display_series.py": "6cb91bcf5b326da89862de9a79a0a1dc2fc9426c60e7758a0d9b9f5f2043f854",
+      "provenance/prior_validation.json": "59051b208416ea945ce9db9ed01ef76889e7a9a9dd31811da5ce0a7b58509611",
+      "provenance/replay_lengths.py": "3a02f206072d39842c7a252461597cc24379e43c79f82b903d530e40449b4e06",
+      "provenance/reuse_provenance.json": "8b41926a80486d0f04e7a0cf149e3d409263463bd1a6298bb3ddc397982fa8b2",
+      "provenance/source_freeze.json": "e644eb5e3acb356b99a7de0a4b1cd10c8aafc237dc81810acca3e7bb636e3592",
+      "run_display.py": "89df4fa0bcea1958e6d75afd7be85b5dda5de7278c41e1540b680deafed4d6fc",
+      "runtime/cached_marker.py": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+      "runtime/characteristic_density.py": "770cbd7f5e4ca9ffa6a8b53ef9782734fc3515532eb77c4981605fe75ebcc810",
+      "runtime/fused_marker.py": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+      "runtime/fused_polar_marker.py": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+      "runtime/graph_cached_marker.py": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+      "runtime/graph_marker.py": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+      "runtime/material_display.py": "aa04982db52f76f424b3c0474b6c7d516ea6033bcac97884664c50157b059dc0",
+      "runtime/model_core.py": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+      "runtime/polar_backend.py": "49e1d4e2169a85a81bd4868222d2266710cc07eaef3111ae1a5843a8ba3a33b9",
+      "runtime/polar_triton_pointwise.py": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+      "runtime/reference_original_ODE_solver.py": "ccd6912a9262d09f59142dff8429f9ece6d6b48ec564136a4ccc31801344f4e7",
+      "runtime/shared_control_cost.json": "65b834f342e17f13e04ec9904122a0536b6da4297e9b34074a029ddf8376fe36",
+      "runtime/triton_pointwise.py": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+      "runtime/utils/ODE_solver.py": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+      "runtime/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "runtime/utils/tools.py": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+      "runtime/utils/tools_polar.py": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+      "runtime/utils/validated_midpoint.py": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    }
+  },
+  "outputs": {
+    "control.npy": {
+      "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+      "bytes": 80128
+    },
+    "length_series.npz": {
+      "sha256": "d58e61a7de2e1af74b89df6ad61ca4d0badf63ac44e0534f44a8841e9a1d23d6",
+      "bytes": 80516
+    },
+    "length_fit.json": {
+      "sha256": "0046e49d4474b9a6522d24e2ca9ef4d9c8e0b4150ac7ecdb84b471a3eaba6402",
+      "bytes": 423
+    },
+    "case_snapshots.npz": {
+      "sha256": "d447d3188eaf4b637b6d3365d5b4b4b9ed505e369b280eb730f561efed8a4cbc",
+      "bytes": 31209614
+    }
+  },
+  "source_and_control_preservation_passed": true,
+  "finished_utc": "2026-10-24T11:20:59.416883+00:00",
+  "total_seconds": 46.897474864003016
+}

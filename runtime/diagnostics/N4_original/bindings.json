@@ -1,0 +1,100 @@
+{
+  "source_job": "1837158",
+  "case": "N4",
+  "config": {
+    "job": "1837158",
+    "polar": false,
+    "modes": 4,
+    "steps": 1000,
+    "T": 1.0,
+    "initial": "constant",
+    "control": "inputs/N4/control.npy",
+    "control_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426",
+    "original_archives": "inputs/N4/controls_original.npy",
+    "original_summary": "inputs/N4/original_summary.json",
+    "source_receipt": "inputs/N4/original_source_receipt.json",
+    "closure": "closures/N4",
+    "kernel_module": "fused_n4_marker",
+    "kernel_class": "FusedN4CudaGraphs",
+    "Q": [
+      [
+        1e-05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        1e-05,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        1e-05,
+        0.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1e-05
+      ]
+    ],
+    "epsilon": 1e-08,
+    "midpoint_tol": 2e-16,
+    "midpoint_maxiter": 30,
+    "radius": 10.0,
+    "original_objective": -28916.33837986442,
+    "display_length": 4647.287648119078,
+    "display_archive": "inputs/N4/display_length_series.npz",
+    "baseline_reused": false,
+    "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+  },
+  "expected_J": {
+    "initial": -24.2155319347053,
+    "final": -28916.33837986442
+  },
+  "controls": {
+    "initial": {
+      "file": "inputs/initial_control.npy",
+      "values_sha256": "50884f7f95bd9a3a739f49beb79cf100b0581d9d3e7a0f681f73326f19038d4e"
+    },
+    "final": {
+      "file": "inputs/control.npy",
+      "values_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426"
+    }
+  },
+  "directions_values_sha256": "2a1ce80f1c7be3b5741df768007ca25524d6ac604d726296980adb75d5113699",
+  "old_observer_sha256": "8349962109dd68689e862a8aad782daa962683d23fc19f8aa4e8c4fe44ea0c8e",
+  "observer_only_change": "range(2) -> range(model.config[modes]) in tangent forcing",
+  "files": {
+    "frozen/cached_marker.py": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a",
+    "frozen/fused_n4_marker.py": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3",
+    "frozen/graph_cached_marker.py": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef",
+    "frozen/graph_marker.py": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+    "frozen/model_core.py": "ff46c5a0a3633c0e7c870d8e32390d53fd5af83623d20742d07f338f22564f1a",
+    "frozen/n4_basis.py": "4b47b72547ff03aaac8ed4bc7b911da4e0635f1f27c86de22f60f28134aa7648",
+    "frozen/n4_control_cost.json": "5181c5507c77ad1cfa562a9824b8db39642518dc667b580a5cc63a73fd01415f",
+    "frozen/n4_triton_pointwise.py": "63124d17287b39e1ba7310dc2a2c3f3687a1b89d9d23050ba717f1c49238755e",
+    "frozen/triton_pointwise.py": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+    "frozen/utils/ODE_solver.py": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+    "frozen/utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "frozen/utils/tools.py": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+    "frozen/utils/tools_polar.py": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+    "frozen/utils/validated_midpoint.py": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+    "inputs/control.npy": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83",
+    "inputs/controls_original.npy": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83",
+    "inputs/directions.npy": "8a50e61548521de5aeb3e2c5beea8e451abe3475ecf982b305c1084333de3242",
+    "inputs/display_length_series.npz": "a403b74bc2b5fcd13cd3455b531a18d1246f47f42e3650832ef7e97b092e9eee",
+    "inputs/initial_control.npy": "7db0bb480827e37fe76ca85c62f12a2f2f88d9ce5ddda9f3ff4edb1f49e95f2c",
+    "inputs/original_source_receipt.json": "fdb9c06b86300e101da015f1b353111453ab4f3beae6e66b712165d3e6662985",
+    "inputs/original_summary.json": "6b0dfb3b7d87a2ecfe3f1700d58e768c45fa393550ff7e9837cffc3e70abd1d7",
+    "observation.py": "4c7fd78ed9c85b9a04b6421ff741f28fcfc9036e382be49e64acf1837cd4c101",
+    "parent_marker_bindings.json": "4c46ce2996b6746b63809ac193883fd245e9a9c5897aa2e457f637c01d43d992",
+    "parent_marker_manifest.json": "99a84046418d836f6653a6b15a0b4cefd4db0c4e145b1976156547675dd3eb02",
+    "protocol.json": "a332293a0c8989b737cff9f138d69a3fba4bd5fa9cddfbb6a225a613dfe60fa0",
+    "support.py": "15b7b130a790ff58901f4b354c453b028aa3d7cec655fec334f5eb88caf8ecc7"
+  }
+}

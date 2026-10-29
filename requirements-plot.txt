@@ -1,0 +1,4 @@
+# Optional exact paper-style saved-curve rendering; no PDE solver required.
+numpy
+matplotlib
+Pillow

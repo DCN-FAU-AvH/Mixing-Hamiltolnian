@@ -1,0 +1,37 @@
+{
+  "case": "D2",
+  "frozen_at_utc": "2026-10-10T07:48:13.908458+00:00",
+  "original_frozen_stage": "ARCHIVED_MACHINE_PATH",
+  "candidate": "ARCHIVED_MACHINE_PATH",
+  "stage": "ARCHIVED_MACHINE_PATH",
+  "entrypoint": "main.py",
+  "args": [
+    "--case",
+    "D2",
+    "--out",
+    "results/d2_matched_cost_sobolev"
+  ],
+  "runtime_source_sha256": {
+    "final_report.py": "336c30f80c8cbc79f3cd2632455b0aa7e47e81137286ceb2456602d4b3514c7b",
+    "fixed_control_regularization.py": "70ae18696ffdd6027a44ecb59b75f648956ddce9552a701c9a459f9ebfb411b9",
+    "main.py": "6f96d53e246de6481cd740d49061f150f34f17213f67f6ed3b2456c12fd4086d",
+    "utils/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "utils/colormap.py": "e1e88458cb44e8ff4e7994818570cd4a19ef64c547a0c442cc9a9a6f90fd529c",
+    "utils/mix_norm_polar.py": "c1891bd5d2de7edd7d1d507d374af4353aadb8a2f94a41d280f67df5977bdcea",
+    "utils/operators_polar.py": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+    "utils/plot.py": "ad3591720674ca745ea38406b662256721d4048275824b22ccda7f537c10109f",
+    "utils/tools_polar.py": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+    "utils/util.py": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f"
+  },
+  "canonical_shared_contract": "ARCHIVED_MACHINE_PATH",
+  "canonical_shared_contract_sha256": "65b834f342e17f13e04ec9904122a0536b6da4297e9b34074a029ddf8376fe36",
+  "independent_scope_review": "ARCHIVED_MACHINE_PATH",
+  "independent_scope_review_sha256": "3d0a495ea3a9105d547d74f0d91bcb63d6b698a7b467fe0eab58fd2742c57087",
+  "change_scope": "Control regularizer values and corresponding gradient only; accurate existing report labels; other numerical algorithms/CG caps/tols/stops untouched.",
+  "resources": {
+    "partition": "a100",
+    "gres": "gpu:a100:1",
+    "time": "24:00:00"
+  },
+  "no_additional_numerical_validation": true
+}

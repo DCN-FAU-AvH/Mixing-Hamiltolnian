@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "byte_identical_original_runtime_python_files": 481,
+  "python_files_with_only_path_or_hash_string_changes": [
+    "runtime/original_interface/C1/run_optimize.py",
+    "runtime/original_interface/C2/run_optimize.py",
+    "runtime/final_transport/cartesian_interval_1849000/reference/original_run_cartesian_rate.py",
+    "runtime/final_transport/cartesian_sobolev_1848681/original_run_cartesian_rate.py",
+    "runtime/final_transport/final_refinements_1851076/vendor/cartesian/reference/original_run_cartesian_rate.py",
+    "runtime/final_transport/original_sobolev_cartesian_1848613/run_cartesian_rate.py",
+    "runtime/final_transport/original_sobolev_cartesian_1848614/run_cartesian_rate.py",
+    "runtime/diagnostics/original_four_case/common.py",
+    "runtime/diagnostics/original_four_case/frozen/C1/run_optimize.py",
+    "runtime/diagnostics/original_four_case/frozen/C2/run_optimize.py",
+    "runtime/diagnostics/C1_precision/frozen_stage/common.py",
+    "runtime/diagnostics/C1_precision/frozen_stage/frozen/C1/run_optimize.py",
+    "runtime/diagnostics/C1_precision/frozen_stage/frozen/C2/run_optimize.py"
+  ],
+  "scientific_numeric_or_algorithm_AST_changes": 0,
+  "GPU_or_PDE_runs": 0
+}

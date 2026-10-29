@@ -1,0 +1,82 @@
+{
+  "status": "PASS",
+  "scope": "Scheduler subprocess mocks and baseline cross-artifact binding only; no old numerical re-sweeps. Prior numerical CPU fixtures remain archived with original source hashes.",
+  "checks": [
+    {
+      "check": "complete24 row plan preserved",
+      "pass": true
+    },
+    {
+      "check": "only failed baseline dependents skipped",
+      "pass": true
+    },
+    {
+      "check": "historical baseline actual run",
+      "pass": true
+    },
+    {
+      "check": "current baseline reused once",
+      "pass": true
+    },
+    {
+      "check": "independent N4 continues after N2 failure",
+      "pass": true
+    },
+    {
+      "check": "no retries",
+      "pass": true
+    },
+    {
+      "check": "remaining total budget passed each time",
+      "pass": true
+    },
+    {
+      "check": "all checker invocations have bounded remaining time",
+      "pass": true
+    },
+    {
+      "check": "failed suite never complete",
+      "pass": true
+    },
+    {
+      "check": "budget exhaustion does not launch further work",
+      "pass": true
+    },
+    {
+      "check": "nonempty suite cannot resume or overwrite",
+      "pass": true
+    },
+    {
+      "check": "relocated baseline uses relative path and reopens hashes",
+      "pass": true
+    },
+    {
+      "check": "baseline identity fields reopened",
+      "pass": true
+    },
+    {
+      "check": "changed baseline curve binding fails",
+      "pass": true
+    },
+    {
+      "check": "wrong-case baseline fails despite matching file digest",
+      "pass": true
+    },
+    {
+      "check": "prior numerical implementation unchanged",
+      "pass": true
+    }
+  ],
+  "failed_checks": [],
+  "previous_report_sha256": "5b270e04166c2571bf81be60223630dd3d965c38561ebd8702c2e66e4ae9bd88",
+  "changed_existing_files": [
+    "check_refinement.py",
+    "run_refinement.py"
+  ],
+  "source_hashes": {
+    "run_suite.py": "662b524724c5310ecd00d34e0aa51b1e579070380dcd560098a15b1b978646e3",
+    "test_suite.py": "0d86dcb71aff6c5f1c8a4cf1f5ee8432ae10eedb2d7f9f7bb8e5f58126db3f75",
+    "run_refinement.py": "5a990325b4aaf373e25746723113b6469c2a19c82eaed0e723f2196305ac8135",
+    "check_refinement.py": "0c6a05c195a40c8050fd299c76772d533d193f1ac926c9db180f72e9e4658fdc"
+  }
+}

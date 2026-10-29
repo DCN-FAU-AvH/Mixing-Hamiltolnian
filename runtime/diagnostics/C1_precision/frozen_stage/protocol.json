@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "fixed_before_execution": true,
+  "cases": [
+    "C1",
+    "C2",
+    "D1",
+    "D2"
+  ],
+  "points": [
+    "initial",
+    "final"
+  ],
+  "direction_names": [
+    "smooth_cos_sin_2pi_n_over_M",
+    "PCG64_gaussian_seed_2026102401",
+    "PCG64_gaussian_seed_2026102402"
+  ],
+  "direction_note": "Independent of gradients, generated once in numpy, actual float64 arrays pinned. Not orthogonalized or selected by outcomes. Unit dt-weighted L2; Gram must have rank three.",
+  "h": [
+    0.01,
+    0.001,
+    0.0001,
+    1e-05,
+    1e-06,
+    1e-07,
+    1e-08,
+    1e-09,
+    1e-10,
+    1e-11,
+    1e-12
+  ],
+  "pairing": "slope=sum(coordinate_gradient*d)=dt*sum((coordinate_gradient/dt)*d); no extra dt on coordinate gradient",
+  "projection_in_perturbation": false,
+  "field_evaluations": "J and adjoint of frozen production marker model only; no PDE, transport, mix-norm, optimization or control updates",
+  "midpoint_settings": "unchanged tol=2e-16; 30 maximum Newton checks; original singular guard |det|<1e-14",
+  "assessment": {
+    "centered_relative_denominator": "max(1,abs(analytic_slope))",
+    "centered_relative_threshold": 0.0001,
+    "quadratic_order_interval": [
+      1.8,
+      2.2
+    ],
+    "quadratic_required_consecutive_intervals": 2,
+    "Taylor_floor": "64*FP64eps*max(1,abs(J0),abs(Jplus),abs(Jminus))",
+    "tangent_relative_threshold": 1e-08,
+    "tangent_cancellation_floor": "64*FP64eps*(sum abs terminal contributions + sum abs penalty contributions + abs(adjoint slope))",
+    "adjoint_normalized_residual_threshold": 1e-12,
+    "containment_tolerance": 1e-12,
+    "centered_scaled_error_note": "The fixed max(1,abs(slope)) error is scaled, not conventional relative error when abs(slope)<1. Also record abs(FD-slope)/max(abs(FD),abs(slope)) when that denominator is positive.",
+    "tangent_normalized_residual_threshold": 1e-12,
+    "evidence_rule": "For each point/direction: retain every scale, find every three-consecutive-h window where both signed-side absolute Taylor remainders exceed their arithmetic floors and both adjacent orders lie in [1.8,2.2]; require centered scaled error <=1e-4 at one scale of such a window. Also require exact base reproduction, complete successful original solves, containment, finite conditioning, and tangent/adjoint residual/agreement checks. No best h is selected; this is only finite-direction evidence."
+  },
+  "scope": "Finite-direction diagnostic evidence at fixed discretization only, never a full-gradient or convergence proof. All h rows retained, including failure and saturation."
+}

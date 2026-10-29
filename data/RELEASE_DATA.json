@@ -1,0 +1,3152 @@
+{
+  "date": "2026-10-29",
+  "curves": [
+    {
+      "id": "polar_interface_D1",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848984",
+      "actual_evaluation_job": "1848984",
+      "control_time_map": "u[n] interval",
+      "operator": "compatible shared-vertex Doswell flux; original central/CN assembly; FastPolarNorm + original GPU weighted mean-free shifted Hminus1 check",
+      "control_array_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+      "fit": {
+        "rate": 0.4284097423212055,
+        "slope": -0.4284097423212055,
+        "intercept": -1.2467383407251538,
+        "R_squared": 0.9426272672572924,
+        "log_rmse": 0.15258376618777195,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.0434813654987557,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1848984",
+        "evaluator_elapsed_seconds": 197.6550514739938,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "CN_host_seconds_sum": 50.574279567808844,
+        "CN_CUDA_event_seconds_sum": 50.39135466718674,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds.",
+        "norm_CPU_seconds_sum": 74.87742193503072,
+        "theta_transfer_seconds_sum": 2.015016925492091
+      },
+      "operator_pins": {
+        "flux_adapter_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+        "fast_norm_sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+        "evaluation_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+        "original_source_manifest_sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+        "actual_matrices": {
+          "actual_A1.npz": "34847452154b482b8503b7fbd9357c8879137e580e623923f26f28b315d638c3",
+          "actual_A2.npz": "161582cbd481071b4361c4bb26a23fc021c1830d232a98dd034ca45581a194e6",
+          "actual_norm_operator.npz": "2c73c80204567669bb355a339da6d1cfd3b28434d964a4af44da7ea9dcf40d8d"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 8,
+        "maximum_accepted_relative_residual": 9.996742048057481e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/polar_interface_D1/summary.json",
+      "curve": "data/evaluations/polar_interface_D1/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "control": {
+        "file": {
+          "path": "runtime/final_transport/polar_compatible_flux_1848984/inputs/interface_D1.npy",
+          "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced",
+          "bytes": 80128,
+          "original_sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced"
+        },
+        "array_key": null,
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad"
+      },
+      "source_version": "polar_compatible_flux_1848984",
+      "control_file": "data/controls/polar_interface_D1.npy"
+    },
+    {
+      "id": "polar_interface_D2",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848984",
+      "actual_evaluation_job": "1848984",
+      "control_time_map": "u[n] interval",
+      "operator": "compatible shared-vertex Doswell flux; original central/CN assembly; FastPolarNorm + original GPU weighted mean-free shifted Hminus1 check",
+      "control_array_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+      "fit": {
+        "rate": 0.3307073936514869,
+        "slope": -0.3307073936514869,
+        "intercept": -1.7419696690503734,
+        "R_squared": 0.8076693343305652,
+        "log_rmse": 0.2329794404367233,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.037869197311542466,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1848984",
+        "evaluator_elapsed_seconds": 204.5837760749855,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "CN_host_seconds_sum": 57.427548617415596,
+        "CN_CUDA_event_seconds_sum": 57.24345185518265,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds.",
+        "norm_CPU_seconds_sum": 75.31376620419906,
+        "theta_transfer_seconds_sum": 1.9891316121793352
+      },
+      "operator_pins": {
+        "flux_adapter_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+        "fast_norm_sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+        "evaluation_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+        "original_source_manifest_sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+        "actual_matrices": {
+          "actual_A1.npz": "34847452154b482b8503b7fbd9357c8879137e580e623923f26f28b315d638c3",
+          "actual_A2.npz": "161582cbd481071b4361c4bb26a23fc021c1830d232a98dd034ca45581a194e6",
+          "actual_norm_operator.npz": "2c73c80204567669bb355a339da6d1cfd3b28434d964a4af44da7ea9dcf40d8d"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 12,
+        "maximum_accepted_relative_residual": 9.997453039571158e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/polar_interface_D2/summary.json",
+      "curve": "data/evaluations/polar_interface_D2/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "control": {
+        "file": {
+          "path": "runtime/final_transport/polar_compatible_flux_1848984/inputs/interface_D2.npy",
+          "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e",
+          "bytes": 80128,
+          "original_sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e"
+        },
+        "array_key": null,
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da"
+      },
+      "source_version": "polar_compatible_flux_1848984",
+      "control_file": "data/controls/polar_interface_D2.npy"
+    },
+    {
+      "id": "polar_sobolev_D1",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848984",
+      "actual_evaluation_job": "1848984",
+      "control_time_map": "u[n] interval",
+      "operator": "compatible shared-vertex Doswell flux; original central/CN assembly; FastPolarNorm + original GPU weighted mean-free shifted Hminus1 check",
+      "control_array_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+      "fit": {
+        "rate": 0.4278066575377597,
+        "slope": -0.4278066575377597,
+        "intercept": -1.6267835382693698,
+        "R_squared": 0.8057395939936481,
+        "log_rmse": 0.3032554083755211,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.03658640540045748,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1848984",
+        "evaluator_elapsed_seconds": 311.37214854199556,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "CN_host_seconds_sum": 161.85810122065595,
+        "CN_CUDA_event_seconds_sum": 161.67544431972505,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds.",
+        "norm_CPU_seconds_sum": 75.39324348032824,
+        "theta_transfer_seconds_sum": 2.0256537632085383
+      },
+      "operator_pins": {
+        "flux_adapter_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+        "fast_norm_sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+        "evaluation_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+        "original_source_manifest_sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+        "actual_matrices": {
+          "actual_A1.npz": "34847452154b482b8503b7fbd9357c8879137e580e623923f26f28b315d638c3",
+          "actual_A2.npz": "161582cbd481071b4361c4bb26a23fc021c1830d232a98dd034ca45581a194e6",
+          "actual_norm_operator.npz": "2c73c80204567669bb355a339da6d1cfd3b28434d964a4af44da7ea9dcf40d8d"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 68,
+        "maximum_accepted_relative_residual": 9.999975242424184e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/polar_sobolev_D1/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D1/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "control": {
+        "file": {
+          "path": "runtime/final_transport/polar_compatible_flux_1848984/inputs/sobolev_D1.npy",
+          "sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133",
+          "bytes": 80128,
+          "original_sha256": "563f6e76682c27f04fbde754ea12a7b9ed522d04a28c8f025addf68c7ac39133"
+        },
+        "array_key": null,
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394"
+      },
+      "source_version": "polar_compatible_flux_1848984",
+      "control_file": "data/controls/polar_sobolev_D1.npy"
+    },
+    {
+      "id": "polar_sobolev_D2",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848984",
+      "actual_evaluation_job": "1848984",
+      "control_time_map": "u[n] interval",
+      "operator": "compatible shared-vertex Doswell flux; original central/CN assembly; FastPolarNorm + original GPU weighted mean-free shifted Hminus1 check",
+      "control_array_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d",
+      "fit": {
+        "rate": 0.48405847358871457,
+        "slope": -0.48405847358871457,
+        "intercept": -1.5813616486171957,
+        "R_squared": 0.9204869587760839,
+        "log_rmse": 0.2053876908578873,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.024605347872724493,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1848984",
+        "evaluator_elapsed_seconds": 227.24054411801626,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "CN_host_seconds_sum": 81.29512137177517,
+        "CN_CUDA_event_seconds_sum": 81.1115250697136,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds.",
+        "norm_CPU_seconds_sum": 74.7062072379631,
+        "theta_transfer_seconds_sum": 2.0328486167418305
+      },
+      "operator_pins": {
+        "flux_adapter_sha256": "126e7923ce8cfc4439ebfd551cafe377fab046b79d5a2ccdba528288618c685f",
+        "fast_norm_sha256": "7edfc38f5d2deeff0b6880de76d00b37c13d29da2780948dcc5d1d655e60f582",
+        "evaluation_source_manifest_sha256": "d4987481a9fe27bec0a0dbde8e2146ee1fd2426fed6a41c213ae5d66a8b0b1a1",
+        "original_source_manifest_sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+        "actual_matrices": {
+          "actual_A1.npz": "34847452154b482b8503b7fbd9357c8879137e580e623923f26f28b315d638c3",
+          "actual_A2.npz": "161582cbd481071b4361c4bb26a23fc021c1830d232a98dd034ca45581a194e6",
+          "actual_norm_operator.npz": "2c73c80204567669bb355a339da6d1cfd3b28434d964a4af44da7ea9dcf40d8d"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 37,
+        "maximum_accepted_relative_residual": 9.998961810952052e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/polar_sobolev_D2/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D2/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "control": {
+        "file": {
+          "path": "runtime/final_transport/polar_compatible_flux_1848984/inputs/sobolev_D2.npy",
+          "sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef",
+          "bytes": 80128,
+          "original_sha256": "9eab58b73c0b186ea012238a82f2cf261b10e1aa370c419203bc2efbf522eeef"
+        },
+        "array_key": null,
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d"
+      },
+      "source_version": "polar_compatible_flux_1848984",
+      "control_file": "data/controls/polar_sobolev_D2.npy"
+    },
+    {
+      "id": "cartesian_C1",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1849000",
+      "actual_evaluation_job": "1849000",
+      "control_time_map": "u[n] interval",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; interval-control dispatch",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "fit": {
+        "rate": 2.4215724210355583,
+        "slope": -2.4215724210355583,
+        "intercept": -1.461245026752665,
+        "R_squared": 0.8664481865001367,
+        "log_rmse": 0.27472254171764804,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.053246733806950136,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1849000",
+        "evaluator_elapsed_seconds": 188.4788987780048,
+        "forward_seconds": 168.10431390348822,
+        "norm_and_output_seconds": 16.03877582369023,
+        "CN_host_seconds_sum": 137.57870665361406,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "0d8ce25cfe2a566e9cf5cad8573fd5e1b567335dc5a88329c3ff4de3c239ba56",
+        "numerical_files": {
+          "interval_transport.py": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44",
+          "reference/checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "reference/fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "reference/original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "reference/refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 4760,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/cartesian_C1/summary.json",
+      "curve": "data/evaluations/cartesian_C1/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "control": {
+        "file": {
+          "sha256": "37cb6752198bbcc200fc52271f8949b8d4ad5ee32f9488a143397d78341b1b13",
+          "bytes": 16268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C1/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56"
+      },
+      "source_version": "cartesian_interval_1849000",
+      "control_file": "data/controls/cartesian_C1.npy"
+    },
+    {
+      "id": "cartesian_C2",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1849000",
+      "actual_evaluation_job": "1849000",
+      "control_time_map": "u[n] interval",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; interval-control dispatch",
+      "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "fit": {
+        "rate": 1.8405394653854008,
+        "slope": -1.8405394653854008,
+        "intercept": -1.1796858005592754,
+        "R_squared": 0.9103861396433567,
+        "log_rmse": 0.16686419068481137,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.04812448237050319,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1849000",
+        "evaluator_elapsed_seconds": 141.29334659600863,
+        "forward_seconds": 121.62456684597419,
+        "norm_and_output_seconds": 16.076831657381263,
+        "CN_host_seconds_sum": 93.30936108692549,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "0d8ce25cfe2a566e9cf5cad8573fd5e1b567335dc5a88329c3ff4de3c239ba56",
+        "numerical_files": {
+          "interval_transport.py": "90b071c764d721c6acdae20d935e3abe55ea37e115e5cf9f56de4c38e8a7cb44",
+          "reference/checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "reference/fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "reference/original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "reference/refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 3572,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/cartesian_C2/summary.json",
+      "curve": "data/evaluations/cartesian_C2/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "control": {
+        "file": {
+          "sha256": "3a49d859f086218f90a69a1d7c89a5c3301248540c5acc26f5304ff8f0651b3c",
+          "bytes": 16268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/C2/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a"
+      },
+      "source_version": "cartesian_interval_1849000",
+      "control_file": "data/controls/cartesian_C2.npy"
+    },
+    {
+      "id": "cartesian_SobC1_base500",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848613",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb",
+      "fit": {
+        "rate": 2.550924206820959,
+        "slope": -2.550924206820959,
+        "intercept": -1.3300798851946591,
+        "R_squared": 0.9526415417853642,
+        "log_rmse": 0.1643519315283995,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.024890503758537227,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848613",
+        "evaluator_elapsed_seconds": 172.72833296499448,
+        "forward_seconds": 150.76926448947052,
+        "norm_and_output_seconds": 14.936463091056794,
+        "CN_host_seconds_sum": 124.14358468007413,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": 0.12456450102035888,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 4811,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/cartesian_SobC1_base500/summary.json",
+      "curve": "data/evaluations/cartesian_SobC1_base500/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "control": {
+        "file": {
+          "sha256": "1778cec3bbd1896ae05a94a2898a7ac8c879c97423a32bacde89045502e51778",
+          "bytes": 16268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC1/base500/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb"
+      },
+      "source_version": "cartesian_sobolev_1848681",
+      "original_evaluation_source_version": "original_sobolev_cartesian_1848613",
+      "archive_qualification_role": "1848681 reuses this original full baseline; archive job is not a fresh baseline trajectory job.",
+      "control_file": "data/controls/cartesian_SobC1.npy"
+    },
+    {
+      "id": "cartesian_SobC1_dt_half",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848681",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb",
+      "fit": {
+        "rate": 2.551424985698279,
+        "slope": -2.551424985698279,
+        "intercept": -1.3299652065753378,
+        "R_squared": 0.9526665619095221,
+        "log_rmse": 0.1643386088763555,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.024871590033746355,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848681",
+        "evaluator_elapsed_seconds": 230.25296754899318,
+        "forward_seconds": 209.5155299610633,
+        "norm_and_output_seconds": 16.896896203485085,
+        "CN_host_seconds_sum": 165.6964162410586,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 9622,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_SobC1_dt_half/summary.json",
+      "curve": "data/evaluations/cartesian_SobC1_dt_half/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "cartesian_sobolev_1848681"
+    },
+    {
+      "id": "cartesian_SobC1_grid1000",
+      "family": "cartesian",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848681",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "ee9f069c1c56fa4e5fc66d67a00eb0e229695a5f4101fd072f8dd2b53b1215cb",
+      "fit": {
+        "rate": 2.5548330184880035,
+        "slope": -2.5548330184880035,
+        "intercept": -1.328722142971054,
+        "R_squared": 0.9529370580669291,
+        "log_rmse": 0.1640639584561041,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.02439000180409837,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848681",
+        "evaluator_elapsed_seconds": 359.9427931460086,
+        "forward_seconds": 306.87678949697874,
+        "norm_and_output_seconds": 50.31903020050959,
+        "CN_host_seconds_sum": 226.59299831694807,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 9106,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_SobC1_grid1000/summary.json",
+      "curve": "data/evaluations/cartesian_SobC1_grid1000/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "cartesian_sobolev_1848681"
+    },
+    {
+      "id": "cartesian_SobC2_base500",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 1,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848614",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+      "fit": {
+        "rate": 1.8079762631996301,
+        "slope": -1.8079762631996301,
+        "intercept": -1.1903922881070785,
+        "R_squared": 0.9084293039427858,
+        "log_rmse": 0.16587030843069098,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.04432785088330327,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848614",
+        "evaluator_elapsed_seconds": 132.46337148398743,
+        "forward_seconds": 112.78619294261443,
+        "norm_and_output_seconds": 15.348609174980083,
+        "CN_host_seconds_sum": 89.42293387276004,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": 0.12047786402399652,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 3474,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "main_returned_control_curve",
+      "summary": "data/evaluations/cartesian_SobC2_base500/summary.json",
+      "curve": "data/evaluations/cartesian_SobC2_base500/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "control": {
+        "file": {
+          "sha256": "a573522276f136e05d54278e6b995cf202a93e4e0c10af67d5919dbf26839df6",
+          "bytes": 16268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_completion_20261024/returns/1848681/files/results/cartesian/SobC2/base500/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba"
+      },
+      "source_version": "cartesian_sobolev_1848681",
+      "original_evaluation_source_version": "original_sobolev_cartesian_1848614",
+      "archive_qualification_role": "1848681 reuses this original full baseline; archive job is not a fresh baseline trajectory job.",
+      "control_file": "data/controls/cartesian_SobC2.npy"
+    },
+    {
+      "id": "cartesian_SobC2_dt_half",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848681",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+      "fit": {
+        "rate": 1.8079946176221262,
+        "slope": -1.8079946176221262,
+        "intercept": -1.1903871278586564,
+        "R_squared": 0.9084303789828166,
+        "log_rmse": 0.1658709205143302,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.04432543841221491,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848681",
+        "evaluator_elapsed_seconds": 170.44149531898438,
+        "forward_seconds": 151.85686101653846,
+        "norm_and_output_seconds": 15.058925961755449,
+        "CN_host_seconds_sum": 114.78389399524895,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 6948,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_SobC2_dt_half/summary.json",
+      "curve": "data/evaluations/cartesian_SobC2_dt_half/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "cartesian_sobolev_1848681"
+    },
+    {
+      "id": "cartesian_SobC2_grid1000",
+      "family": "cartesian",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1848681",
+      "actual_evaluation_job": "1848681",
+      "control_time_map": "0.5*(v(u[n])+v(u[min(n+1,999)])); original arithmetic order",
+      "operator": "original centered Cartesian FV, projected velocity, CN/CFL, Neumann DCT Hminus1 norm; original adjacent-velocity arithmetic",
+      "control_array_sha256": "73651ba69ab19ca9ec631ed0427e334a4909febb8caeee90be6bbeeaac3f10ba",
+      "fit": {
+        "rate": 1.8103294356229935,
+        "slope": -1.8103294356229935,
+        "intercept": -1.1897058090736727,
+        "R_squared": 0.9088268596053473,
+        "log_rmse": 0.16568902063452634,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.0442131482597367,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1848681",
+        "evaluator_elapsed_seconds": 268.9537482089945,
+        "forward_seconds": 215.59874058139394,
+        "norm_and_output_seconds": 50.59832204974373,
+        "CN_host_seconds_sum": 144.0120970311982,
+        "CN_CUDA_event_seconds_sum": null,
+        "reuse_wrapper_seconds": null,
+        "scope": "Evaluation timing only; never optimizer cost. CN host sum excludes setup/norm/output and is not identical to full forward_seconds."
+      },
+      "operator_pins": {
+        "source_pin_manifest": "1f96b02cd5bc3f5b38668527f92a2f16b944bca35c60917dfe5961d523b5896e",
+        "numerical_files": {
+          "checked_cartesian_transport.py": "413897082ca399cf127d1fed20c4ba232c97fbf20faae71f96322ea792be8dbc",
+          "fast_cartesian_norm.py": "e1157a97cbb1fe95ff15b2bfcb610665e9eba43e0229bb60f2278831a6c4d071",
+          "original_runtime/shared_cartesian/FONC_mixnorm.py": "c91e23daad34043f9d69ba01a791b871c48a749e894f5032b58a750e89c5af2c",
+          "refinement_transport.py": "bce38c23215199d7fc7b3c5f9766b23dc7af0886c76f234ab737ac8c75e9eaca"
+        }
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 6660,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_SobC2_grid1000/summary.json",
+      "curve": "data/evaluations/cartesian_SobC2_grid1000/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "cartesian_sobolev_1848681"
+    },
+    {
+      "id": "polar_interface_D1_dt_half",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+      "fit": {
+        "rate": 0.42830393448212134,
+        "slope": -0.42830393448212134,
+        "intercept": -1.2468244212242876,
+        "R_squared": 0.9426512087155986,
+        "log_rmse": 0.15251231272514176,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.04349245808216586,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 183.72296305402415,
+        "process_elapsed_seconds": 187.7690562119824,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 69.27246440533781,
+        "CN_CUDA_event_seconds_sum": 68.92934517478943,
+        "norm_CPU_seconds_sum": 71.2515597982565,
+        "theta_transfer_seconds_sum": 1.7705954182893038
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 10000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 10000,
+        "accepted_calls": 10000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 10000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 5,
+        "maximum_accepted_relative_residual": 9.993702607053309e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_interface_D1_dt_half/summary.json",
+      "curve": "data/evaluations/polar_interface_D1_dt_half/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_interface_D1_grid1000",
+      "family": "polar",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+      "fit": {
+        "rate": 0.42848982265548824,
+        "slope": -0.42848982265548824,
+        "intercept": -1.2465498573635896,
+        "R_squared": 0.9424675185486027,
+        "log_rmse": 0.15283755845640756,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.04353300630205324,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 505.8845818710397,
+        "process_elapsed_seconds": 512.2019866639748,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 129.3250758833019,
+        "CN_CUDA_event_seconds_sum": 129.15760559844972,
+        "norm_CPU_seconds_sum": 304.1885343255708,
+        "theta_transfer_seconds_sum": 5.851088380557485
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 17,
+        "maximum_accepted_relative_residual": 9.999768275901867e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_interface_D1_grid1000/summary.json",
+      "curve": "data/evaluations/polar_interface_D1_grid1000/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_interface_D2_dt_half",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+      "fit": {
+        "rate": 0.3306319473356806,
+        "slope": -0.3306319473356806,
+        "intercept": -1.742096079700924,
+        "R_squared": 0.8075501105626633,
+        "log_rmse": 0.23301567139144308,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.03795864691789883,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 190.47344118001638,
+        "process_elapsed_seconds": 196.12846209597774,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 75.67748723033583,
+        "CN_CUDA_event_seconds_sum": 75.33649942111968,
+        "norm_CPU_seconds_sum": 70.9703744785511,
+        "theta_transfer_seconds_sum": 1.9201345052570105
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 10000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 10000,
+        "accepted_calls": 10000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 10000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 7,
+        "maximum_accepted_relative_residual": 9.990762823975026e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_interface_D2_dt_half/summary.json",
+      "curve": "data/evaluations/polar_interface_D2_dt_half/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_interface_D2_grid1000",
+      "family": "polar",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+      "fit": {
+        "rate": 0.3304832956161752,
+        "slope": -0.3304832956161752,
+        "intercept": -1.7423111696520988,
+        "R_squared": 0.8072943523687973,
+        "log_rmse": 0.23310253680948267,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.03807211442748496,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 536.672931905021,
+        "process_elapsed_seconds": 543.6535308419843,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 118.85555490199476,
+        "CN_CUDA_event_seconds_sum": 118.680544880867,
+        "norm_CPU_seconds_sum": 303.0847103454289,
+        "theta_transfer_seconds_sum": 5.871085852966644
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 24,
+        "maximum_accepted_relative_residual": 9.99923261523013e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_interface_D2_grid1000/summary.json",
+      "curve": "data/evaluations/polar_interface_D2_grid1000/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_sobolev_D1_dt_half",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+      "fit": {
+        "rate": 0.42514814871915624,
+        "slope": -0.42514814871915624,
+        "intercept": -1.6296809621366208,
+        "R_squared": 0.8031586744969584,
+        "log_rmse": 0.3038533147320252,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.03624252758990182,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 254.86889069597237,
+        "process_elapsed_seconds": 268.7463590389816,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 128.76120173884556,
+        "CN_CUDA_event_seconds_sum": 128.41891576480865,
+        "norm_CPU_seconds_sum": 71.13878017885145,
+        "theta_transfer_seconds_sum": 1.9254857780179009
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 10000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 10000,
+        "accepted_calls": 10000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 10000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 18,
+        "maximum_accepted_relative_residual": 9.998448261657296e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_sobolev_D1_dt_half/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D1_dt_half/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_sobolev_D1_grid1000",
+      "family": "polar",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "feec711762b0de8291bf9eff159e2e21202b1fbe0319d7ccb56eeb05c0a95394",
+      "fit": {
+        "rate": 0.42235798308005257,
+        "slope": -0.42235798308005257,
+        "intercept": -1.6317038161631097,
+        "R_squared": 0.799507615346326,
+        "log_rmse": 0.30534060968311255,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.03706274874922576,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 1230.2030260189786,
+        "process_elapsed_seconds": 1268.1589409009903,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 814.7723855120712,
+        "CN_CUDA_event_seconds_sum": 814.6013959465026,
+        "norm_CPU_seconds_sum": 300.32467314467067,
+        "theta_transfer_seconds_sum": 5.8968344908207655
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5133,
+        "failed_true_guard_attempt_count": 133,
+        "restarts": 133,
+        "retained_restart_endpoint_count": 266,
+        "maximum_total_iterations_started": 283,
+        "maximum_accepted_relative_residual": 9.999995522197376e-11,
+        "maximum_failed_attempt_relative_residual": 0.00031007348161864987,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_sobolev_D1_grid1000/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D1_grid1000/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_sobolev_D2_dt_half",
+      "family": "polar",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d",
+      "fit": {
+        "rate": 0.48378446094884636,
+        "slope": -0.48378446094884636,
+        "intercept": -1.5817703266786514,
+        "R_squared": 0.9203597069772919,
+        "log_rmse": 0.20544981933972753,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.02462757377945459,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 210.678292364988,
+        "process_elapsed_seconds": 217.3000281280256,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 94.27522248087917,
+        "CN_CUDA_event_seconds_sum": 93.93745329523087,
+        "norm_CPU_seconds_sum": 70.64148690394359,
+        "theta_transfer_seconds_sum": 1.8812770514632575
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 10000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 10000,
+        "accepted_calls": 10000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 10000,
+        "failed_true_guard_attempt_count": 0,
+        "restarts": 0,
+        "retained_restart_endpoint_count": 0,
+        "maximum_total_iterations_started": 15,
+        "maximum_accepted_relative_residual": 9.994020934447636e-11,
+        "maximum_failed_attempt_relative_residual": null,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_sobolev_D2_dt_half/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D2_dt_half/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "polar_sobolev_D2_grid1000",
+      "family": "polar",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "u[k] without interpolation or rescaling",
+      "operator": "Compatible shared-vertex streamfunction fluxes; original central assembly and CN unchanged",
+      "control_array_sha256": "2a181e8b1b0a72461ee7e05fbca38e032424f10d25c5fea31a045d09db26374d",
+      "fit": {
+        "rate": 0.4843381070779093,
+        "slope": -0.4843381070779093,
+        "intercept": -1.5809667828615923,
+        "R_squared": 0.9205159706852561,
+        "log_rmse": 0.20546560745965278,
+        "samples": 5001,
+        "interval": [
+          0.0,
+          5.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 8.881784197001252e-16
+      },
+      "terminal_norm": 0.02466011791001345,
+      "macro_steps": 5000,
+      "final_time": 5.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 632.0567538820324,
+        "process_elapsed_seconds": 643.7392895710072,
+        "forward_seconds": null,
+        "norm_and_output_seconds": null,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 251.01893214945449,
+        "CN_CUDA_event_seconds_sum": 250.84920015907286,
+        "norm_CPU_seconds_sum": 304.1617914927774,
+        "theta_transfer_seconds_sum": 6.99211927462602
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "norm_frames_recorded": 5001,
+        "cn_calls_completed": 5000,
+        "last_state_frame": 5000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 5000,
+        "accepted_calls": 5000,
+        "calls_without_attempt_details": 0,
+        "total_recorded_attempts": 5001,
+        "failed_true_guard_attempt_count": 1,
+        "restarts": 1,
+        "retained_restart_endpoint_count": 2,
+        "maximum_total_iterations_started": 140,
+        "maximum_accepted_relative_residual": 9.999075197977567e-11,
+        "maximum_failed_attempt_relative_residual": 1.8439760587393132e-10,
+        "interpretation": "Rejected intermediate attempts are retained. The original exact-breakdown restart and total iteration cap govern acceptance; no new tolerance is introduced here.",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/polar_sobolev_D2_grid1000/summary.json",
+      "curve": "data/evaluations/polar_sobolev_D2_grid1000/complete_history.npz",
+      "solver_settings": {
+        "transport": {
+          "tolerance": 1e-10,
+          "maxiter": 300,
+          "x0": "theta_old",
+          "equation": "Original frozen CN"
+        },
+        "norm": {
+          "eps": 1e-08,
+          "residual_tolerance": 1e-08,
+          "solver": "CPU FastPolarNorm",
+          "primary_value": "Original GPU area inner product; returned eta is not altered",
+          "every_frame_requires": "FastPolarNorm.passed AND original GPU true residual guard"
+        },
+        "failed_norm_policy": "Retain diagnostics/fields and stop; no valid rate",
+        "failed_transport_policy": "Retain failure/restart fields and stop; no partial fit",
+        "partial_fits_prohibited": true
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "cartesian_C1_dt_half",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "Exact pinned IF raw row u[n] throughout original macro interval n and all CFL/CN substeps; no adjacent averaging",
+      "operator": "Original centered Cartesian FV, projected velocity, CN/CFL, Neumann norm; IF interval control",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "fit": {
+        "rate": 2.4210649370328188,
+        "slope": -2.4210649370328188,
+        "intercept": -1.4613593549987807,
+        "R_squared": 0.8664324398583553,
+        "log_rmse": 0.2746836566364234,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.05321382187086842,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 201.38067673897604,
+        "process_elapsed_seconds": 203.18251501600025,
+        "forward_seconds": 184.5366980516119,
+        "norm_and_output_seconds": 12.38154920306988,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 164.49440509465057
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 9520,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_C1_dt_half/summary.json",
+      "curve": "data/evaluations/cartesian_C1_dt_half/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "cartesian_C1_grid1000",
+      "family": "cartesian",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "Exact pinned IF raw row u[n] throughout original macro interval n and all CFL/CN substeps; no adjacent averaging",
+      "operator": "Original centered Cartesian FV, projected velocity, CN/CFL, Neumann norm; IF interval control",
+      "control_array_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "fit": {
+        "rate": 2.413443029614529,
+        "slope": -2.413443029614529,
+        "intercept": -1.4640521929549164,
+        "R_squared": 0.8637634583946603,
+        "log_rmse": 0.27696805481157094,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.0537073743256804,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 351.7765594639932,
+        "process_elapsed_seconds": 353.5519036370097,
+        "forward_seconds": 299.5442098713247,
+        "norm_and_output_seconds": 48.81019738217583,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 243.124782051309
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 9291,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_C1_grid1000/summary.json",
+      "curve": "data/evaluations/cartesian_C1_grid1000/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "cartesian_C2_dt_half",
+      "family": "cartesian",
+      "grid": 500,
+      "time_factor": 2,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "Exact pinned IF raw row u[n] throughout original macro interval n and all CFL/CN substeps; no adjacent averaging",
+      "operator": "Original centered Cartesian FV, projected velocity, CN/CFL, Neumann norm; IF interval control",
+      "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "fit": {
+        "rate": 1.8405560552851756,
+        "slope": -1.8405560552851756,
+        "intercept": -1.179681025275156,
+        "R_squared": 0.9103881714759394,
+        "log_rmse": 0.16686361682708095,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.0481208090776385,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 144.93183088698424,
+        "process_elapsed_seconds": 146.2088244309998,
+        "forward_seconds": 129.3678150094347,
+        "norm_and_output_seconds": 12.202152457262855,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 110.63787055423018
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 7144,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_C2_dt_half/summary.json",
+      "curve": "data/evaluations/cartesian_C2_dt_half/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "cartesian_C2_grid1000",
+      "family": "cartesian",
+      "grid": 1000,
+      "time_factor": 1,
+      "archive_job": "1851076",
+      "actual_evaluation_job": "1851076",
+      "control_time_map": "Exact pinned IF raw row u[n] throughout original macro interval n and all CFL/CN substeps; no adjacent averaging",
+      "operator": "Original centered Cartesian FV, projected velocity, CN/CFL, Neumann norm; IF interval control",
+      "control_array_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "fit": {
+        "rate": 1.841460837805229,
+        "slope": -1.841460837805229,
+        "intercept": -1.179397194778741,
+        "R_squared": 0.9105534913628238,
+        "log_rmse": 0.16677643635085387,
+        "samples": 1001,
+        "interval": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0,
+        "macro_time_grid_max_arithmetic_difference": 1.1102230246251565e-16
+      },
+      "terminal_norm": 0.04795649057051736,
+      "macro_steps": 1000,
+      "final_time": 1.0,
+      "clocks": {
+        "evaluation_job": "1851076",
+        "evaluator_elapsed_seconds": 253.20871432800777,
+        "process_elapsed_seconds": 255.00630335701862,
+        "forward_seconds": 201.69774835533462,
+        "norm_and_output_seconds": 48.108402069075964,
+        "scope": "Evaluation only; polar missing forward_seconds is not replaced by CN-only time",
+        "CN_host_seconds_sum": 148.14936408691574
+      },
+      "recorded_failures": [],
+      "norm_failure_frames": [],
+      "retained_progress": {
+        "verified_norm_samples": 1001,
+        "completed_macrosteps": 1000
+      },
+      "retained_runtime_attempts": {
+        "logged_CN_calls": 6757,
+        "final_failed_calls": 0,
+        "internal_attempt_scope": "Only the original logged call diagnostics; not an independent archive of every internal GMRES attempt",
+        "details": "Full rejected-attempt records remain in the bound original comparison and solver logs; no retries are hidden by this compact index."
+      },
+      "role": "returned_control_refinement",
+      "summary": "data/evaluations/cartesian_C2_grid1000/summary.json",
+      "curve": "data/evaluations/cartesian_C2_grid1000/curve.npz",
+      "solver_settings": {
+        "solver_tolerances": {
+          "projection": 1e-12,
+          "transport": 1e-12,
+          "norm": 1e-08
+        }
+      },
+      "source_version": "final_refinements_1851076"
+    },
+    {
+      "id": "historical_N2",
+      "role": "historical_pair_not_current_C1",
+      "optimizer_job": "1836559",
+      "evaluation_job": "1849000",
+      "control": {
+        "file": {
+          "sha256": "318845de704dead9a7ef491d94ade48922f1757bc253bb74d760c85562769073",
+          "bytes": 16268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N2/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "926da6199143e702a87dd1c225884ff6289e3c3160839b0fade31a0da271174a"
+      },
+      "original_optimizer_source_freeze": {
+        "sha256": "83c6e776f7a0d5691084073fae0e02d4ccbcc0a6712b0dc0e46cc22a669c14c7",
+        "bytes": 3992,
+        "archival_origin": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/c1_source_freeze.json",
+        "included_in_package": false
+      },
+      "summary": "data/evaluations/historical_N2/summary.json",
+      "curve": "data/evaluations/historical_N2/curve.npz",
+      "source_version": "cartesian_interval_1849000",
+      "grid": 500,
+      "steps": 1000,
+      "T": 1.0,
+      "control_time_map": "u[n] throughout original macro interval n; same coefficient in all CFL/CN substeps",
+      "solver_settings": {
+        "projection": 1e-12,
+        "transport": 1e-12,
+        "norm": 1e-08
+      },
+      "fit": {
+        "rate": 2.4040591420818465,
+        "slope": -2.4040591420818465,
+        "intercept": -2.021400035463464,
+        "r_squared": 0.7790821887422378,
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0
+      },
+      "terminal_norm": 0.016484740167952452,
+      "frozen_checker_caveat": "Original checker FAIL retained: one bitwise comparison of summarized rate difference differs by 8.88e-16. Independent actual-array review and 70-digit saved-curve calculation support reported rounded values; no equation residual tolerance was changed.",
+      "control_file": "data/controls/historical_N2.npy"
+    },
+    {
+      "id": "historical_N4",
+      "role": "historical_pair_not_current_C1",
+      "optimizer_job": "1837158",
+      "evaluation_job": "1849000",
+      "control": {
+        "file": {
+          "sha256": "a3ed5e6a7dee1d3cbe69c2eb184418f63d3d91e60584eddc325d5e655fa3c27d",
+          "bytes": 32268,
+          "archival_origin": "tex/SISC-revision/audit/zuazua_numerical_closure_20261024/returns/1849000/files/results/interval/N4/bound_control.npz",
+          "included_in_package": false
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          4
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426"
+      },
+      "original_optimizer_source_freeze": {
+        "sha256": "98b844f94da29e868c6b655f2eda6d1c91b42f20c384326c3475724137e4af9f",
+        "bytes": 3752,
+        "archival_origin": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/candidate/source_freeze.json",
+        "included_in_package": false
+      },
+      "summary": "data/evaluations/historical_N4/summary.json",
+      "curve": "data/evaluations/historical_N4/curve.npz",
+      "source_version": "cartesian_interval_1849000",
+      "grid": 500,
+      "steps": 1000,
+      "T": 1.0,
+      "control_time_map": "u[n] throughout original macro interval n; same coefficient in all CFL/CN substeps",
+      "solver_settings": {
+        "projection": 1e-12,
+        "transport": 1e-12,
+        "norm": 1e-08
+      },
+      "fit": {
+        "rate": 2.781486163207023,
+        "slope": -2.781486163207023,
+        "intercept": -2.559674656460695,
+        "r_squared": 0.7225257275366226,
+        "samples": 1001,
+        "window": [
+          0.0,
+          1.0
+        ],
+        "discarded_samples": 0
+      },
+      "terminal_norm": 0.010437275817554964,
+      "frozen_checker_caveat": "Original checker FAIL retained: one bitwise comparison of summarized rate difference differs by 8.88e-16. Independent actual-array review and 70-digit saved-curve calculation support reported rounded values; no equation residual tolerance was changed.",
+      "control_file": "data/controls/historical_N4.npy"
+    }
+  ],
+  "controls": {
+    "polar_interface_D1": "data/controls/polar_interface_D1.npy",
+    "polar_interface_D2": "data/controls/polar_interface_D2.npy",
+    "polar_sobolev_D1": "data/controls/polar_sobolev_D1.npy",
+    "polar_sobolev_D2": "data/controls/polar_sobolev_D2.npy",
+    "cartesian_C1": "data/controls/cartesian_C1.npy",
+    "cartesian_C2": "data/controls/cartesian_C2.npy",
+    "cartesian_SobC1": "data/controls/cartesian_SobC1.npy",
+    "cartesian_SobC2": "data/controls/cartesian_SobC2.npy",
+    "historical_N2": "data/controls/historical_N2.npy",
+    "historical_N4": "data/controls/historical_N4.npy"
+  },
+  "diagnostics": {
+    "original_four_case": {
+      "job": "1848962",
+      "direction_pass_counts": {
+        "C1": {
+          "initial": 0,
+          "final": 1
+        },
+        "C2": {
+          "initial": 3,
+          "final": 3
+        },
+        "D1": {
+          "initial": 3,
+          "final": 3
+        },
+        "D2": {
+          "initial": 3,
+          "final": 3
+        }
+      },
+      "directions_per_point": 3,
+      "scope": "Production implementation at frozen initial and returned controls; every prescribed h retained."
+    },
+    "C1_DD": {
+      "job": "1851085",
+      "role": "DIAGNOSTIC_ONLY_NOT_DEPLOYED_OR_REOPTIMIZED",
+      "direction_pass_counts": {
+        "initial": 1,
+        "final": 3
+      },
+      "directions_per_point": 3
+    },
+    "N4_original": {
+      "job": "1851079",
+      "role": "HISTORICAL_PRODUCTION_IMPLEMENTATION_DIAGNOSTIC",
+      "direction_pass_counts": {
+        "initial": 1,
+        "final": 0
+      },
+      "directions_per_point": 3,
+      "interpretation": "Completion and source integrity do not mean the original Taylor/centered criteria passed. No unique formula-error versus roundoff attribution is claimed."
+    },
+    "C1_joint_material": {
+      "job": "1851090",
+      "scope": "DD fixed final C1 control; reuse 100k/r1 from 1851082, add 400k/r1 and 400k/r2. No optimization and no continuous-convergence certification."
+    }
+  },
+  "runtime_policies": {
+    "original_interface": {
+      "dtype": "float64",
+      "midpoint_residual": "max(abs(X_next-X_n-dt*f((X_n+X_next)/2))) <= 2e-16*(1+max(abs(X_n))); maximum over all markers and coordinates",
+      "maximum_residual_checks": 30,
+      "matrix_rejection": "abs(det(I-dt*G/2)) < 1e-14",
+      "nonfinite_or_exhaustion": "Raise; optimizer records EVALUATION_FAILED_UNCONVERGED and preserves last committed state. No automatic time-step change.",
+      "adjoint": "Direct independent 2x2 linear solves, no fixed adjoint iteration truncation.",
+      "trajectory_cache": "Full time-step trajectory retained; objective/gradient cache reused at identical controls. Files and cache statistics are bound by per-job source/summary.",
+      "stationarity": "normalized projected residual, tolerance 1e-6; checked on current committed iterate"
+    },
+    "trial_step": {
+      "formula": "eta0=min(1e8, target/||d||_h, B/||d||_infinity); target=tau before first accepted step, otherwise min(tau,2*||previous accepted projected displacement||_h)",
+      "restart": "l2_step_memory_all retains displacement memory after restart; raw L2 PR direction is not normalized or clipped",
+      "backtracking_factor": 0.5,
+      "maximum_halvings": 60,
+      "maximum_trial_values_per_direction": 61,
+      "minimum_eta": "No separate minimum eta in manuscript_pr mode. The legacy eta<1e-10 condition does not apply.",
+      "acceptance": "Project before objective, require nonzero feasible displacement and negative slope, Armijo using actual displacement; failed PR direction/search falls back to projected negative gradient.",
+      "budget": {
+        "accepted_updates": 100,
+        "seconds": 80000
+      }
+    },
+    "final_cartesian": {
+      "precision": "float64",
+      "equation": "Finite-volume central transport with original CN/GMRES and CFL=0.9 subdivision; Neumann DCT direct solve for face projection and norm",
+      "tolerances": {
+        "projection_true_relative_residual": 1e-12,
+        "CN_true_relative_residual": 1e-12,
+        "norm_true_relative_residual": 1e-08
+      },
+      "GMRES": {
+        "max_iter": 2000,
+        "restart": 40,
+        "fallback": "Original fallback retained, followed by true-residual acceptance check"
+      },
+      "norm_shift": 0,
+      "control_time_map": "IF C1/C2 and historical N2/N4: original coefficient row on each interval. Sob C1/C2: original adjacent velocity average 0.5*(v(u[n])+v(u[min(n+1,999)])), with original arithmetic grouping.",
+      "failure": "Save diagnostics and available fields; no fitted rate from a failed/partial trajectory."
+    },
+    "final_polar": {
+      "precision": "float64",
+      "geometry": {
+        "R": 0.5,
+        "Nr_base": 500,
+        "Nphi_base": 500
+      },
+      "flux": "Shared-vertex compatible Doswell flux, conservative central/CN assembly",
+      "CN": {
+        "solver": "BiCGSTAB with verified true residual",
+        "tolerance": 1e-10,
+        "total_iteration_cap": 300,
+        "initial_guess": "previous theta",
+        "restart": "A failed true guard after an exact rho/denominator zero can authorize a restart from the current iterate; original total budget retained, rejected attempts and endpoint fields saved."
+      },
+      "norm": {
+        "solver": "Angular FFT and symmetric radial direct solve; original area-weighted inner product and independent original-GPU true-residual guard",
+        "shift_delta": 1e-08,
+        "tolerance": 1e-08,
+        "mean": "area-weighted mean removed"
+      },
+      "control_time_map": "u[n] on the original interval; repeat each row for time refinement",
+      "failure": "Nonfinite/negative norm quadratic form or failed final residual: retain evidence and stop; no valid full-horizon fit from partial data."
+    },
+    "fits": "Unweighted least-squares fit of log(norm) on all 1001 Cartesian samples in [0,1] or all 5001 polar samples in [0,5]; time refinements retain the original macro sampling. No deleted points or fitted-window selection."
+  },
+  "interface_optimizations": [
+    {
+      "case": "C1",
+      "job": "1848629",
+      "control": {
+        "file": {
+          "path": "data/controls/C1/optimizer/latest.npz",
+          "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7",
+          "bytes": 49060,
+          "original_sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7"
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56"
+      },
+      "summary": {
+        "path": "data/controls/C1/optimizer/summary.json",
+        "sha256": "26cd8a6117ee8ed2942438aad5c00938c9c10941b6e4c413bbc21635d10db625",
+        "bytes": 164879,
+        "original_sha256": "26cd8a6117ee8ed2942438aad5c00938c9c10941b6e4c413bbc21635d10db625"
+      },
+      "accepted_and_rejected_history": {
+        "path": "data/controls/C1/optimizer/history.json",
+        "sha256": "f3373d231217bfedeaba8536fb4553d7a45fca2ad7f80b315573c923a5f7a6d0",
+        "bytes": 141989,
+        "original_sha256": "f3373d231217bfedeaba8536fb4553d7a45fca2ad7f80b315573c923a5f7a6d0"
+      },
+      "source_manifest": {
+        "path": "runtime/original_interface/C1/SOURCE_MANIFEST.json",
+        "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+        "bytes": 6410,
+        "original_sha256": "07bd410aada02a07261c24fe43b2b504c4ecd4e52643e65bab5a3b6b7750c0e8"
+      },
+      "production_runtime_files": [
+        {
+          "path": "runtime/original_interface/C1/runtime/cached_marker.py",
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "bytes": 5263,
+          "original_sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/fused_marker.py",
+          "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+          "bytes": 5504,
+          "original_sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/graph_cached_marker.py",
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "bytes": 2484,
+          "original_sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/graph_marker.py",
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "bytes": 7938,
+          "original_sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/model_core.py",
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "bytes": 3230,
+          "original_sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/triton_pointwise.py",
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "bytes": 7464,
+          "original_sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/utils/ODE_solver.py",
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "bytes": 5393,
+          "original_sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/utils/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/utils/tools.py",
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "bytes": 3398,
+          "original_sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/utils/tools_polar.py",
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "bytes": 13189,
+          "original_sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+        },
+        {
+          "path": "runtime/original_interface/C1/runtime/utils/validated_midpoint.py",
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "bytes": 2162,
+          "original_sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+        },
+        {
+          "path": "runtime/original_interface/C1/interface_optimizer.py",
+          "sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+          "bytes": 25473,
+          "original_sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518"
+        },
+        {
+          "path": "runtime/original_interface/C1/model_adapter.py",
+          "sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5",
+          "bytes": 1328,
+          "original_sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5"
+        },
+        {
+          "path": "runtime/original_interface/C1/run_optimize.py",
+          "sha256": "8bf963c8a9f6fbd3b632ab6dde371ab4a6af51a448175c8767593440c408b335",
+          "bytes": 13324,
+          "original_sha256": "7c1e3dafed0ea001be459ad452b853e4fb39bafa2a07cadfcc054a7849448a24"
+        }
+      ],
+      "dimensions": {
+        "markers": 100000,
+        "steps": 1000,
+        "T": 1.0,
+        "epsilon": 1e-08,
+        "midpoint_tol": 2e-16,
+        "midpoint_max_iterations": 30,
+        "radius": 10.0
+      },
+      "trial_step_config": {
+        "mode": "manuscript_pr",
+        "max_updates": 100,
+        "time_budget_seconds": 80000.0,
+        "initial_origin": "C1_initial",
+        "step_policy": "l2_step_memory_all",
+        "initial_trial_l2": 0.1,
+        "trial_component_bound": 0.5,
+        "step_growth": 2.0,
+        "max_backtracks": 60,
+        "maximum_eta": 100000000.0
+      },
+      "termination": {
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "accepted_updates": 100,
+        "projected_residual": 7.086586386035424,
+        "stationarity_met": false,
+        "armijo_constant": 1e-08,
+        "residual_tolerance": 1e-06,
+        "dt": 0.001,
+        "radius": 10.0,
+        "counts": {
+          "value_calls": 219,
+          "gradient_calls": 101,
+          "backtracks": 119,
+          "gradient_retries": 0,
+          "resume_validation_gradient_calls": 0
+        }
+      },
+      "optimizer_seconds": 144.66080793901347,
+      "timing_scope": "After model setup; includes initial objective/gradient and checkpoint writes; excludes later transport/display evaluations. Driver wall/setup are separate in the bound summary.",
+      "environment": {
+        "torch_version": "2.8.0+cu128",
+        "cuda_version": "12.8",
+        "gpu": {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "capability": [
+            8,
+            0
+          ]
+        },
+        "backend": "cartesian_fused"
+      }
+    },
+    {
+      "case": "C2",
+      "job": "1848630",
+      "control": {
+        "file": {
+          "path": "data/controls/C2/optimizer/latest.npz",
+          "sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52",
+          "bytes": 49060,
+          "original_sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52"
+        },
+        "array_key": "control",
+        "shape": [
+          1000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a"
+      },
+      "summary": {
+        "path": "data/controls/C2/optimizer/summary.json",
+        "sha256": "8a5642eb2ca64b94a2d6d14320903b7166e14bc5bc707609371b2e19eb57640d",
+        "bytes": 168624,
+        "original_sha256": "8a5642eb2ca64b94a2d6d14320903b7166e14bc5bc707609371b2e19eb57640d"
+      },
+      "accepted_and_rejected_history": {
+        "path": "data/controls/C2/optimizer/history.json",
+        "sha256": "c89c87a11435f5330f055125e7600f3a0eecd86f67355313d833a294dd096de1",
+        "bytes": 145311,
+        "original_sha256": "c89c87a11435f5330f055125e7600f3a0eecd86f67355313d833a294dd096de1"
+      },
+      "source_manifest": {
+        "path": "runtime/original_interface/C2/SOURCE_MANIFEST.json",
+        "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729",
+        "bytes": 6410,
+        "original_sha256": "07bd410aada02a07261c24fe43b2b504c4ecd4e52643e65bab5a3b6b7750c0e8"
+      },
+      "production_runtime_files": [
+        {
+          "path": "runtime/original_interface/C2/runtime/cached_marker.py",
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "bytes": 5263,
+          "original_sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/fused_marker.py",
+          "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+          "bytes": 5504,
+          "original_sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/graph_cached_marker.py",
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "bytes": 2484,
+          "original_sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/graph_marker.py",
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "bytes": 7938,
+          "original_sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/model_core.py",
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "bytes": 3230,
+          "original_sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/triton_pointwise.py",
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "bytes": 7464,
+          "original_sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/utils/ODE_solver.py",
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "bytes": 5393,
+          "original_sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/utils/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/utils/tools.py",
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "bytes": 3398,
+          "original_sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/utils/tools_polar.py",
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "bytes": 13189,
+          "original_sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+        },
+        {
+          "path": "runtime/original_interface/C2/runtime/utils/validated_midpoint.py",
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "bytes": 2162,
+          "original_sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+        },
+        {
+          "path": "runtime/original_interface/C2/interface_optimizer.py",
+          "sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+          "bytes": 25473,
+          "original_sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518"
+        },
+        {
+          "path": "runtime/original_interface/C2/model_adapter.py",
+          "sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5",
+          "bytes": 1328,
+          "original_sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5"
+        },
+        {
+          "path": "runtime/original_interface/C2/run_optimize.py",
+          "sha256": "8bf963c8a9f6fbd3b632ab6dde371ab4a6af51a448175c8767593440c408b335",
+          "bytes": 13324,
+          "original_sha256": "7c1e3dafed0ea001be459ad452b853e4fb39bafa2a07cadfcc054a7849448a24"
+        }
+      ],
+      "dimensions": {
+        "markers": 100000,
+        "steps": 1000,
+        "T": 1.0,
+        "epsilon": 1e-08,
+        "midpoint_tol": 2e-16,
+        "midpoint_max_iterations": 30,
+        "radius": 10.0
+      },
+      "trial_step_config": {
+        "mode": "manuscript_pr",
+        "max_updates": 100,
+        "time_budget_seconds": 80000.0,
+        "initial_origin": "C2_initial",
+        "step_policy": "l2_step_memory_all",
+        "initial_trial_l2": 0.1,
+        "trial_component_bound": 0.5,
+        "step_growth": 2.0,
+        "max_backtracks": 60,
+        "maximum_eta": 100000000.0
+      },
+      "termination": {
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "accepted_updates": 100,
+        "projected_residual": 10.045960518073008,
+        "stationarity_met": false,
+        "armijo_constant": 1e-08,
+        "residual_tolerance": 1e-06,
+        "dt": 0.001,
+        "radius": 10.0,
+        "counts": {
+          "value_calls": 226,
+          "gradient_calls": 101,
+          "backtracks": 126,
+          "gradient_retries": 0,
+          "resume_validation_gradient_calls": 0
+        }
+      },
+      "optimizer_seconds": 144.7803616799938,
+      "timing_scope": "After model setup; includes initial objective/gradient and checkpoint writes; excludes later transport/display evaluations. Driver wall/setup are separate in the bound summary.",
+      "environment": {
+        "torch_version": "2.8.0+cu128",
+        "cuda_version": "12.8",
+        "gpu": {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "capability": [
+            8,
+            0
+          ]
+        },
+        "backend": "cartesian_fused"
+      }
+    },
+    {
+      "case": "D1",
+      "job": "1848605",
+      "control": {
+        "file": {
+          "path": "data/controls/D1/optimizer/latest.npz",
+          "sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858",
+          "bytes": 241060,
+          "original_sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858"
+        },
+        "array_key": "control",
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad"
+      },
+      "summary": {
+        "path": "data/controls/D1/optimizer/summary.json",
+        "sha256": "c7022c30bf8bcd3a5cb5a0455b436e9050371b98ec6ab6d7e64e1004dec41c2d",
+        "bytes": 157932,
+        "original_sha256": "c7022c30bf8bcd3a5cb5a0455b436e9050371b98ec6ab6d7e64e1004dec41c2d"
+      },
+      "accepted_and_rejected_history": {
+        "path": "data/controls/D1/optimizer/history.json",
+        "sha256": "7851d1fd11878da51d035c2f2a3b051830acc6b544014adccad85b35f84690eb",
+        "bytes": 143885,
+        "original_sha256": "7851d1fd11878da51d035c2f2a3b051830acc6b544014adccad85b35f84690eb"
+      },
+      "source_manifest": {
+        "path": "runtime/original_interface/D1/source_manifest.json",
+        "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+        "bytes": 2444,
+        "original_sha256": "b95a0f73d077f24aad6332e1cef820d2ca950529c0e47589bd7f958c87b7b7ec"
+      },
+      "production_runtime_files": [
+        {
+          "path": "runtime/original_interface/D1/runtime/cached_marker.py",
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "bytes": 5263,
+          "original_sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/fused_polar_marker.py",
+          "sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+          "bytes": 8623,
+          "original_sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/graph_cached_marker.py",
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "bytes": 2484,
+          "original_sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/graph_marker.py",
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "bytes": 7938,
+          "original_sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/model_core.py",
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "bytes": 3230,
+          "original_sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/optimized_loop.py",
+          "sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676",
+          "bytes": 27146,
+          "original_sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/polar_triton_pointwise.py",
+          "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+          "bytes": 9654,
+          "original_sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/triton_pointwise.py",
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "bytes": 7464,
+          "original_sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/utils/ODE_solver.py",
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "bytes": 5393,
+          "original_sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/utils/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/utils/tools.py",
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "bytes": 3398,
+          "original_sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/utils/tools_polar.py",
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "bytes": 13189,
+          "original_sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+        },
+        {
+          "path": "runtime/original_interface/D1/runtime/utils/validated_midpoint.py",
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "bytes": 2162,
+          "original_sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+        },
+        {
+          "path": "runtime/original_interface/D1/interface_optimizer.py",
+          "sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+          "bytes": 25473,
+          "original_sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0"
+        },
+        {
+          "path": "runtime/original_interface/D1/perf_pruned_polar_marker.py",
+          "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8",
+          "bytes": 8823,
+          "original_sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8"
+        },
+        {
+          "path": "runtime/original_interface/D1/perf_pruned_polar_pointwise.py",
+          "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34",
+          "bytes": 6037,
+          "original_sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34"
+        },
+        {
+          "path": "runtime/original_interface/D1/run_optimize.py",
+          "sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad",
+          "bytes": 10519,
+          "original_sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad"
+        }
+      ],
+      "dimensions": {
+        "markers": 100000,
+        "steps": 5000,
+        "T": 5.0,
+        "epsilon": 1e-08,
+        "midpoint_tol": 2e-16,
+        "radius": 10.0
+      },
+      "trial_step_config": {
+        "mode": "manuscript_pr",
+        "max_updates": 100,
+        "time_budget_seconds": 80000.0,
+        "initial_origin": "D1_initial",
+        "step_policy": "l2_step_memory_all",
+        "initial_trial_l2": 10.0,
+        "trial_component_bound": 50.0,
+        "step_growth": 2.0,
+        "max_backtracks": 60,
+        "maximum_eta": 100000000.0
+      },
+      "termination": {
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "accepted_updates": 100,
+        "projected_residual": 1.2233796553931955,
+        "stationarity_met": false,
+        "armijo_constant": 0.0001,
+        "residual_tolerance": 1e-06,
+        "dt": 0.001,
+        "radius": 10.0,
+        "counts": {
+          "value_calls": 221,
+          "gradient_calls": 101,
+          "backtracks": 121,
+          "gradient_retries": 0,
+          "resume_validation_gradient_calls": 0
+        }
+      },
+      "optimizer_seconds": 945.435736304993,
+      "timing_scope": "After model setup; includes initial objective/gradient and checkpoint writes; excludes later transport/display evaluations. Driver wall/setup are separate in the bound summary.",
+      "environment": {
+        "torch_version": "2.8.0+cu128",
+        "cuda_version": "12.8",
+        "gpu": {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "capability": [
+            8,
+            0
+          ]
+        },
+        "backend": "support_pruned"
+      }
+    },
+    {
+      "case": "D2",
+      "job": "1848606",
+      "control": {
+        "file": {
+          "path": "data/controls/D2/optimizer/latest.npz",
+          "sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c",
+          "bytes": 241060,
+          "original_sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c"
+        },
+        "array_key": "control",
+        "shape": [
+          5000,
+          2
+        ],
+        "dtype": "float64",
+        "c_order_values_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da"
+      },
+      "summary": {
+        "path": "data/controls/D2/optimizer/summary.json",
+        "sha256": "83370a004da92b983451aaefed1db53c5a3bb618eacbf96e9ba04721976f9c81",
+        "bytes": 128687,
+        "original_sha256": "83370a004da92b983451aaefed1db53c5a3bb618eacbf96e9ba04721976f9c81"
+      },
+      "accepted_and_rejected_history": {
+        "path": "data/controls/D2/optimizer/history.json",
+        "sha256": "d74eddb85ba56bd31ae79a0630941acc9647c6c8ef01286207652d79700de4da",
+        "bytes": 116386,
+        "original_sha256": "d74eddb85ba56bd31ae79a0630941acc9647c6c8ef01286207652d79700de4da"
+      },
+      "source_manifest": {
+        "path": "runtime/original_interface/D2/source_manifest.json",
+        "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413",
+        "bytes": 2444,
+        "original_sha256": "b95a0f73d077f24aad6332e1cef820d2ca950529c0e47589bd7f958c87b7b7ec"
+      },
+      "production_runtime_files": [
+        {
+          "path": "runtime/original_interface/D2/runtime/cached_marker.py",
+          "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+          "bytes": 5263,
+          "original_sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/fused_polar_marker.py",
+          "sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa",
+          "bytes": 8623,
+          "original_sha256": "4e92f6490d9b290ffd6dcfe40d2a929eebdf67e125b41e63045530a6bf773caa"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/graph_cached_marker.py",
+          "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+          "bytes": 2484,
+          "original_sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/graph_marker.py",
+          "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+          "bytes": 7938,
+          "original_sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/model_core.py",
+          "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+          "bytes": 3230,
+          "original_sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/optimized_loop.py",
+          "sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676",
+          "bytes": 27146,
+          "original_sha256": "bb85c506ca4d7ecab7d9e7c9a7527da2f01dc337ee262180494562ba9aa74676"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/polar_triton_pointwise.py",
+          "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52",
+          "bytes": 9654,
+          "original_sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/triton_pointwise.py",
+          "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+          "bytes": 7464,
+          "original_sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/utils/ODE_solver.py",
+          "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+          "bytes": 5393,
+          "original_sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/utils/__init__.py",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "bytes": 0,
+          "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/utils/tools.py",
+          "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+          "bytes": 3398,
+          "original_sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/utils/tools_polar.py",
+          "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+          "bytes": 13189,
+          "original_sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+        },
+        {
+          "path": "runtime/original_interface/D2/runtime/utils/validated_midpoint.py",
+          "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+          "bytes": 2162,
+          "original_sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+        },
+        {
+          "path": "runtime/original_interface/D2/interface_optimizer.py",
+          "sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0",
+          "bytes": 25473,
+          "original_sha256": "842dc0213431342faf10ad17b312c26d3205a088b5a860acbae8b4248de294e0"
+        },
+        {
+          "path": "runtime/original_interface/D2/perf_pruned_polar_marker.py",
+          "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8",
+          "bytes": 8823,
+          "original_sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8"
+        },
+        {
+          "path": "runtime/original_interface/D2/perf_pruned_polar_pointwise.py",
+          "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34",
+          "bytes": 6037,
+          "original_sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34"
+        },
+        {
+          "path": "runtime/original_interface/D2/run_optimize.py",
+          "sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad",
+          "bytes": 10519,
+          "original_sha256": "546c1e5cb2d6dd8fcc669e5d6e1b9f0d38cb2fae542a03b4986fb040e12857ad"
+        }
+      ],
+      "dimensions": {
+        "markers": 100000,
+        "steps": 5000,
+        "T": 5.0,
+        "epsilon": 1e-08,
+        "midpoint_tol": 2e-16,
+        "radius": 10.0
+      },
+      "trial_step_config": {
+        "mode": "manuscript_pr",
+        "max_updates": 100,
+        "time_budget_seconds": 80000.0,
+        "initial_origin": "D2_initial",
+        "step_policy": "l2_step_memory_all",
+        "initial_trial_l2": 5.0,
+        "trial_component_bound": 25.0,
+        "step_growth": 2.0,
+        "max_backtracks": 60,
+        "maximum_eta": 100000000.0
+      },
+      "termination": {
+        "status": "UPDATE_LIMIT_UNCONVERGED",
+        "accepted_updates": 100,
+        "projected_residual": 0.1927566215241747,
+        "stationarity_met": false,
+        "armijo_constant": 0.0001,
+        "residual_tolerance": 1e-06,
+        "dt": 0.001,
+        "radius": 10.0,
+        "counts": {
+          "value_calls": 112,
+          "gradient_calls": 101,
+          "backtracks": 12,
+          "gradient_retries": 2,
+          "resume_validation_gradient_calls": 0
+        }
+      },
+      "optimizer_seconds": 541.9715338649985,
+      "timing_scope": "After model setup; includes initial objective/gradient and checkpoint writes; excludes later transport/display evaluations. Driver wall/setup are separate in the bound summary.",
+      "environment": {
+        "torch_version": "2.8.0+cu128",
+        "cuda_version": "12.8",
+        "gpu": {
+          "name": "NVIDIA A100-SXM4-40GB",
+          "capability": [
+            8,
+            0
+          ]
+        },
+        "backend": "support_pruned"
+      }
+    }
+  ],
+  "sobolev_optimizations": [
+    {
+      "case": "C1",
+      "job": "1836358",
+      "source_freeze": {
+        "path": "evidence/original_sobolev/C1/c1_source_freeze.json",
+        "sha256": "cde6f67661ed1460c4d80bc829abf59d41e22168c444369f5696afcb802ab628",
+        "bytes": 1748,
+        "original_sha256": "bfa62a3931bdb2b4b4298e3e5e4e5a72b2937450903fb7bac868b802140a1bb9"
+      },
+      "actual_cost_source": {
+        "path": "runtime/original_sobolev/C1/utils/FONC_mixnorm.py",
+        "sha256": "148fc4ccc12c4363ac75d03e0bf344545eb87cd5eb96a45ab2681e3bf8a829c8",
+        "bytes": 31663,
+        "original_sha256": "148fc4ccc12c4363ac75d03e0bf344545eb87cd5eb96a45ab2681e3bf8a829c8"
+      },
+      "summary": {
+        "path": "evidence/original_sobolev/C1/summary.json",
+        "sha256": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891",
+        "bytes": 1851,
+        "original_sha256": "d3aab54c410fc0654067c43003ad5eccfb9cf18ee5d02ed2377e2976118e5891"
+      },
+      "terminal_objective": "one half of squared computed terminal Hminus1 norm",
+      "penalty": "dt/2 sum u_n^T Q u_n; Q=lambda*M, lambda=4e-5; full polar cross term",
+      "coefficient_ball_projection": false,
+      "historical_solver_and_stop": {
+        "status": "ORIGINAL_OBJECTIVE_CHANGE_STOP",
+        "optimizer_wall_seconds": 7294.297588231973,
+        "optimizer_time_scope": "Original loop only; setup and final report excluded",
+        "projection_cg": {
+          "tolerance": 1e-12,
+          "max_iterations": 500
+        },
+        "norm_cg": {
+          "tolerance": 1e-06,
+          "max_iterations": 1000
+        },
+        "gmres": {
+          "tolerance": 1e-12,
+          "max_iterations": 2000,
+          "restart": 40
+        }
+      },
+      "interpretation": "These historical optimizer diagnostics are not repaired or certified by later frozen-control transport reevaluation."
+    },
+    {
+      "case": "C2",
+      "job": "1836359",
+      "source_freeze": {
+        "path": "evidence/original_sobolev/C2/c2_source_freeze.json",
+        "sha256": "c7d52e658782fcff38ac58a62fccb5592ad11a282153c22dface255aa2562c2d",
+        "bytes": 1748,
+        "original_sha256": "2d7e18c1fff4e06714e1ed69b6e23501ee54445781daaf9aa488120af74aad48"
+      },
+      "actual_cost_source": {
+        "path": "runtime/original_sobolev/C2/utils/FONC_mixnorm.py",
+        "sha256": "148fc4ccc12c4363ac75d03e0bf344545eb87cd5eb96a45ab2681e3bf8a829c8",
+        "bytes": 31663,
+        "original_sha256": "148fc4ccc12c4363ac75d03e0bf344545eb87cd5eb96a45ab2681e3bf8a829c8"
+      },
+      "summary": {
+        "path": "evidence/original_sobolev/C2/summary.json",
+        "sha256": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152",
+        "bytes": 1836,
+        "original_sha256": "922f506fdc393a9470307caab3ff6ca04e9236426224784699fabc0463ac5152"
+      },
+      "terminal_objective": "one half of squared computed terminal Hminus1 norm",
+      "penalty": "dt/2 sum u_n^T Q u_n; Q=lambda*M, lambda=4e-5; full polar cross term",
+      "coefficient_ball_projection": false,
+      "historical_solver_and_stop": {
+        "status": "ORIGINAL_OBJECTIVE_CHANGE_STOP",
+        "optimizer_wall_seconds": 14202.632825850043,
+        "optimizer_time_scope": "Original loop only; setup and final report excluded",
+        "projection_cg": {
+          "tolerance": 1e-12,
+          "max_iterations": 500
+        },
+        "norm_cg": {
+          "tolerance": 1e-06,
+          "max_iterations": 1000
+        },
+        "gmres": {
+          "tolerance": 1e-12,
+          "max_iterations": 2000,
+          "restart": 40
+        }
+      },
+      "interpretation": "These historical optimizer diagnostics are not repaired or certified by later frozen-control transport reevaluation."
+    },
+    {
+      "case": "D1",
+      "job": "1836362",
+      "source_freeze": {
+        "path": "evidence/original_sobolev/D1/d1_source_freeze.json",
+        "sha256": "24815b734bef689ad0b062d567da1f8d96fa9ac98fe694528bb75db5a70373a3",
+        "bytes": 1929,
+        "original_sha256": "f1811ba1d0ade2296af50d2380fc61a3e3c65dc6a5ddc5f3b8bb1f97ac62a0a9"
+      },
+      "actual_cost_source": {
+        "path": "runtime/original_sobolev/D1/main.py",
+        "sha256": "6f96d53e246de6481cd740d49061f150f34f17213f67f6ed3b2456c12fd4086d",
+        "bytes": 11085,
+        "original_sha256": "6f96d53e246de6481cd740d49061f150f34f17213f67f6ed3b2456c12fd4086d"
+      },
+      "summary": {
+        "path": "evidence/original_sobolev/D1/benchmark_summary.json",
+        "sha256": "4a6d47a6612723c480f89643f4d9d446f29224d943793c72b966119bcafd4910",
+        "bytes": 2518,
+        "original_sha256": "4a6d47a6612723c480f89643f4d9d446f29224d943793c72b966119bcafd4910"
+      },
+      "terminal_objective": "one half of squared computed terminal Hminus1 norm",
+      "penalty": "dt/2 sum u_n^T Q u_n; Q=lambda*M, lambda=4e-5; full polar cross term",
+      "coefficient_ball_projection": false,
+      "historical_solver_and_stop": {
+        "original_stop_reason": "LINE_SEARCH_FAILED",
+        "computation_seconds": 23875.324503589887,
+        "time_scope": "Initial forward through original optimizer stop, including original history norms, adjoint and gradient; excludes initialization, matrix assembly, final save, fits and plots.",
+        "parameters": {
+          "Nr": 500,
+          "Nphi": 500,
+          "T": 5.0,
+          "Mt": 5000,
+          "Mv": 5000,
+          "lambda_value": 4e-05,
+          "control_penalty_matrix": [
+            [
+              7.428673923202195e-07,
+              9.832389155279354e-09
+            ],
+            [
+              9.832389155279354e-09,
+              4.5087355746874435e-10
+            ]
+          ],
+          "norm_solver": "CG",
+          "norm_maxiter": 800,
+          "norm_tol": 1e-10,
+          "CN_solver": "BiCGSTAB",
+          "CN_maxiter": 300,
+          "CN_tol": 1e-10,
+          "max_outer_iterations": 100
+        }
+      },
+      "interpretation": "These historical optimizer diagnostics are not repaired or certified by later frozen-control transport reevaluation."
+    },
+    {
+      "case": "D2",
+      "job": "1836364",
+      "source_freeze": {
+        "path": "evidence/original_sobolev/D2/d2_source_freeze.json",
+        "sha256": "46f01ffd51c4576e26e62201ef7a1f47c3a9aebd15773ba1eebe8d22aeee1a59",
+        "bytes": 1929,
+        "original_sha256": "a89ba09b329dcbc19c29446a284b9f33d550194dcb18a98aa946a07f5db9a292"
+      },
+      "actual_cost_source": {
+        "path": "runtime/original_sobolev/D2/main.py",
+        "sha256": "6f96d53e246de6481cd740d49061f150f34f17213f67f6ed3b2456c12fd4086d",
+        "bytes": 11085,
+        "original_sha256": "6f96d53e246de6481cd740d49061f150f34f17213f67f6ed3b2456c12fd4086d"
+      },
+      "summary": {
+        "path": "evidence/original_sobolev/D2/benchmark_summary.json",
+        "sha256": "1a2d234910d3033864456ab89378af515b45c630d96cfd01f396a5435f73967b",
+        "bytes": 2511,
+        "original_sha256": "1a2d234910d3033864456ab89378af515b45c630d96cfd01f396a5435f73967b"
+      },
+      "terminal_objective": "one half of squared computed terminal Hminus1 norm",
+      "penalty": "dt/2 sum u_n^T Q u_n; Q=lambda*M, lambda=4e-5; full polar cross term",
+      "coefficient_ball_projection": false,
+      "historical_solver_and_stop": {
+        "original_stop_reason": "LINE_SEARCH_FAILED",
+        "computation_seconds": 34318.630711531965,
+        "time_scope": "Initial forward through original optimizer stop, including original history norms, adjoint and gradient; excludes initialization, matrix assembly, final save, fits and plots.",
+        "parameters": {
+          "Nr": 500,
+          "Nphi": 500,
+          "T": 5.0,
+          "Mt": 5000,
+          "Mv": 5000,
+          "lambda_value": 4e-05,
+          "control_penalty_matrix": [
+            [
+              7.428673923202195e-07,
+              9.832389155279354e-09
+            ],
+            [
+              9.832389155279354e-09,
+              4.5087355746874435e-10
+            ]
+          ],
+          "norm_solver": "CG",
+          "norm_maxiter": 800,
+          "norm_tol": 1e-10,
+          "CN_solver": "BiCGSTAB",
+          "CN_maxiter": 300,
+          "CN_tol": 1e-10,
+          "max_outer_iterations": 100
+        }
+      },
+      "interpretation": "These historical optimizer diagnostics are not repaired or certified by later frozen-control transport reevaluation."
+    }
+  ]
+}

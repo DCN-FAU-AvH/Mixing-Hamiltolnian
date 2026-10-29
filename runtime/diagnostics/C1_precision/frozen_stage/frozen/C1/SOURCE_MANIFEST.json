@@ -1,0 +1,150 @@
+{
+  "schema_version": 1,
+  "scope": "C1/C2 predeclared small-trial candidate: original C Armijo c1=1e-8, raw L2 PR+ and all-memory trial L2 0.1/component 0.5; original model, controls, Q/R, discretization and kernels unchanged",
+  "files": {
+    "runtime/cached_marker.py": {
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/cached_marker.py",
+      "copy": "byte-identical"
+    },
+    "runtime/fused_marker.py": {
+      "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/fused_marker.py",
+      "copy": "byte-identical"
+    },
+    "runtime/graph_cached_marker.py": {
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/graph_cached_marker.py",
+      "copy": "byte-identical"
+    },
+    "runtime/graph_marker.py": {
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/graph_marker.py",
+      "copy": "byte-identical"
+    },
+    "runtime/model_core.py": {
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/model_core.py",
+      "copy": "byte-identical"
+    },
+    "runtime/shared_control_cost.json": {
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/shared_control_cost.json",
+      "copy": "byte-identical"
+    },
+    "runtime/triton_pointwise.py": {
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/triton_pointwise.py",
+      "copy": "byte-identical"
+    },
+    "runtime/utils/ODE_solver.py": {
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/ODE_solver.py",
+      "copy": "byte-identical"
+    },
+    "runtime/utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/__init__.py",
+      "copy": "byte-identical"
+    },
+    "runtime/utils/tools.py": {
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/tools.py",
+      "copy": "byte-identical"
+    },
+    "runtime/utils/tools_polar.py": {
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/tools_polar.py",
+      "copy": "byte-identical"
+    },
+    "runtime/utils/validated_midpoint.py": {
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723",
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/validated_midpoint.py",
+      "copy": "byte-identical"
+    },
+    "interface_optimizer.py": {
+      "sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/candidate_cartesian/interface_optimizer.py",
+      "copy": "Exactly one numerical literal changed: ARMIJO_C1 1e-4 -> 1e-8; all other bytes identical"
+    },
+    "model_adapter.py": {
+      "sha256": "e48f53d2f8f6db89cbc98ecd82a92a33cc96b97b16465eb15bc8864ad87e86c5",
+      "origin": "new fixed-C1/C2 parameter adapter; no numerical kernel changes"
+    }
+  },
+  "fixed_model": {
+    "markers": 100000,
+    "steps": 1000,
+    "T": 1.0,
+    "dt": 0.001,
+    "modes": 2,
+    "Q": [
+      [
+        1e-05,
+        0.0
+      ],
+      [
+        0.0,
+        1e-05
+      ]
+    ],
+    "lambda": 4e-05,
+    "R": 10.0,
+    "epsilon": 1e-08,
+    "segment_epsilon": "epsilon/(markers-1)",
+    "midpoint_tol": 2e-16,
+    "midpoint_max_iterations": 30,
+    "checkpoint_stride": 64,
+    "precision": "float64",
+    "remeshing": false
+  },
+  "new_optimizer_default": {
+    "mode": "manuscript_pr",
+    "step_policy": "l2_step_memory_all",
+    "trial_l2": 0.1,
+    "trial_component_bound": 0.5,
+    "updates": 100,
+    "resource_seconds": 80000.0,
+    "armijo_c1": 1e-08,
+    "projected_residual_tol": 1e-06
+  },
+  "evidence": {
+    "tex/SISC-revision/audit/round3_20261002/c1_fused_kernel/actual_benchmark_1830410_verification.json": {
+      "sha256": "1df5f5260d0ce965366034a745b2668f0346773ed53149480a6b75baac0f3a4b",
+      "runtime_dependency": false
+    },
+    "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/c1_source_freeze.json": {
+      "sha256": "838546ef6727fe260d66c1471fb74bcb2bf4ef9b89abe6bfbb3e3e6104fdbb51",
+      "runtime_dependency": false
+    },
+    "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/independent_source_review.json": {
+      "sha256": "3dc1cc287832c266bac9e75db9d0dcc88ddaa1380236a888d7fd631b46e71823",
+      "runtime_dependency": false
+    }
+  },
+  "controlled_comparison": {
+    "cases": [
+      "C1",
+      "C2"
+    ],
+    "base_candidate": "candidate_cartesian_c1armijo8",
+    "base_manifest_sha256": "a01c7d79946a3327edac5078520004d57b2b6187fa188416097f5f921d263665",
+    "base_optimizer_sha256": "5a315de27b0e3d2a5008c409523018c92f998cff56f242f7729ce4b32677f518",
+    "guarded_sources_changed": [],
+    "numerical_changes_from_armijo8_trial5_25": {
+      "initial_trial_l2": [
+        5.0,
+        0.1
+      ],
+      "trial_component_bound": [
+        25.0,
+        0.5
+      ]
+    },
+    "primary_c1e4_comparison_requires_two_changes": "Armijo c1=1e-8 and small trial bounds; no single-factor causal attribution to trial bounds against the original strict-C2 candidate",
+    "same_updates": 100,
+    "same_resource_seconds": 80000.0,
+    "no_roundoff_recovery": true,
+    "reason": "Predeclared original-scale line-search caps for a narrower stability comparison; no change to physical/control parameters and no guarantee of gradient FD pass or downstream mixing rate."
+  }
+}

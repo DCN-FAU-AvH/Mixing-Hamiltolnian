@@ -1,0 +1,38 @@
+{
+  "status": "SOURCE_BOUND_CANDIDATE_NOT_DEPLOYED",
+  "retained_original_files": [
+    {
+      "source": "ARCHIVED_MACHINE_PATH",
+      "copy": "original/tools_polar.py",
+      "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d"
+    },
+    {
+      "source": "ARCHIVED_MACHINE_PATH",
+      "copy": "original/operators_polar.py",
+      "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1"
+    }
+  ],
+  "other_source_bindings": [
+    {
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    {
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    {
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "9aba0f069dfa447e168f8fc84eeb35d8482382b1eb904fe5ebc5526e833e6327"
+    },
+    {
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "9aba0f069dfa447e168f8fc84eeb35d8482382b1eb904fe5ebc5526e833e6327"
+    },
+    {
+      "path": "ARCHIVED_MACHINE_PATH",
+      "sha256": "9f13170810c6db98ff6b46e398877113ffc25f974bb755c459d743dffd5aa381"
+    }
+  ],
+  "mutation_scope": "new polar_candidate directory only"
+}

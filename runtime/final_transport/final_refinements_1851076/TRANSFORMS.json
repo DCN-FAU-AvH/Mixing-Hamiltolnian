@@ -1,0 +1,94 @@
+[
+  {
+    "target": "polar/run_compatible_rate.py",
+    "original_source": "zuazua_numerical_closure_20261024/returns/1848984/files/run_compatible_rate.py",
+    "original_sha256": "b53cb83829d1a55bdd750de029dc08d6970c1d1abbc93c385f47c604251903de",
+    "transformed_sha256": "8697d0e6862897fb741258dc9e2ce89d19cf53ea92d629ebdebc935be30de933",
+    "changes": [
+      {
+        "before": "choices=(500,), default=500",
+        "after": "choices=(500,1000), default=500"
+      },
+      {
+        "before": "choices=(1,), default=1",
+        "after": "choices=(1,2), default=1"
+      },
+      {
+        "before": "    NR = NPHI = args.grid",
+        "after": "    from supplement_guard import require_case\n    require_case('polar', args.label, args.grid, args.time_factor, args.control)\n    NR = NPHI = args.grid"
+      },
+      {
+        "before": "Only the four predeclared selected controls are permitted",
+        "after": "Only predeclared returned/initial controls are permitted"
+      },
+      {
+        "before": "        factor = .5 * (times_gpu[1] - times_gpu[0]).item()",
+        "after": "        factor = .5 * (times_gpu[1] - times_gpu[0]).item()\n        effective_factor = factor / args.time_factor"
+      },
+      {
+        "before": "cn_row = dict(step=frame, substep=substep, time_factor=args.time_factor, time_start=float(times[frame])+substep*(T/M/args.time_factor), completed=False)",
+        "after": "cn_row = dict(step=frame, substep=substep, time_factor=args.time_factor, factor=effective_factor, time_start=float(times[frame])+substep*(T/M/args.time_factor), time_end=float(times[frame])+(substep+1)*(T/M/args.time_factor), completed=False)"
+      },
+      {
+        "before": "constant_residual=float(2*factor*torch.linalg.vector_norm(constant_operator))",
+        "after": "constant_residual=float(2*effective_factor*torch.linalg.vector_norm(constant_operator))"
+      },
+      {
+        "before": "mass_bound=area_l2*info['actual_absolute_residual']+factor*continuum_mass_defect*theta_sum_norm+mass_roundoff",
+        "after": "mass_bound=area_l2*info['actual_absolute_residual']+effective_factor*continuum_mass_defect*theta_sum_norm+mass_roundoff"
+      },
+      {
+        "before": "cn_rhs=oldflat-factor*(control_gpu[frame,0]*util.spmv(A1,oldflat)+control_gpu[frame,1]*util.spmv(A2,oldflat))",
+        "after": "cn_rhs=oldflat-effective_factor*(control_gpu[frame,0]*util.spmv(A1,oldflat)+control_gpu[frame,1]*util.spmv(A2,oldflat))"
+      },
+      {
+        "before": "save_npz(out/f'cn_equation_{frame+1:05d}.npz',theta_old=theta.cpu().numpy(),",
+        "after": "save_npz(out/f'cn_equation_{frame+1:05d}_{substep:02d}.npz',theta_old=theta.cpu().numpy(),"
+      },
+      {
+        "before": "control=controls[frame],factor=factor,time_start=float(times[frame]),time_end=float(times[frame+1]))",
+        "after": "control=controls[frame],factor=effective_factor,macro_frame=frame,substep=substep,time_factor=args.time_factor,time_start=cn_row['time_start'],time_end=cn_row['time_end'])"
+      },
+      {
+        "before": "actual_rhs=oldflat-factor*(control_gpu[frame,0]*util.spmv(A1,oldflat)+control_gpu[frame,1]*util.spmv(A2,oldflat))",
+        "after": "actual_rhs=oldflat-effective_factor*(control_gpu[frame,0]*util.spmv(A1,oldflat)+control_gpu[frame,1]*util.spmv(A2,oldflat))"
+      },
+      {
+        "before": "control=controls[frame],factor=factor,\n                            attempted_new_time=float(times[frame+1]),cn_solve_returned=True)",
+        "after": "control=controls[frame],factor=effective_factor,\n                            attempted_new_time=cn_row['time_end'],cn_solve_returned=True)"
+      }
+    ]
+  },
+  {
+    "target": "cartesian/run_interval_control.py",
+    "original_source": "zuazua_numerical_closure_20261024/returns/1849000/files/candidate/run_interval_control.py",
+    "original_sha256": "079c15afe1bcf6530c141c292d7be5fcbffa633cd164fb95dd6fed9148a94c17",
+    "transformed_sha256": "0ed355b2ac6a54f364a0544964107f064645bdc7ff9e500639af33413b85ab8c",
+    "changes": [
+      {
+        "before": "from interval_common import *",
+        "after": "from final_common import *"
+      },
+      {
+        "before": "    p.add_argument('--expected-job-id',required=True)",
+        "after": "    p.add_argument('--expected-job-id',required=True)\n    p.add_argument('--grid',type=int,choices=(500,1000),required=True)\n    p.add_argument('--time-factor',type=int,choices=(1,2),required=True)"
+      },
+      {
+        "before": "    args.grid=500;args.time_factor=1;args.mode='run'",
+        "after": "    args.mode='run'\n    require_case('cartesian', args.case, args.grid, args.time_factor)"
+      },
+      {
+        "before": "'FIXED_GRID_INTERVAL_CONTROL_CORRECTION_ONLY'",
+        "after": "'FINAL_OPERATOR_FIXED_CONTROL_SENSITIVITY_ONLY'"
+      },
+      {
+        "before": "role='CORRECTED_INTERVAL_CONTROL_STRICT500'",
+        "after": "role='INITIAL_CONTROL_BASELINE' if args.case.startswith('initial_') else 'FINAL_OPERATOR_REFINEMENT'"
+      },
+      {
+        "before": "sha(HERE/'SOFTWARE_QUALIFICATION.json')",
+        "after": "sha(ROOT/'SOFTWARE_QUALIFICATION.json')"
+      }
+    ]
+  }
+]

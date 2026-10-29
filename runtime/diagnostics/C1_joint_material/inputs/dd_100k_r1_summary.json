@@ -1,0 +1,153 @@
+{
+  "status": "COMPLETE_TWO_GLOBAL_BASES",
+  "run_id": "c1_dd_fullbase_20261026a",
+  "job_id": "1851082",
+  "source_manifest_sha256": "2ae7f569f06680358887a1130471df9d7e0af5061e76fc71e9949d64ef78ea97",
+  "midpoint_tol": 2e-16,
+  "max_newton_checks": 30,
+  "original_global_stopping": true,
+  "optimization_executed": false,
+  "PDE_executed": false,
+  "gradient_executed": false,
+  "full_gradient_accuracy_claimed": false,
+  "points": {
+    "initial": {
+      "status": "EVALUATED",
+      "J": -24.215531938173964,
+      "completed_steps": 1000,
+      "seconds": 16.341065087006427,
+      "artifact": "initial.npz",
+      "sha256": "00e0abc9459ab6f022f5c293920f182b24d01d834c52e49ccd35c00aae1f59cd"
+    },
+    "final": {
+      "status": "EVALUATED",
+      "J": -285.2089998084512,
+      "completed_steps": 1000,
+      "seconds": 5.653973756998312,
+      "artifact": "final.npz",
+      "sha256": "dba2f6b30ca675b94fb1ecc16d15a395e920c1355bbce0b072eb7f861f03b8bd"
+    }
+  },
+  "seconds": 26.17580787098268,
+  "source_check": {
+    "status": "PASS_SOURCE_INPUT_PROTOCOL_ONLY",
+    "cases": {
+      "C1": {
+        "job": "1848629",
+        "source_files": 18,
+        "direction_norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0,
+            -0.012285374023777619,
+            -0.016763975467812185
+          ],
+          [
+            -0.012285374023777619,
+            1.0000000000000002,
+            0.01336674994685305
+          ],
+          [
+            -0.016763975467812185,
+            0.01336674994685305,
+            0.9999999999999999
+          ]
+        ]
+      },
+      "C2": {
+        "job": "1848630",
+        "source_files": 18,
+        "direction_norms": [
+          1.0,
+          1.0,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0,
+            -0.012285374023777619,
+            -0.016763975467812185
+          ],
+          [
+            -0.012285374023777619,
+            1.0000000000000002,
+            0.01336674994685305
+          ],
+          [
+            -0.016763975467812185,
+            0.01336674994685305,
+            0.9999999999999999
+          ]
+        ]
+      },
+      "D1": {
+        "job": "1848605",
+        "source_files": 22,
+        "direction_norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0000000000000002,
+            -0.00520101960529342,
+            0.0016843646713671496
+          ],
+          [
+            -0.00520101960529342,
+            1.0,
+            -0.004294762532642328
+          ],
+          [
+            0.0016843646713671496,
+            -0.004294762532642328,
+            0.9999999999999998
+          ]
+        ]
+      },
+      "D2": {
+        "job": "1848606",
+        "source_files": 22,
+        "direction_norms": [
+          0.9999999999999999,
+          0.9999999999999999,
+          0.9999999999999999
+        ],
+        "direction_Gram": [
+          [
+            1.0000000000000002,
+            -0.00520101960529342,
+            0.0016843646713671496
+          ],
+          [
+            -0.00520101960529342,
+            1.0,
+            -0.004294762532642328
+          ],
+          [
+            0.0016843646713671496,
+            -0.004294762532642328,
+            0.9999999999999998
+          ]
+        ]
+      }
+    },
+    "numerical_validation_executed": false,
+    "gpu_imported": false
+  },
+  "environment": {
+    "python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:57:12) \n[GCC 13.3.0]",
+    "torch": "2.8.0+cu128",
+    "triton": "3.4.0",
+    "cuda": "12.8",
+    "GPU": "NVIDIA A100-SXM4-40GB"
+  },
+  "actual_x0_values_sha256": "0600345b5efbef116fae0210154811b4098b3ffdace8cffc78388a0179d1a762",
+  "source_after_matches": true,
+  "peak_memory_bytes": 3254885376
+}

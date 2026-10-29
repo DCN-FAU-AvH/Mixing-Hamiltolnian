@@ -1,0 +1,38 @@
+{
+  "source_stage": "tex/SISC-revision/audit/zuazua_minimal_20261017/ima_unified_doswell_20261023/stages/a100imaall1023b",
+  "policy": "Byte-identical isolated transport/definition freeze; no production edits. reference_entry and IMA class are provenance references, not invoked.",
+  "files": {
+    "utils/__init__.py": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "original_relative_path": "utils/__init__.py"
+    },
+    "utils/tools_polar.py": {
+      "sha256": "cc760e26bc3cf66612be8e228119f88b2a802023e39810ae5f42acdfb246775d",
+      "original_relative_path": "utils/tools_polar.py"
+    },
+    "utils/operators_polar.py": {
+      "sha256": "c7a7de8e483b099bc39cf40bc3225c8ac336f36556efe8da80f4d88ef4d4e3f1",
+      "original_relative_path": "utils/operators_polar.py"
+    },
+    "utils/util.py": {
+      "sha256": "3dbb4098ad0f9a2115d7e33e41d97a56e203ce508e05dac46c80e459e4fac07f",
+      "original_relative_path": "utils/util.py"
+    },
+    "checked_polar_bicgstab.py": {
+      "sha256": "c11859947f1049d624e0d22387c64330b063b04c4bd9dce92f8a8ef8603fd5aa",
+      "original_relative_path": "checked_polar_bicgstab.py"
+    },
+    "ima_mix_norm_polar.py": {
+      "sha256": "490afdce596852e206d15d99328b5bdc836923cdb3ef590259b3bf97b0db6d93",
+      "original_relative_path": "ima_mix_norm_polar.py"
+    },
+    "reference_entry.py": {
+      "sha256": "010aca717eb849cf37b2351377bd507d79ab3a07fe79a6b2c95ec8f5a4c0a070",
+      "original_relative_path": "run_ima_unified.py"
+    },
+    "original_source_manifest.json": {
+      "sha256": "c22954fd394dbb670da63cf131dc790926a22050595a38cfe15879e492ab7d06",
+      "original_relative_path": "source_manifest.json"
+    }
+  }
+}

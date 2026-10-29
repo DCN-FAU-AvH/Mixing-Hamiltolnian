@@ -1,0 +1,190 @@
+{
+  "status": "PASS_MOCKED_SOFTWARE_ONLY",
+  "checks": [
+    {
+      "name": "case_failure all four independent cases attempted",
+      "passed": true
+    },
+    {
+      "name": "case_failure eligibility requires certificate",
+      "passed": true
+    },
+    {
+      "name": "case_failure aggregate status",
+      "passed": true
+    },
+    {
+      "name": "case_failure state and inventory preserved",
+      "passed": true
+    },
+    {
+      "name": "case_failure allocations bounded",
+      "passed": true
+    },
+    {
+      "name": "case_failure exact external certificate retained",
+      "passed": true
+    },
+    {
+      "name": "case_timeout all four independent cases attempted",
+      "passed": true
+    },
+    {
+      "name": "case_timeout eligibility requires certificate",
+      "passed": true
+    },
+    {
+      "name": "case_timeout aggregate status",
+      "passed": true
+    },
+    {
+      "name": "case_timeout state and inventory preserved",
+      "passed": true
+    },
+    {
+      "name": "case_timeout allocations bounded",
+      "passed": true
+    },
+    {
+      "name": "case_timeout exact external certificate retained",
+      "passed": true
+    },
+    {
+      "name": "known_failure no production eligible",
+      "passed": true
+    },
+    {
+      "name": "known_failure aggregate status",
+      "passed": true
+    },
+    {
+      "name": "known_failure state and inventory preserved",
+      "passed": true
+    },
+    {
+      "name": "known_failure allocations bounded",
+      "passed": true
+    },
+    {
+      "name": "known_checker_failure no production eligible",
+      "passed": true
+    },
+    {
+      "name": "known_checker_failure aggregate status",
+      "passed": true
+    },
+    {
+      "name": "known_checker_failure state and inventory preserved",
+      "passed": true
+    },
+    {
+      "name": "known_checker_failure allocations bounded",
+      "passed": true
+    },
+    {
+      "name": "known_checker_failure exact external certificate retained",
+      "passed": true
+    },
+    {
+      "name": "all_pass all four independent cases attempted",
+      "passed": true
+    },
+    {
+      "name": "all_pass eligibility requires certificate",
+      "passed": true
+    },
+    {
+      "name": "all_pass aggregate status",
+      "passed": true
+    },
+    {
+      "name": "all_pass state and inventory preserved",
+      "passed": true
+    },
+    {
+      "name": "all_pass allocations bounded",
+      "passed": true
+    },
+    {
+      "name": "all_pass exact external certificate retained",
+      "passed": true
+    },
+    {
+      "name": "nested passed real strict path guard executes externally",
+      "passed": true
+    },
+    {
+      "name": "nested passed certificate copied unchanged into results",
+      "passed": true
+    },
+    {
+      "name": "nested passed gate behavior",
+      "passed": true
+    },
+    {
+      "name": "nested passed frozen-source write still forbidden",
+      "passed": true
+    },
+    {
+      "name": "nested failed real strict path guard executes externally",
+      "passed": true
+    },
+    {
+      "name": "nested failed certificate copied unchanged into results",
+      "passed": true
+    },
+    {
+      "name": "nested failed gate behavior",
+      "passed": true
+    },
+    {
+      "name": "nested failed frozen-source write still forbidden",
+      "passed": true
+    },
+    {
+      "name": "invalid budget rejected global_budget80001.0",
+      "passed": true
+    },
+    {
+      "name": "invalid budget rejected case_budget20001.0",
+      "passed": true
+    },
+    {
+      "name": "invalid budget rejected case_budgetnan",
+      "passed": true
+    },
+    {
+      "name": "invalid budget rejected known_budget0.0",
+      "passed": true
+    },
+    {
+      "name": "output rejected snapshot",
+      "passed": true
+    },
+    {
+      "name": "output rejected returned run",
+      "passed": true
+    },
+    {
+      "name": "output rejected overwrite",
+      "passed": true
+    },
+    {
+      "name": "sibling certificate allowed",
+      "passed": true
+    },
+    {
+      "name": "exact inventory accepted",
+      "passed": true
+    },
+    {
+      "name": "extra return field rejected",
+      "passed": true
+    },
+    {
+      "name": "timeout terminates then kills within bound",
+      "passed": true
+    }
+  ],
+  "scientific_processes": 0
+}

@@ -1,0 +1,694 @@
+{
+  "schema": 1,
+  "cases": {
+    "C1": {
+      "job": "1848629",
+      "polar": false,
+      "modes": 2,
+      "steps": 1000,
+      "T": 1.0,
+      "initial": "constant",
+      "control": "inputs/C1/control.npy",
+      "control_sha256": "3f2f96a2d1ece081a62d7febc50b933ffa1ef0354928cbe982e8c27793f1cc56",
+      "original_archives": "inputs/C1/latest.npz",
+      "original_summary": "inputs/C1/original_summary.json",
+      "source_receipt": "inputs/C1/original_source_receipt.json",
+      "closure": "closures/C1",
+      "kernel_module": "fused_marker",
+      "kernel_class": "FusedC1CudaGraphs",
+      "Q": [
+        [
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -285.2089998102779,
+      "display_length": 477.5949720096162,
+      "display_archive": "inputs/C1/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    },
+    "C2": {
+      "job": "1848630",
+      "polar": false,
+      "modes": 2,
+      "steps": 1000,
+      "T": 1.0,
+      "initial": "oscillatory",
+      "control": "inputs/C2/control.npy",
+      "control_sha256": "e9748bf5eb6b70df3d83f5ded390875bcb00e7c9877e1e015c81bffd99e9f58a",
+      "original_archives": "inputs/C2/latest.npz",
+      "original_summary": "inputs/C2/original_summary.json",
+      "source_receipt": "inputs/C2/original_source_receipt.json",
+      "closure": "closures/C2",
+      "kernel_module": "fused_marker",
+      "kernel_class": "FusedC1CudaGraphs",
+      "Q": [
+        [
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -48.687890673209324,
+      "display_length": 60.65035000942987,
+      "display_archive": "inputs/C2/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    },
+    "D1": {
+      "job": "1848605",
+      "polar": true,
+      "modes": 2,
+      "steps": 5000,
+      "T": 5.0,
+      "initial": "constant",
+      "control": "inputs/D1/control.npy",
+      "control_sha256": "01907a2f4dd5449edc5891a4caae1bf23cc1cb947f94cb2b3bcdb407be4628ad",
+      "original_archives": "inputs/D1/latest.npz",
+      "original_summary": "inputs/D1/original_summary.json",
+      "source_receipt": "inputs/D1/original_source_receipt.json",
+      "closure": "closures/D1",
+      "kernel_module": "perf_pruned_polar_marker",
+      "kernel_class": "PrunedPolarCudaGraphs",
+      "Q": [
+        [
+          7.428673923202195e-07,
+          9.832389155279354e-09
+        ],
+        [
+          9.832389155279354e-09,
+          4.5087355746874435e-10
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -39.95757246021939,
+      "display_length": 39.00437792531831,
+      "display_archive": "inputs/D1/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    },
+    "D2": {
+      "job": "1848606",
+      "polar": true,
+      "modes": 2,
+      "steps": 5000,
+      "T": 5.0,
+      "initial": "oscillatory",
+      "control": "inputs/D2/control.npy",
+      "control_sha256": "8d3d93d1d786b43af5fb5043478bbe3cf24c387e1970f309d67d67b9d3c827da",
+      "original_archives": "inputs/D2/latest.npz",
+      "original_summary": "inputs/D2/original_summary.json",
+      "source_receipt": "inputs/D2/original_source_receipt.json",
+      "closure": "closures/D2",
+      "kernel_module": "perf_pruned_polar_marker",
+      "kernel_class": "PrunedPolarCudaGraphs",
+      "Q": [
+        [
+          7.428673923202195e-07,
+          9.832389155279354e-09
+        ],
+        [
+          9.832389155279354e-09,
+          4.5087355746874435e-10
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -21.40392054513451,
+      "display_length": 21.39621943029686,
+      "display_archive": "inputs/D2/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    },
+    "N2": {
+      "job": "1836559",
+      "polar": false,
+      "modes": 2,
+      "steps": 1000,
+      "T": 1.0,
+      "initial": "constant",
+      "control": "inputs/N2/control.npy",
+      "control_sha256": "926da6199143e702a87dd1c225884ff6289e3c3160839b0fade31a0da271174a",
+      "original_archives": [
+        "inputs/N2/u1.npy",
+        "inputs/N2/u2.npy"
+      ],
+      "original_summary": "inputs/N2/original_summary.json",
+      "source_receipt": "inputs/N2/original_source_receipt.json",
+      "closure": "closures/N2",
+      "kernel_module": "fused_marker",
+      "kernel_class": "FusedC1CudaGraphs",
+      "Q": [
+        [
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -1117.0839499132383,
+      "display_length": 2235.700608127721,
+      "display_archive": "inputs/N2/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    },
+    "N4": {
+      "job": "1837158",
+      "polar": false,
+      "modes": 4,
+      "steps": 1000,
+      "T": 1.0,
+      "initial": "constant",
+      "control": "inputs/N4/control.npy",
+      "control_sha256": "df88c86a22ec9fc408ed010a9e7dfa5cf079035e6e32c159394ad492b17b5426",
+      "original_archives": "inputs/N4/controls_original.npy",
+      "original_summary": "inputs/N4/original_summary.json",
+      "source_receipt": "inputs/N4/original_source_receipt.json",
+      "closure": "closures/N4",
+      "kernel_module": "fused_n4_marker",
+      "kernel_class": "FusedN4CudaGraphs",
+      "Q": [
+        [
+          1e-05,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          1e-05,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1e-05,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1e-05
+        ]
+      ],
+      "epsilon": 1e-08,
+      "midpoint_tol": 2e-16,
+      "midpoint_maxiter": 30,
+      "radius": 10.0,
+      "original_objective": -28916.33837986442,
+      "display_length": 4647.287648119078,
+      "display_archive": "inputs/N4/display_length_series.npz",
+      "baseline_reused": false,
+      "baseline_reason": "No verified saved fixed-100k geometry in selected result; one replay required."
+    }
+  },
+  "files": {
+    "inputs/C1/latest.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/outputs/optimization/latest.npz",
+      "sha256": "7f105617274fe9d374952a12f31dec05c8d27cc43265c9908fdc3d9a4cc121a7"
+    },
+    "closures/C1/model_core.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/model_core.py",
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+    },
+    "closures/C1/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/cached_marker.py",
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+    },
+    "closures/C1/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/graph_cached_marker.py",
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+    },
+    "closures/C1/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/C1/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/C1/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/C1/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/C1/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/C1/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/C1/fused_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/fused_marker.py",
+      "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636"
+    },
+    "closures/C1/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    },
+    "closures/C1/shared_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/runtime/shared_control_cost.json",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    "inputs/C1/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/outputs/optimization/summary.json",
+      "sha256": "1398a72b3a618a3d283142b0ad6e010abb7d97a5f4af3785d11c6973f464bdf8"
+    },
+    "inputs/C1/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848629/files/SOURCE_MANIFEST.json",
+      "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729"
+    },
+    "inputs/C1/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848640/files/outputs/display/length_series.npz",
+      "sha256": "43de0f82c7365b4ce31ab918e98ea4adf889e53e265c74e66102f171b808ffbc"
+    },
+    "inputs/C1/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "632070ffb22cd344d9e7ad48324688ed20485a20bebfd72f8986cbf1e7b57db3"
+    },
+    "inputs/C2/latest.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/outputs/optimization/latest.npz",
+      "sha256": "7522f1f384f89170ca8cdf75d50b7836445422282f63fc96d203a1614f97ee52"
+    },
+    "closures/C2/model_core.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/model_core.py",
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+    },
+    "closures/C2/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/cached_marker.py",
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+    },
+    "closures/C2/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/graph_cached_marker.py",
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+    },
+    "closures/C2/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/C2/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/C2/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/C2/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/C2/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/C2/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/C2/fused_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/fused_marker.py",
+      "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636"
+    },
+    "closures/C2/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    },
+    "closures/C2/shared_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/runtime/shared_control_cost.json",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    "inputs/C2/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/outputs/optimization/summary.json",
+      "sha256": "e4d6117df8a71717069030dbb9a8b501672563f311f40afb0b8865a27e2e2d15"
+    },
+    "inputs/C2/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848630/files/SOURCE_MANIFEST.json",
+      "sha256": "e0a06b14e8ba47ea4c837742abb057aa53944e9814fba9dda73a330527481729"
+    },
+    "inputs/C2/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848641/files/outputs/display/length_series.npz",
+      "sha256": "07290d292f893cabb35cb8f070b17e43b844c9e0948b4b5d35a724ae08a7d573"
+    },
+    "inputs/C2/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "ed425f5acb4df198db263d096f173cccdb581114c6bc8f2d5e656b9e76e71f80"
+    },
+    "inputs/D1/latest.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/outputs/run/optimization/latest.npz",
+      "sha256": "dc4e890c13759df6f83f491a86bd509b05fb5857a98c80273c35758516c04858"
+    },
+    "closures/D1/model_core.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/model_core.py",
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+    },
+    "closures/D1/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/cached_marker.py",
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+    },
+    "closures/D1/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/graph_cached_marker.py",
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+    },
+    "closures/D1/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/D1/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/D1/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/D1/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/D1/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/D1/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/D1/perf_pruned_polar_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/perf_pruned_polar_marker.py",
+      "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8"
+    },
+    "closures/D1/perf_pruned_polar_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/perf_pruned_polar_pointwise.py",
+      "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34"
+    },
+    "closures/D1/shared_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/shared_control_cost.json",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    "inputs/D1/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/outputs/run/optimization/summary.json",
+      "sha256": "cd30a4ee6d820a4521d37e34e98bd019bb0ebac8bf412f1945f90aab3bf31567"
+    },
+    "inputs/D1/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/source_manifest.json",
+      "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413"
+    },
+    "inputs/D1/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848626/files/outputs/display/length_series.npz",
+      "sha256": "d58e61a7de2e1af74b89df6ad61ca4d0badf63ac44e0534f44a8841e9a1d23d6"
+    },
+    "inputs/D1/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "2be4ae0a27e2590ee4f9fcf3482f486c2ef5ad45915f448abd1813a1f2ed7ced"
+    },
+    "inputs/D2/latest.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/outputs/run/optimization/latest.npz",
+      "sha256": "cf1fa37ae743a2f5bba8055dc4f3a16cf2bcbd2daa70569e56f0e8a7015c847c"
+    },
+    "closures/D2/model_core.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/model_core.py",
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+    },
+    "closures/D2/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/cached_marker.py",
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+    },
+    "closures/D2/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/graph_cached_marker.py",
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+    },
+    "closures/D2/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/D2/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/D2/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/D2/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/D2/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/D2/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/D2/perf_pruned_polar_marker.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/perf_pruned_polar_marker.py",
+      "sha256": "21d0a44c4ce82baaa656ce0d7dcf2142dac8b1bf3155a84226c665c0574d79c8"
+    },
+    "closures/D2/perf_pruned_polar_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/perf_pruned_polar_pointwise.py",
+      "sha256": "e5083f6c9e595aaa800000cbbb011c12d442bca69fa414069162bf850ef58b34"
+    },
+    "closures/D2/shared_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/shared_control_cost.json",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    "inputs/D2/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/outputs/run/optimization/summary.json",
+      "sha256": "9daf27234f3e42725135a323c4700098c31ec7fa04662a24229bdbbf6ad985bc"
+    },
+    "inputs/D2/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/source_manifest.json",
+      "sha256": "c9681254cd86e84119c2ca87f3004c36a7d59d62838ce1ed6c27e2b793004413"
+    },
+    "inputs/D2/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848624/files/outputs/display/length_series.npz",
+      "sha256": "ea47002d06e2d500b5fc3730b0e90315a7db361c7abb732f1fd2517608c313d2"
+    },
+    "inputs/D2/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "d56c1bdccc36357ce2a45474255f0e54032a5cf5b246f567faac3dbe5f4bfa8e"
+    },
+    "inputs/N2/u1.npy": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u1.npy",
+      "sha256": "22f5e81fad9176708583ad7c87972afbb2b5935d6e38bda5a75d46f7fb8dffe9"
+    },
+    "inputs/N2/u2.npy": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/saved_arrays/data/u2.npy",
+      "sha256": "6093af725f69c1d4ba69e678e9cc1caa5bf9d02cd04ca14dc1f0a9719c39a2a9"
+    },
+    "closures/N2/model_core.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/model_core.py",
+      "sha256": "243b218d8ef41cc6c2ee9fcaeb2c7c0c234b4ec4d208841052be495564319225"
+    },
+    "closures/N2/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/cached_marker.py",
+      "sha256": "0614eb473370a2a3d59b6af442d4df22f420addf9a13bb83f1e2814230d77802"
+    },
+    "closures/N2/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/graph_cached_marker.py",
+      "sha256": "17a24df20df5d6acc5cbb5a210eeccd6261a7d896128b2da28285c1394cc8537"
+    },
+    "closures/N2/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/N2/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/N2/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/N2/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/N2/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/N2/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/N2/fused_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/fused_marker.py",
+      "sha256": "521228e414edcd0474f65b39944427aa3f13676c334d77e0be49c24171d95636"
+    },
+    "closures/N2/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    },
+    "closures/N2/shared_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100c1ifrev1010a/shared_control_cost.json",
+      "sha256": "c53958399ef10fce22ee852ff883a871c8c5edd8480047b0eaf00b1c6e69bb81"
+    },
+    "inputs/N2/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/returns/1836559/summary.json",
+      "sha256": "fb85a0da8bea0d8b3d2f9f975f37463979aab948652a6a45f5d6255ec9410cf5"
+    },
+    "inputs/N2/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/interface_revised_optimized_20261010/c1_source_freeze.json",
+      "sha256": "838546ef6727fe260d66c1471fb74bcb2bf4ef9b89abe6bfbb3e3e6104fdbb51"
+    },
+    "inputs/N2/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section52_54_update_20261011/length_replay/returns/1837151/C1/length_series.npz",
+      "sha256": "4f3266dc110b82a2b62fe905620a1f2687a0aeadcfc4ccb00025dada3b6dc489"
+    },
+    "inputs/N2/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "3e98d6c131f85903dc86110254fba0d473ac7647b7b1a8a06c37668bb61007b5"
+    },
+    "inputs/N4/controls_original.npy": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/controls.npy",
+      "sha256": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83"
+    },
+    "closures/N4/model_core.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/model_core.py",
+      "sha256": "ff46c5a0a3633c0e7c870d8e32390d53fd5af83623d20742d07f338f22564f1a"
+    },
+    "closures/N4/cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/cached_marker.py",
+      "sha256": "d6f88f17f471cbc19489e501b0258ce0703a7090565abcf703ea90046eee727a"
+    },
+    "closures/N4/graph_cached_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/graph_cached_marker.py",
+      "sha256": "981ef27af83847da320f5b3c0cbdab6c143f9f9c44ca5d2bf81d3d72d9a85aef"
+    },
+    "closures/N4/graph_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/graph_marker.py",
+      "sha256": "1a2de87e73b9a7ba71b53cea02327ebfe2be907c3aa7ad5820972be66ef93697"
+    },
+    "closures/N4/utils/__init__.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/utils/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "closures/N4/utils/ODE_solver.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/utils/ODE_solver.py",
+      "sha256": "7def4d1a30d7146423eef84cc4d8b882bb3d6f2b1924af84391638476342aec4"
+    },
+    "closures/N4/utils/validated_midpoint.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/utils/validated_midpoint.py",
+      "sha256": "4dcd9f76422800389270acc6688828d767aa9b3f59860e900ad26ff27ca59723"
+    },
+    "closures/N4/utils/tools.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/utils/tools.py",
+      "sha256": "2a2704629bb5434c008d7ecec4d4c798007d799be3f2040bb56a0ba4d20db68c"
+    },
+    "closures/N4/utils/tools_polar.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/utils/tools_polar.py",
+      "sha256": "c35ee94ae3195eca0c2341f2dadbe910cf2804d611e6fbeb62926c51bea34032"
+    },
+    "closures/N4/fused_n4_marker.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/fused_n4_marker.py",
+      "sha256": "d7e278e230693f528277663de27e71677c7266a1c43b107b5c2316973494c3c3"
+    },
+    "closures/N4/n4_triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/n4_triton_pointwise.py",
+      "sha256": "63124d17287b39e1ba7310dc2a2c3f3687a1b89d9d23050ba717f1c49238755e"
+    },
+    "closures/N4/n4_basis.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/n4_basis.py",
+      "sha256": "4b47b72547ff03aaac8ed4bc7b911da4e0635f1f27c86de22f60f28134aa7648"
+    },
+    "closures/N4/n4_control_cost.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/n4_control_cost.json",
+      "sha256": "5181c5507c77ad1cfa562a9824b8db39642518dc667b580a5cc63a73fd01415f"
+    },
+    "inputs/N4/original_summary.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/summary.json",
+      "sha256": "6b0dfb3b7d87a2ecfe3f1700d58e768c45fa393550ff7e9837cffc3e70abd1d7"
+    },
+    "inputs/N4/original_source_receipt.json": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/source_freeze.json",
+      "sha256": "fdb9c06b86300e101da015f1b353111453ab4f3beae6e66b712165d3e6662985"
+    },
+    "inputs/N4/display_length_series.npz": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/section55_update_20261011/returns/1837158/display/length_series.npz",
+      "sha256": "a403b74bc2b5fcd13cd3455b531a18d1246f47f42e3650832ef7e97b092e9eee"
+    },
+    "inputs/N4/control.npy": {
+      "origin": "Exact contiguous assembly of bound archive members",
+      "sha256": "30b03f785e78704b234896846ab605d3aaffd6c1e19f20e2ee6f38eb9c103b83"
+    },
+    "closures/D1/polar_triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/polar_triton_pointwise.py",
+      "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52"
+    },
+    "closures/D1/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848605/files/runtime/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    },
+    "closures/D2/polar_triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/polar_triton_pointwise.py",
+      "sha256": "f6e774b4ff6e678041928f8b24dac871dc93c6fb285dac2f62c92bf5ee924d52"
+    },
+    "closures/D2/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/zuazua_minimal_20261017/interface_four_cases_a100_20261024/returns/1848606/files/runtime/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    },
+    "closures/N4/triton_pointwise.py": {
+      "origin": "tex/SISC-revision/audit/round3_20261002/hpc/a100n4if1011a/triton_pointwise.py",
+      "sha256": "4f4ebca93dca0da54a6abd87550e3fb469008d13220697866883e1227bd49cbf"
+    }
+  },
+  "baseline_bound": {
+    "absolute": 1e-08,
+    "relative": 1e-10,
+    "formula": "abs(J_new-J_archive) <= absolute + relative*abs(J_archive)",
+    "purpose": "Original-resolution arithmetic qualification only; not refinement accuracy threshold."
+  },
+  "penalty_invariance_bound": {
+    "absolute": 1e-15,
+    "relative": 1e-12
+  },
+  "levels": [
+    100000,
+    200000,
+    400000
+  ],
+  "time_refinement": {
+    "markers": 100000,
+    "repeat": 2
+  },
+  "baseline_reuse": false,
+  "optimization_calls": 0,
+  "adjoint_sweeps": 0
+}
